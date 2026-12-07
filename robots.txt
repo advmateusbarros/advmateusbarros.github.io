@@ -1,4 +1,29 @@
 User-agent: *
 Allow: /
 
+# Buscadores e assistentes de IA: o conteúdo é informativo e pode ser citado com link para a fonte.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://souzabarrosaraujo.adv.br/sitemap.xml

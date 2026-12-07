@@ -88,7 +88,7 @@ pode ter publicado enquanto você editava. Depois do push, confirme no ar
 ```
 index.html                     home
 404.html                       erro
-CNAME  robots.txt  sitemap.xml  faviconn.ico
+CNAME  robots.txt  llms.txt  sitemap.xml  faviconn.ico
 advogadaempresarial/           landing de área
 advogadocriminalista/          landing de área
 direitomedico/                 landing de área
@@ -100,8 +100,9 @@ publicacoes/
   index.html                   HUB dos artigos (seções por área + JSON-LD CollectionPage)
   criminal/  direitomedico/  licitacoes/  tributario/    artigos
   publicacoes.html             redirecionamento (legado)
+ferramentas/<área>/<slug>.html ferramentas interativas (geradas pela Central; a pasta nasce na 1ª publicação)
 src/css/                       style.css · artigo.css · artigo-plus.css
-src/js/                        script.js · head.js · artigo-plus.js · sba-medicao.js
+src/js/                        script.js · head.js · artigo-plus.js · sba-medicao.js · sba-ferramentas.js (gerado)
 src/images/                    logo · novaslogos · favicon · team · office · about
 ```
 
@@ -116,6 +117,19 @@ Hoje: 25 arquivos HTML — 19 páginas de conteúdo, a home, o hub e 4 redirecio
 | `publicacoes/<área>/<slug>.html` com `<meta name="sba-cms-id">` | Central de Publicações | o texto é mantido **no sistema**; editar aqui é sobrescrito na próxima publicação |
 | `publicacoes/index.html`, trechos entre `<!-- sba-cms:<slug> -->` e `<!-- /sba-cms:<slug> -->` | Central de Publicações | cards gerados; fora das marcas, o hub é seu |
 | `sitemap.xml` | Central de Publicações e *Corrigir sitemap* | blocos `<url>` de artigos entram e saem pelo sistema |
+| `ferramentas/<área>/<slug>.html` com `sba-cms-id` | Central de Publicações (formato *Ferramenta interativa*) | igual aos artigos: editar aqui é sobrescrito |
+| `src/js/sba-ferramentas.js` | Central de Publicações, no commit de uma ferramenta, quando o motor muda | **gerado**; desenha qualquer ferramenta a partir do JSON da página. Não edite |
+| Trechos entre `<!-- sba-lista:<área> [tese=<slug>] [estilo=claro\|escuro] [limite=N] -->` e `<!-- /sba-lista -->` | Central de Publicações, a **cada** publicação e despublicação | lista automática dos artigos e ferramentas no ar. Fora das marcas a página é sua; **dentro**, é reescrito |
+
+**Listas automáticas.** Qualquer página feita à mão (home, `<área>/index.html`,
+`<área>/<tema>/index.html`) pode ganhar uma lista: basta colar as duas marcas onde a grade
+deve aparecer. Na próxima publicação o sistema preenche. Hoje têm lista: o portal de
+Direito Médico e as duas landings de tema (seção *Leia também*). `área` é a pasta da área
+(`direitomedico`, `criminal`…) ou `todas`; `tese` é o slug da tese no sistema (a lista mostra
+os itens da tese primeiro e completa com os da área).
+
+**`robots.txt` e `llms.txt`** liberam e orientam os robôs de busca e de IA. Mantenha o
+`Sitemap:` no `robots.txt`: a auditoria cobra.
 
 Página **sem** `sba-cms-id` é considerada "feita à mão" e o sistema **nunca** a sobrescreve —
 ele apenas a importa como somente-leitura, para acompanhar SEO e revisão.
