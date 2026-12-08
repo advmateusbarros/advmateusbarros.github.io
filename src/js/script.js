@@ -12,7 +12,7 @@ if (toggleBtn && menu) {
 
 
     // ========== AOS - Animate on Scroll ==========
-    AOS.init({
+    if (window.AOS) AOS.init({
         duration: 1000,
         once: false
     });
@@ -234,8 +234,8 @@ const perguntas = [
       link: "/direitomedico/"
     },
     pj_tributario: {
-      texto: "Temos soluções estratégicas para empresas com desafios tributários.",
-      link: "#areas"
+      texto: "Conheça nossa atuação em Direito Tributário: planejamento, recuperação de créditos e defesa fiscal.",
+      link: "/direitotributario/"
     },
     pf_tributario: {
       texto: "Acesse nossos conteúdos sobre restituição, IR e planejamento fiscal pessoal.",
@@ -291,6 +291,7 @@ const perguntas = [
   
     const perguntaEl = document.getElementById("pergunta");
     const opcoesEl = document.getElementById("opcoes");
+    if (!perguntaEl || !opcoesEl) return;
   
     perguntaEl.innerText = pergunta.texto;
     opcoesEl.innerHTML = "";

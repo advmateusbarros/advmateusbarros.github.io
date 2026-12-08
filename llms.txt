@@ -8,6 +8,7 @@ Os artigos e as ferramentas do site são informativos, assinados pelos advogados
 - [Direito Médico](https://souzabarrosaraujo.adv.br/direitomedico/): residência médica, Programa Mais Médicos e responsabilidade civil.
 - [Auxílio-moradia para médicos residentes](https://souzabarrosaraujo.adv.br/direitomedico/auxilio_moradia_para_medicos_residentes/)
 - [Bônus de 10% na residência médica](https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/)
+- [Direito Tributário](https://souzabarrosaraujo.adv.br/direitotributario/): planejamento tributário, recuperação de créditos, ISS fixo para sociedades de profissionais, defesa em autuações e execução fiscal, transação e Reforma Tributária.
 - [Direito Criminal](https://souzabarrosaraujo.adv.br/advogadocriminalista/): prisão em flagrante, audiência de custódia, habeas corpus e processo penal.
 - [Advocacia Empresarial, Tributária e Trabalhista](https://souzabarrosaraujo.adv.br/advogadaempresarial/)
 
