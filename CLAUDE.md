@@ -118,15 +118,30 @@ Hoje: 25 arquivos HTML — 19 páginas de conteúdo, a home, o hub e 4 redirecio
 | `publicacoes/index.html`, trechos entre `<!-- sba-cms:<slug> -->` e `<!-- /sba-cms:<slug> -->` | Central de Publicações | cards gerados; fora das marcas, o hub é seu |
 | `sitemap.xml` | Central de Publicações e *Corrigir sitemap* | blocos `<url>` de artigos entram e saem pelo sistema |
 | `ferramentas/<área>/<slug>.html` com `sba-cms-id` | Central de Publicações (formato *Ferramenta interativa*) | igual aos artigos: editar aqui é sobrescrito |
-| `src/js/sba-ferramentas.js` | Central de Publicações, no commit de uma ferramenta, quando o motor muda | **gerado**; desenha qualquer ferramenta a partir do JSON da página. Não edite |
-| Trechos entre `<!-- sba-lista:<área> [tese=<slug>] [estilo=claro\|escuro] [limite=N] -->` e `<!-- /sba-lista -->` | Central de Publicações, a **cada** publicação e despublicação | lista automática dos artigos e ferramentas no ar. Fora das marcas a página é sua; **dentro**, é reescrito |
+| `src/js/sba-ferramentas.js` | Central de Publicações, no commit de uma ferramenta, quando o motor muda | **gerado**; desenha qualquer ferramenta (simulador, checklist, questionário, calendário, fluxograma) a partir do JSON da página. Não edite |
+| Trechos entre `<!-- sba-lista:<área> [tese=<slug>] [estilo=claro\|escuro] [limite=N] -->` e `<!-- /sba-lista -->` | Central de Publicações, a **cada** publicação e despublicação, e no botão *Atualizar listas* do Mapa do site | lista automática dos artigos e ferramentas no ar. Fora das marcas a página é sua; **dentro**, é reescrito |
+| Trechos entre `<!-- sba-teses:<área> [estilo=claro\|escuro] [limite=N] -->` e `<!-- /sba-teses -->` | idem | cards das **páginas principais das teses** (landings no ar da área, em ordem alfabética). É o degrau PORTAL → TESE do cluster. Sem landing no ar, fica só um comentário (nada aparece) |
 
 **Listas automáticas.** Qualquer página feita à mão (home, `<área>/index.html`,
 `<área>/<tema>/index.html`) pode ganhar uma lista: basta colar as duas marcas onde a grade
-deve aparecer. Na próxima publicação o sistema preenche. Hoje têm lista: o portal de
-Direito Médico e as duas landings de tema (seção *Leia também*). `área` é a pasta da área
-(`direitomedico`, `criminal`…) ou `todas`; `tese` é o slug da tese no sistema (a lista mostra
-os itens da tese primeiro e completa com os da área).
+deve aparecer. Na próxima publicação o sistema preenche (ou já, pelo botão *Atualizar listas*
+em *Central de Publicações → Mapa do site*). `área` é a pasta da área (`direitomedico`,
+`criminal`…) ou `todas`; `tese` é o slug da tese no sistema (a lista mostra os itens da tese
+primeiro e completa com os da área).
+
+Onde há marcas hoje (11/12/2026):
+
+| Página | Marcas |
+|---|---|
+| `direitomedico/index.html` | `sba-teses:direitomedico` (antes da lista) e `sba-lista:direitomedico` |
+| `direitotributario/index.html` | `sba-teses:tributario` e `sba-lista:tributario` (com 3 cards feitos à mão, mantidos) |
+| `advogadocriminalista/index.html` | seção `#artigos` nova: `sba-teses:criminal estilo=escuro` e `sba-lista:criminal estilo=escuro limite=6` (com o card feito à mão da prisão em flagrante, mantido) |
+| `direitomedico/<tema>/index.html` (2 landings de tema) | `sba-lista:direitomedico tese=…` (seção *Leia também*) |
+
+A seção *Foco em residência médica* do portal de Direito Médico continua com seus dois cards
+feitos à mão; os hubs de tese publicados pela Central aparecem na grade `sba-teses`, logo
+acima dos artigos. A página de pasta que tem a lista de uma área é tratada pelo sistema como
+o **portal** daquela área (Mapa do site).
 
 **`robots.txt` e `llms.txt`** liberam e orientam os robôs de busca e de IA. Mantenha o
 `Sitemap:` no `robots.txt`: a auditoria cobra.
