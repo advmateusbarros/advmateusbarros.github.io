@@ -3,7 +3,7 @@
  * a próxima instalação pelo sistema sobrescreve este arquivo.
  * Visitas: Counterscale (https://github.com/benvinegar/counterscale), hospedado pelo escritório. */
 (function () {
-  var C = {"url":"https://counterscale.adv-mateuscerqueirabarros.workers.dev","site":"sba-site","cliques":true,"whatsapp":true};
+  var C = {"url":"https://counterscale.adv-mateuscerqueirabarros.workers.dev","site":"sba-site","cliques":true,"whatsapp":true,"v":2};
   if (!C.url || window.__sbaMedicao) return;
   window.__sbaMedicao = true;
   var host = location.hostname;
@@ -44,12 +44,37 @@
       return u.hostname.replace(/^www\./, "") + (tipo === "rede_social" ? u.pathname.split("/").slice(0, 2).join("/") : "");
     } catch (e) { return ""; }
   }
-  function enviar(tipo, dest) {
+  // Onde fica o botão: a marca data-sba-pos (páginas do sistema) ou, nas páginas
+  // feitas à mão, o lugar em que ele está.
+  function posicao(a) {
+    try {
+      var m = a.closest("[data-sba-pos]");
+      if (m) return String(m.getAttribute("data-sba-pos") || "").toLowerCase().replace(/[^a-z_]/g, "").slice(0, 20) || "conteudo";
+      if (a.closest(".sba-cta-fixa")) return "barra";
+      if (a.hasAttribute("data-sba-cta")) return "heroi";
+      if (a.closest(".sbaf")) return "ferramenta";
+      var h = a.closest("header, [role=banner]");
+      if (h && !h.closest("article, main")) return "cabecalho";
+      var f = a.closest("footer, [role=contentinfo]");
+      if (f && !f.closest("article, main")) return "rodape";
+      for (var e = a, i = 0; e && e !== document.body && i < 6; e = e.parentElement, i++) {
+        if (window.getComputedStyle(e).position === "fixed") return "flutuante";
+      }
+    } catch (x) {}
+    return "conteudo";
+  }
+  // O texto do botão (o que o visitante leu), para comparar chamadas.
+  function rotulo(a) {
+    try { return String(a.getAttribute("aria-label") || a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 60); } catch (x) { return ""; }
+  }
+  function enviar(tipo, dest, pos, rot) {
     var q = "sid=" + encodeURIComponent(C.site + "-eventos") +
       "&h=" + encodeURIComponent(location.protocol + "//" + host) +
       "&p=" + encodeURIComponent("/" + tipo) +
       "&r=" + encodeURIComponent(caminho()) +
-      "&uc=" + encodeURIComponent(dest || "") + "&ht=1";
+      "&uc=" + encodeURIComponent(dest || "") +
+      (pos ? "&ut=" + encodeURIComponent(pos) : "") +
+      (rot ? "&uco=" + encodeURIComponent(rot) : "") + "&ht=1";
     var u = C.url + "/collect?" + q;
     try { if (window.fetch) { fetch(u, { mode: "no-cors", keepalive: true, credentials: "omit" }); return; } } catch (e) {}
     try { (new Image()).src = u; } catch (e) {}
@@ -80,6 +105,12 @@
     var tipo = tipoDoLink(href);
     if (!tipo) return;
     if (tipo === "whatsapp" && C.whatsapp) marcarWhatsapp(a);
-    if (C.cliques) enviar(tipo, destino(tipo, a.href || href));
+    if (C.cliques) enviar(tipo, destino(tipo, a.href || href), posicao(a), rotulo(a));
   }, true);
+
+  // 4) Ferramentas interativas: começou a usar / chegou ao resultado (sem respostas).
+  if (C.cliques) document.addEventListener("sba:ferramenta", function (ev) {
+    var d = (ev && ev.detail) || {};
+    if (d.evento === "inicio" || d.evento === "resultado") enviar("ferramenta_" + d.evento, String(d.tipo || "").slice(0, 30), "ferramenta", "");
+  });
 })();
