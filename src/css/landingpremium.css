@@ -1,4 +1,4 @@
-/* SBA ADVOGADOS | LANDING PREMIUM v1.0
+/* SBA ADVOGADOS | LANDING PREMIUM v1.1
    Tema independente, sem JavaScript adicional.
    Importar por último no <head> das landings compatíveis.
    Contrato piloto: bonificação na residência médica (HTML original).
@@ -313,4 +313,245 @@ body > footer > div:last-child > div > a { display: grid; place-items: center; w
   body > section a:hover, body > section div:hover { translate: none !important; }
   body > header::after { animation: none !important; display: none; }
 }
-/* Fim — landingpremium.css. Nenhuma dependência nova. */
+
+
+/* 14 — Interações editoriais v1.1: títulos e FAQ -------------------------
+   Apenas apresentação. Não depende de JS, nem modifica o HTML do CMS.
+   As transições de altura do FAQ são melhoria progressiva. */
+:root {
+  --lp-motion-fast: 220ms;
+  --lp-motion-medium: 380ms;
+  --lp-motion-long: 560ms;
+  --lp-faq-gold: #94713b;
+  --lp-faq-line: #d9c9ac;
+  --lp-faq-surface: #fffdf8;
+  --lp-faq-open: #f2ecdf;
+}
+
+/* Títulos: manter contraste e geometria; animações não mudam a quebra de linha. */
+body > section :is(h1,h2,h3,h4),
+body > footer h3,
+.sba-landing :is(.sba-section-title,.sba-card__titulo,.sba-card__title) {
+  transition: color var(--lp-motion-medium) ease,
+              text-shadow var(--lp-motion-medium) ease,
+              transform var(--lp-motion-medium) var(--lp-ease),
+              text-decoration-color var(--lp-motion-medium) ease;
+}
+body > section :is(h2,h3.gradient-text-glow)::before,
+.sba-landing .sba-section-title::before {
+  background: linear-gradient(90deg,var(--lp-section-accent,var(--lp-gold-dark)),var(--lp-gold),transparent);
+  transition: width var(--lp-motion-long) var(--lp-ease),
+              box-shadow var(--lp-motion-medium) ease;
+}
+body > #home h1 span { transition: color .4s ease,text-shadow .4s ease; }
+body > #home h1::after {
+  content: "";
+  display: block;
+  width: 58px;
+  height: 2px;
+  border-radius: 2px;
+  margin-top: 22px;
+  background: linear-gradient(90deg,var(--lp-gold-light),var(--lp-gold),transparent);
+  transition: width .65s var(--lp-ease),box-shadow .38s ease;
+  pointer-events: none;
+}
+body > #leia-tambem a.group.block h3,
+body > section :is(.sba-card__titulo,.sba-card__title),
+body > #home + section > .grid > div:last-child h3 {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .22em;
+  text-decoration-color: transparent;
+}
+body > #home + section > .grid > div:last-child h3 i {
+  transition: transform .38s var(--lp-ease),color .3s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  body > section :is(h2[class],h3.gradient-text-glow):hover,
+  .sba-landing .sba-section-title:hover {
+    color: var(--lp-section-accent,var(--lp-gold-dark));
+    transform: translateY(-3px);
+    text-shadow: 0 5px 20px #a77c3320;
+  }
+  body > section :is(h2,h3.gradient-text-glow):hover::before,
+  .sba-landing .sba-section-title:hover::before {
+    width: min(160px,45%);
+    box-shadow: 0 3px 12px #c6a36a45;
+  }
+  body > #home h1:hover { color: #f1d9a7; transform: translateY(-3px); text-shadow: 0 5px 26px #d5b06d35; }
+  body > #home h1:hover span { color: #fff8e9; text-shadow: 0 3px 25px #e5cc9a26; }
+  body > #home h1:hover::after { width: min(230px,55%); box-shadow: 0 3px 15px #c6a36a65; }
+  body > section :is(.sba-nucleo,[id^="sba-nucleo-"]) > h3:hover { color: var(--lp-section-accent,var(--lp-gold-dark)); transform: translateX(4px); }
+  body > #home + section > .grid > div:last-child h3:hover { color: #fff1cf; text-decoration-color: #c6a36a88; }
+  body > #home + section > .grid > div:last-child h3:hover i { transform: rotate(-9deg) scale(1.13); color: #fff1cf; }
+  body > #leia-tambem a.group.block:hover h3,
+  body > section :is(.sba-card,.sba-topic-card):hover :is(.sba-card__titulo,.sba-card__title,h3,h4) {
+    color: var(--lp-section-accent,var(--lp-gold-dark));
+    text-decoration-color: #b89c5a99;
+  }
+  body > footer h3:hover { color: #fff1cf; transform: translateX(3px); }
+}
+body > #leia-tambem a.group.block:focus-visible h3,
+body > section :is(.sba-card,.sba-topic-card):focus-visible :is(.sba-card__titulo,.sba-card__title,h3,h4) {
+  color: var(--lp-section-accent,var(--lp-gold-dark)); text-decoration-color: #b89c5a99;
+}
+
+/* FAQ: componente nativo, clicável e operável por teclado. */
+body > #perguntas-frequentes > div { max-width: 960px; }
+body > #perguntas-frequentes details,
+body > section .sba-faq details {
+  position: relative;
+  background: var(--lp-faq-surface);
+  border: 1px solid var(--lp-faq-line);
+  border-radius: 15px;
+  box-shadow: 0 4px 14px -12px #41301950;
+  transition: border-color .3s ease,background-color .35s ease,
+              box-shadow .4s var(--lp-ease),transform .38s var(--lp-ease);
+}
+body > #perguntas-frequentes details::before,
+body > section .sba-faq details::before {
+  content: "";
+  position: absolute;
+  inset: 14px auto 14px 0;
+  width: 3px;
+  border-radius: 0 4px 4px 0;
+  background: linear-gradient(180deg,#ddbf85,#94713b);
+  transform: scaleY(.24);
+  opacity: 0;
+  transform-origin: center;
+  transition: transform .45s var(--lp-ease),opacity .28s ease;
+  pointer-events: none;
+}
+body > #perguntas-frequentes details > summary,
+body > section .sba-faq details > summary {
+  position: relative;
+  min-height: 80px;
+  padding: 21px clamp(18px,3vw,30px);
+  gap: 16px;
+  border-radius: 14px;
+  color: var(--lp-ink);
+  font-size: clamp(1rem,1.35vw,1.13rem);
+  font-weight: 650;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  transition: color .3s ease,background-color .3s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+body > #perguntas-frequentes details > summary i,
+body > section .sba-faq details > summary i {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  /* Evita somar a rotação individual do Tailwind ao transform do tema. */
+  rotate: none !important;
+  font-size: .91rem;
+  color: var(--lp-faq-gold);
+  background: #eee5d3;
+  border: 1px solid #d9c49e;
+  border-radius: 50%;
+  transition: transform .48s var(--lp-ease),background-color .3s ease,
+              color .3s ease,box-shadow .35s ease,border-color .3s ease;
+}
+body > #perguntas-frequentes details[open],
+body > section .sba-faq details[open] {
+  background: var(--lp-faq-open);
+  border-color: #ad8b54;
+  box-shadow: 0 18px 38px -25px #6c522d7a;
+}
+body > #perguntas-frequentes details[open]::before,
+body > section .sba-faq details[open]::before,
+body > #perguntas-frequentes details:focus-within::before,
+body > section .sba-faq details:focus-within::before { opacity: 1; transform: scaleY(1); }
+body > #perguntas-frequentes details[open] > summary,
+body > section .sba-faq details[open] > summary { color: #725126; }
+body > #perguntas-frequentes details[open] > summary i,
+body > section .sba-faq details[open] > summary i {
+  color: #fff9eb;
+  background: #795a2b;
+  border-color: #795a2b;
+  transform: rotate(180deg);
+  box-shadow: 0 5px 13px #795a2b26;
+}
+/* Resposta em um painel editorial, sem alterar seu texto ou sua semântica. */
+body > #perguntas-frequentes details > p,
+body > section .sba-faq details > p {
+  position: relative;
+  margin: 0 clamp(16px,2.4vw,28px) 22px;
+  padding: clamp(17px,2.2vw,24px);
+  border: 1px solid #dfd3bd;
+  border-left: 3px solid #bd9a63;
+  border-radius: 4px 11px 11px 4px;
+  background: #fffdf8;
+  color: #414842;
+  font-size: clamp(.98rem,1.15vw,1.06rem);
+  line-height: 1.85;
+  text-align: left;
+  transition: background-color .35s ease,border-color .35s ease,box-shadow .35s ease;
+  overflow-wrap: anywhere;
+}
+body > #perguntas-frequentes details[open] > p,
+body > section .sba-faq details[open] > p { animation: lp-faq-answer-in .46s var(--lp-ease) both; }
+body > #perguntas-frequentes details > p a,
+body > section .sba-faq details > p a { color: #795a2b; text-decoration: underline; text-underline-offset: .18em; }
+body > #perguntas-frequentes details > summary:focus-visible,
+body > section .sba-faq details > summary:focus-visible { outline: 3px solid #94713b; outline-offset: -5px; }
+@media (hover: hover) and (pointer: fine) {
+  body > #perguntas-frequentes details:hover,
+  body > section .sba-faq details:hover { border-color: #b18e57; box-shadow: 0 15px 32px -23px #6c522d80; }
+  body > #perguntas-frequentes details:not([open]):hover,
+  body > section .sba-faq details:not([open]):hover { transform: translateY(-3px); }
+  body > #perguntas-frequentes details:hover::before,
+  body > section .sba-faq details:hover::before { opacity: 1; transform: scaleY(1); }
+  body > #perguntas-frequentes details > summary:hover,
+  body > section .sba-faq details > summary:hover { color: #795a2b; background: #e6d8bc35; }
+  body > #perguntas-frequentes details:not([open]) > summary:hover i,
+  body > section .sba-faq details:not([open]) > summary:hover i { transform: translateY(2px) scale(1.1); background: #e5d1aa; border-color: #b18e57; }
+  body > #perguntas-frequentes details[open] > summary:hover i,
+  body > section .sba-faq details[open] > summary:hover i { transform: rotate(180deg) scale(1.08); background: #5d441e; }
+  body > #perguntas-frequentes details > p:hover,
+  body > section .sba-faq details > p:hover { background: #fff; border-left-color: #94713b; box-shadow: 0 8px 18px -14px #795a2b70; }
+}
+body > #perguntas-frequentes details > summary:active i,
+body > section .sba-faq details > summary:active i { box-shadow: 0 0 0 5px #b89c5a30; }
+@keyframes lp-faq-answer-in {
+  from { opacity: 0; transform: translateY(-7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* Anima o tamanho real do conteúdo em ambos os sentidos, quando disponível.
+   Sem suporte: details nativo permanece funcional, com entrada animada. */
+@supports selector(details::details-content) and (interpolate-size: allow-keywords) and (transition-behavior: allow-discrete) {
+  body > #perguntas-frequentes details,
+  body > section .sba-faq details { interpolate-size: allow-keywords; }
+  body > #perguntas-frequentes details::details-content,
+  body > section .sba-faq details::details-content {
+    block-size: 0;
+    opacity: 0;
+    overflow: clip;
+    transition: block-size .52s var(--lp-ease),opacity .34s ease,content-visibility .52s allow-discrete;
+  }
+  body > #perguntas-frequentes details[open]::details-content,
+  body > section .sba-faq details[open]::details-content { block-size: auto; opacity: 1; }
+  body > #perguntas-frequentes details[open] > p,
+  body > section .sba-faq details[open] > p { animation: none; }
+}
+@media (max-width: 767px) {
+  body > #perguntas-frequentes details > summary,
+  body > section .sba-faq details > summary { min-height: 72px; padding: 17px 15px; gap: 12px; }
+  body > #perguntas-frequentes details > summary i,
+  body > section .sba-faq details > summary i { width: 38px; height: 38px; flex-basis: 38px; }
+  body > #perguntas-frequentes details > p,
+  body > section .sba-faq details > p { margin: 0 13px 15px; padding: 15px; line-height: 1.75; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body > section :is(h1,h2,h3,h4), body > footer h3,
+  .sba-landing .sba-section-title { transform: none !important; }
+  body > #perguntas-frequentes details,
+  body > section .sba-faq details { transform: none !important; }
+  body > #perguntas-frequentes details > p,
+  body > section .sba-faq details > p { animation: none !important; }
+  body > #perguntas-frequentes details::details-content,
+  body > section .sba-faq details::details-content { transition: none !important; }
+}
+/* Fim v1.1 — apenas CSS. */
