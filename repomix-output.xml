@@ -6657,6 +6657,39 @@ Os artigos e as ferramentas do site são informativos, assinados pelos advogados
 </html>
 </file>
 
+<file path="publicacoes/licitacoes/PRESUNCAO-ABSOLUTA-OU-RELATIVA-DE-INEXEQUIBILIDADE.html">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inexequibilidade de Proposta em Licitação | SBA Advogados</title>
+  <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
+  <meta http-equiv="refresh" content="0; url=https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
+</head>
+<body>
+  <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">Clique aqui para continuar</a>.</p>
+</body>
+</html>
+</file>
+
+<file path="publicacoes/publicacoes.html">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publicações | SBA Advogados</title>
+  <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/">
+  <meta http-equiv="refresh" content="0; url=https://souzabarrosaraujo.adv.br/publicacoes/">
+  <script>location.replace("https://souzabarrosaraujo.adv.br/publicacoes/");</script>
+</head>
+<body>
+  <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/">Clique aqui para continuar</a>.</p>
+</body>
+</html>
+</file>
+
 <file path="CLAUDE.md">
 # Site institucional SBA Advogados — `souzabarrosaraujo.adv.br`
 
@@ -6779,8 +6812,10 @@ Hoje: 25 arquivos HTML — 19 páginas de conteúdo, a home, o hub e 4 redirecio
 | `sitemap.xml` | Central de Publicações e *Corrigir sitemap* | blocos `<url>` de artigos entram e saem pelo sistema |
 | `ferramentas/<área>/<slug>.html` com `sba-cms-id` | Central de Publicações (formato *Ferramenta interativa*) | igual aos artigos: editar aqui é sobrescrito |
 | `src/js/sba-ferramentas.js` | Central de Publicações, no commit de uma ferramenta, quando o motor muda | **gerado**; desenha qualquer ferramenta (simulador, checklist, questionário, calendário, fluxograma) a partir do JSON da página. Não edite |
-| Trechos entre `<!-- sba-lista:<área> [tese=<slug>] [estilo=claro\|escuro] [limite=N] -->` e `<!-- /sba-lista -->` | Central de Publicações, a **cada** publicação e despublicação, e no botão *Atualizar listas* do Mapa do site | lista automática dos artigos e ferramentas no ar. Fora das marcas a página é sua; **dentro**, é reescrito |
-| Trechos entre `<!-- sba-teses:<área> [estilo=claro\|escuro] [limite=N] -->` e `<!-- /sba-teses -->` | idem | cards das **páginas principais das teses** (landings no ar da área, em ordem alfabética). É o degrau PORTAL → TESE do cluster. Sem landing no ar, fica só um comentário (nada aparece) |
+| Trechos entre `<!-- sba-lista:<área> [tese=<slug>] [estilo=claro\|escuro] [limite=N] -->` e `<!-- /sba-lista -->` | Central de Publicações, a **cada** publicação e despublicação, e no botão *Atualizar o site* do Mapa do site | lista automática dos artigos e ferramentas no ar. Com `tese=`, **só** os daquela tese e sem a página pilar dela. Fora das marcas a página é sua; **dentro**, é reescrito |
+| Trechos entre `<!-- sba-teses:<área> [estilo=claro\|escuro] [limite=N] -->` e `<!-- /sba-teses -->` | idem | cards das **páginas pilar das teses** da área (rótulo = núcleo temático; ordem e texto definidos no sistema). É o degrau PORTAL → TESE do cluster. Sem pilar no ar, fica só um comentário (nada aparece) |
+| Trechos entre `<!-- sba-outros-temas:<área> tese=<slug> [limite=N] -->` e `<!-- /sba-outros-temas -->` | idem | na página de tema: "Explore outros temas", com os cards das pilares das **outras** teses da área. As landings geradas pela Central já trazem a marca |
+| Trechos entre `<!-- sba-portal:<área> -->` e `<!-- /sba-portal -->` | idem | no portal da área: navegação por tema, uma seção por **núcleo temático**, outros temas, ferramentas e publicações por tema. A marca é colada uma vez; o conteúdo é do sistema (migration 93) |
 
 **Listas automáticas.** Qualquer página feita à mão (home, `<área>/index.html`,
 `<área>/<tema>/index.html`) pode ganhar uma lista: basta colar as duas marcas onde a grade
@@ -6842,39 +6877,6 @@ cd "C:\CÓDIGO SISTEMA SBA\9.9- Download código-fonte-advogapro"; node "supabas
 
 E confira a prévia do editor de publicações, que usa o CSS real deste repositório.
 Nenhum desses testes toca no repositório remoto.
-</file>
-
-<file path="publicacoes/licitacoes/PRESUNCAO-ABSOLUTA-OU-RELATIVA-DE-INEXEQUIBILIDADE.html">
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Inexequibilidade de Proposta em Licitação | SBA Advogados</title>
-  <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
-  <meta http-equiv="refresh" content="0; url=https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
-</head>
-<body>
-  <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">Clique aqui para continuar</a>.</p>
-</body>
-</html>
-</file>
-
-<file path="publicacoes/publicacoes.html">
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Publicações | SBA Advogados</title>
-  <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/">
-  <meta http-equiv="refresh" content="0; url=https://souzabarrosaraujo.adv.br/publicacoes/">
-  <script>location.replace("https://souzabarrosaraujo.adv.br/publicacoes/");</script>
-</head>
-<body>
-  <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/">Clique aqui para continuar</a>.</p>
-</body>
-</html>
 </file>
 
 <file path="publicacoes/licitacoes/PRESUNÇÃO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">

@@ -156,8 +156,8 @@
            class="px-5 py-2 rounded-full border border-yellow-500 text-black hover:bg-yellow-500 hover:text-white font-medium transition duration-300 text-sm shadow">
           Falar com um advogado
         </a>
-        <button data-collapse-toggle="navbar-med" type="button" class="md:hidden p-2 text-black rounded focus:outline-none focus:ring-2 focus:ring-yellow-500 hover:bg-yellow-100 transition" aria-controls="navbar-med" aria-expanded="false">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <button data-collapse-toggle="navbar-med" type="button" class="md:hidden p-2 text-black rounded focus:outline-none focus:ring-2 focus:ring-yellow-500 hover:bg-yellow-100 transition" aria-controls="navbar-med" aria-expanded="false" aria-label="Abrir o menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
         </button>
@@ -166,7 +166,7 @@
         <ul class="flex flex-col md:flex-row md:space-x-8 mt-4 md:mt-0 text-sm font-medium">
           <li><a href="https://souzabarrosaraujo.adv.br/" class="nav-link">Início</a></li>
           <li><a href="#servicos" class="nav-link">Serviços</a></li>
-          <li><a href="#residencia" class="nav-link">Residência médica</a></li>
+          <li><a href="#residencia" class="nav-link">Temas</a></li>
           <li><a href="#artigos" class="nav-link">Artigos</a></li>
           <li><a href="#faq" class="nav-link">FAQ</a></li>
           <li><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="nav-link">Publicações</a></li>
@@ -265,7 +265,7 @@
           <p class="text-gray-600 text-sm mb-3">
             Reivindicação judicial e administrativa do auxílio-moradia (Lei 6.932/81) e do bônus de 10% na prova de residência para egressos do Programa Mais Médicos, além de discussões sobre carga horária e condições do programa.
           </p>
-          <a href="#residencia" class="text-yellow-700 font-medium text-sm">Ver landings específicas →</a>
+          <a href="#residencia" class="text-yellow-700 font-medium text-sm">Ver os temas →</a>
         </div>
 
         <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg hover:border-yellow-500 transition">
@@ -299,71 +299,94 @@
       </div>
     </section>
 
-    <!-- RESIDÊNCIA MÉDICA -->
-    <section id="residencia" aria-labelledby="h2-residencia" class="bg-[#faf7f0] rounded-2xl p-8 md:p-12 border border-yellow-500/30">
-      <h2 id="h2-residencia" class="text-3xl font-[Playfair Display] font-bold text-[#1a1a1a] mb-4">Foco em residência médica</h2>
-      <p class="text-gray-700 leading-relaxed max-w-3xl mb-6">
-        Dois temas concentram grande parte da demanda de médicos residentes que procuram o escritório. Para cada um deles mantemos página dedicada, com explicação da base legal, dos requisitos e do procedimento para reivindicação:
+    <!-- TEMAS — portal por núcleo temático. A Central de Publicações preenche a região com as
+         páginas pilar de cada tema, as ferramentas e as publicações por tema. Não edite entre as marcas. -->
+    <section id="residencia" aria-labelledby="h2-temas">
+      <h2 id="h2-temas" class="text-3xl font-[Playfair Display] font-bold text-[#1a1a1a] mb-4">Temas de Direito Médico</h2>
+      <p class="text-gray-700 leading-relaxed max-w-3xl mb-8">
+        Cada tema tem uma página principal, com a base legal, quem tem direito e o caminho para reivindicar, e conteúdos que aprofundam pontos específicos.
       </p>
-      <div class="grid md:grid-cols-2 gap-6">
-        <a href="https://souzabarrosaraujo.adv.br/direitomedico/auxilio_moradia_para_medicos_residentes/"
-           class="block bg-white rounded-xl p-6 shadow hover:shadow-lg border border-gray-100 hover:border-yellow-500 transition">
-          <h3 class="text-xl font-semibold mb-2 text-gray-900">Auxílio-Moradia para Médicos Residentes</h3>
-          <p class="text-gray-600 text-sm mb-3">
-            Quando o programa de residência não oferece moradia adequada, o pagamento do auxílio é obrigatório por força da Lei 6.932/81. Veja como reivindicar — inclusive valores retroativos.
-          </p>
-          <span class="text-yellow-700 font-medium">Ir para a página →</span>
-        </a>
-        <a href="https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/"
-           class="block bg-white rounded-xl p-6 shadow hover:shadow-lg border border-gray-100 hover:border-yellow-500 transition">
-          <h3 class="text-xl font-semibold mb-2 text-gray-900">Bônus de 10% na prova de residência (Mais Médicos)</h3>
-          <p class="text-gray-600 text-sm mb-3">
-            Egressos do Programa Mais Médicos têm direito ao acréscimo de 10% na nota da prova de acesso à residência médica. Entenda os requisitos e como garantir o benefício em concursos.
-          </p>
-          <span class="text-yellow-700 font-medium">Ir para a página →</span>
-        </a>
-      </div>
+      <!-- sba-portal:direitomedico -->
+      <nav aria-label="Encontre o seu tema" class="mb-10">
+        <ul class="flex flex-wrap gap-2 list-none p-0 m-0">
+          <li><a href="#sba-nucleo-residencia-medica" class="inline-block rounded-full border border-yellow-600/40 bg-white px-4 py-2 text-sm text-gray-800 hover:border-yellow-600 hover:text-yellow-700">Residência médica</a></li>
+          <li><a href="#sba-nucleo-programa-mais-medicos" class="inline-block rounded-full border border-yellow-600/40 bg-white px-4 py-2 text-sm text-gray-800 hover:border-yellow-600 hover:text-yellow-700">Programa Mais Médicos</a></li>
+        </ul>
+      </nav>
+      <section id="sba-nucleo-residencia-medica" class="mb-12" aria-labelledby="sba-nucleo-residencia-medica-t">
+        <h3 id="sba-nucleo-residencia-medica-t" class="text-2xl font-bold text-gray-900 mb-2">Residência médica</h3>
+        <p class="text-gray-600 mb-6">Direitos e questões jurídicas durante a formação em residência.</p>
+        <div class="grid md:grid-cols-2 gap-6">
+          <a href="https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
+            <span class="text-xs uppercase tracking-widest text-yellow-600">Residência médica</span>
+            <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Bônus de 10% para Médicos do Mais Médicos na Prova de Residência</h3>
+            <p class="text-sm text-gray-600">Pontuação adicional em processos seletivos de residência médica (PROVAB/Mais Médicos): editais, requisitos, requerimento, indeferimentos e recursos administrativos.</p>
+            <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ver o tema completo →</span>
+          </a>
+          <a href="https://souzabarrosaraujo.adv.br/direitomedico/auxilio_moradia_para_medicos_residentes/" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
+            <span class="text-xs uppercase tracking-widest text-yellow-600">Residência médica</span>
+            <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Auxílio-Moradia para Médicos Residentes</h3>
+            <p class="text-sm text-gray-600">Moradia e auxílio-moradia na residência médica, organizados por período normativo: regime anterior, regulamentação recente e procedimentos atuais.</p>
+            <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ver o tema completo →</span>
+          </a>
+        </div>
+      </section>
+      <section id="sba-nucleo-programa-mais-medicos" class="mb-12" aria-labelledby="sba-nucleo-programa-mais-medicos-t">
+        <h3 id="sba-nucleo-programa-mais-medicos-t" class="text-2xl font-bold text-gray-900 mb-2">Programa Mais Médicos</h3>
+        <p class="text-gray-600 mb-6">Direitos e obrigações dos participantes do programa.</p>
+        <div class="grid md:grid-cols-2 gap-6">
+          <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
+            <span class="text-xs uppercase tracking-widest text-yellow-600">Programa Mais Médicos</span>
+            <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Indenização Mais Médicos: critérios e valores</h3>
+            <p class="text-sm text-gray-600">Indenizações a participantes do Programa Mais Médicos conforme critérios territoriais, temporais e formativos: municípios abrangidos, ciclos, períodos de atuação, requerimento e indeferimentos.</p>
+            <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ver o tema completo →</span>
+          </a>
+          <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
+            <span class="text-xs uppercase tracking-widest text-yellow-600">Programa Mais Médicos</span>
+            <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Transferência e Remanejamento no Mais Médicos: Guia Completo</h3>
+            <p class="text-sm text-gray-600">Movimentação de participantes entre municípios: modalidades, hipóteses normativas, procedimento administrativo e indeferimentos.</p>
+            <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ver o tema completo →</span>
+          </a>
+        </div>
+      </section>
+      <section id="sba-publicacoes-por-tema" class="mb-12" aria-labelledby="sba-publicacoes-por-tema-t">
+        <h3 id="sba-publicacoes-por-tema-t" class="text-2xl font-bold text-gray-900 mb-2">Publicações por tema</h3>
+        <details class="rounded-xl border border-gray-200 bg-white p-4 mb-3">
+          <summary class="cursor-pointer font-semibold text-gray-900">Bônus de 10% para Médicos do Mais Médicos na Prova de Residência (1)</summary>
+          <ul class="mt-3 space-y-2">
+            <li><a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html" class="text-yellow-700 hover:underline">Bônus de 10% na Residência Médica: quem tem direito e como garantir (PROVAB e Mais Médicos)</a></li>
+          </ul>
+        </details>
+        <details class="rounded-xl border border-gray-200 bg-white p-4 mb-3">
+          <summary class="cursor-pointer font-semibold text-gray-900">Auxílio-Moradia para Médicos Residentes (1)</summary>
+          <ul class="mt-3 space-y-2">
+            <li><a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html" class="text-yellow-700 hover:underline">Auxílio-moradia retroativo: como calcular</a></li>
+          </ul>
+        </details>
+        <details class="rounded-xl border border-gray-200 bg-white p-4 mb-3">
+          <summary class="cursor-pointer font-semibold text-gray-900">Transferência e Remanejamento no Mais Médicos: Guia Completo (1)</summary>
+          <ul class="mt-3 space-y-2">
+            <li><a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-de-municipio-no-mais-medicos.html" class="text-yellow-700 hover:underline">Transferência de Município no Programa Mais Médicos: quando é possível e como pedir</a></li>
+          </ul>
+        </details>
+      </section>
+      <!-- /sba-portal -->
     </section>
 
     <!-- ARTIGOS -->
     <section id="artigos" aria-labelledby="h2-artigos">
-      <h2 id="h2-artigos" class="text-3xl font-[Playfair Display] font-bold text-[#1a1a1a] mb-6">Artigos e guias</h2>
+      <h2 id="h2-artigos" class="text-3xl font-[Playfair Display] font-bold text-[#1a1a1a] mb-6">Publicações recentes</h2>
       <p class="text-gray-700 max-w-3xl mb-6">
         Publicamos análises voltadas a orientar médicos, residentes e pacientes sobre temas concretos do Direito Médico:
       </p>
-      <!-- Hubs das teses: a Central de Publicações preenche com a página principal (landing) de cada tese no ar. Não edite entre as marcas. -->
-      <div class="mb-6">
-      <!-- sba-teses:direitomedico -->
+      <!-- sba-lista:direitomedico limite=6 -->
       <div class="grid md:grid-cols-2 gap-6">
-        <a href="https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
-          <span class="text-xs uppercase tracking-widest text-yellow-600">Residência médica</span>
-          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Bônus de 10% para Médicos do Mais Médicos na Prova de Residência</h3>
-          <p class="text-sm text-gray-600">Pontuação adicional em processos seletivos de residência médica (PROVAB/Mais Médicos): editais, requisitos, requerimento, indeferimentos e recursos administrativos.</p>
-          <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ver o tema completo →</span>
+        <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
+          <span class="text-xs uppercase tracking-widest text-yellow-600">Direito Médico</span>
+          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Auxílio-moradia retroativo: como calcular</h3>
+          <p class="text-sm text-gray-600">Como calcular o auxílio-moradia retroativo da residência médica: meses no prazo de 5 anos, 30% da bolsa bruta até 20/10/2025, 10% depois, exemplo e simulador.</p>
+          <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ler o artigo →</span>
         </a>
-        <a href="https://souzabarrosaraujo.adv.br/direitomedico/auxilio_moradia_para_medicos_residentes/" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
-          <span class="text-xs uppercase tracking-widest text-yellow-600">Residência médica</span>
-          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Auxílio-Moradia para Médicos Residentes</h3>
-          <p class="text-sm text-gray-600">Moradia e auxílio-moradia na residência médica, organizados por período normativo: regime anterior, regulamentação recente e procedimentos atuais.</p>
-          <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ver o tema completo →</span>
-        </a>
-        <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
-          <span class="text-xs uppercase tracking-widest text-yellow-600">Programa Mais Médicos</span>
-          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Indenizações e benefícios do Programa Mais Médicos: o que o médico precisa saber</h3>
-          <p class="text-sm text-gray-600">Entenda os critérios para receber integralmente a indenização no Mais Médicos valores das parcelas e benefícios no Programa Mais Médicos.</p>
-          <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ver o tema completo →</span>
-        </a>
-        <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
-          <span class="text-xs uppercase tracking-widest text-yellow-600">Programa Mais Médicos</span>
-          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer</h3>
-          <p class="text-sm text-gray-600">Saiba como solicitar transferência/remanejamento no Mais Médicos, quais documentos são necessários e como recorrer de uma negativa. Guia completo para médicos.</p>
-          <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ver o tema completo →</span>
-        </a>
-      </div>
-      <!-- /sba-teses -->
-      </div>
-      <!-- sba-lista:direitomedico -->
-      <div class="grid md:grid-cols-2 gap-6">
         <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
           <span class="text-xs uppercase tracking-widest text-yellow-600">Direito Médico</span>
           <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Erro Médico: Quando Cabe Indenização?</h3>
@@ -371,21 +394,15 @@
           <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ler o artigo →</span>
         </a>
         <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
-          <span class="text-xs uppercase tracking-widest text-yellow-600">Mais Médicos</span>
-          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer</h3>
+          <span class="text-xs uppercase tracking-widest text-yellow-600">Direito Médico</span>
+          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Transferência e Remanejamento no Mais Médicos: Guia Completo</h3>
           <p class="text-sm text-gray-600">Saiba como solicitar transferência/remanejamento no Mais Médicos, quais documentos são necessários e como recorrer de uma negativa. Guia completo para médicos.</p>
           <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ler o artigo →</span>
         </a>
         <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
-          <span class="text-xs uppercase tracking-widest text-yellow-600">Mais Médicos – Indenizações</span>
-          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Indenizações e benefícios do Programa Mais Médicos: o que o médico precisa saber</h3>
-          <p class="text-sm text-gray-600">Entenda os critérios para receber integralmente a indenização no Mais Médicos valores das parcelas e benefícios no Programa Mais Médicos.</p>
-          <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ler o artigo →</span>
-        </a>
-        <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
           <span class="text-xs uppercase tracking-widest text-yellow-600">Direito Médico</span>
-          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Auxílio-Moradia para Médicos Residentes: guia jurídico atualizado</h3>
-          <p class="text-sm text-gray-600">Auxílio-moradia na residência médica: base legal (Lei 6.932/81 e Resolução CNRM), quem tem direito, valor, prazo prescricional e o passo a passo para reivindicar administrativa ou judicialmente.</p>
+          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Indenização Mais Médicos: critérios e valores</h3>
+          <p class="text-sm text-gray-600">Entenda os critérios para receber integralmente a indenização no Mais Médicos valores das parcelas e benefícios no Programa Mais Médicos.</p>
           <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ler o artigo →</span>
         </a>
         <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
@@ -437,7 +454,7 @@
         <div class="border border-gray-200 rounded-lg p-4"><strong>Código Civil (Lei 10.406/2002)</strong> — arts. 186, 927 e 951: fundamento da responsabilidade civil.</div>
         <div class="border border-gray-200 rounded-lg p-4"><strong>Código de Defesa do Consumidor (Lei 8.078/1990)</strong> — art. 14, §4º: responsabilidade objetiva de instituições e subjetiva dos profissionais liberais.</div>
         <div class="border border-gray-200 rounded-lg p-4"><strong>Lei 8.080/1990</strong> — Lei Orgânica do SUS, base para ações contra o poder público em saúde.</div>
-        <div class="border border-gray-200 rounded-lg p-4"><strong>Lei 6.932/1981</strong> — regime jurídico da residência médica, incluindo auxílio-moradia.</div>
+        <div class="border border-gray-200 rounded-lg p-4"><strong>Lei 6.932/1981</strong> — regime jurídico da residência médica, incluindo moradia e auxílio-moradia, regulamentados pelo Decreto 12.681/2025.</div>
         <div class="border border-gray-200 rounded-lg p-4"><strong>Lei 12.871/2013 (Mais Médicos)</strong> — bônus de 10% na prova de residência para egressos do programa.</div>
         <div class="border border-gray-200 rounded-lg p-4"><strong>Lei 12.842/2013 (Ato Médico)</strong> — atividades privativas do médico.</div>
         <div class="border border-gray-200 rounded-lg p-4"><strong>Resoluções do CFM</strong> e Código de Ética Médica — parâmetros para a conduta profissional e processos ético-disciplinares.</div>
