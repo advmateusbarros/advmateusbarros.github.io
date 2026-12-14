@@ -90,6 +90,7 @@ src/
   css/
     artigo-plus.css
     artigo.css
+    landingpremium.css
     style.css
   images/
     about/
@@ -1938,174 +1939,6 @@ Esse aspecto deverá ser examinado previamente, considerando o histórico de atu
 <script src="../../src/js/head.js" defer></script>
 </body>
 </html>
-</file>
-
-<file path="publicacoes/indice.json">
-{
- "versao": 1,
- "itens": [
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-terceirizacao.html",
-   "titulo": "Fim da escala 6x1 nos contratos de terceirização: quem deverá arcar com os novos custos?",
-   "rotulo": "Direito do Trabalho para empresas",
-   "area": "trabalhista",
-   "tese": "",
-   "data": "2026-12-08",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/medicos-clt-horas-extras.html",
-   "titulo": "Fim da escala 6x1: Médicos contratados pela CLT terão direito a horas extras após o fim da escala 6x1?",
-   "rotulo": "Direito médico do Trabalho",
-   "area": "trabalhista",
-   "tese": "",
-   "data": "2026-12-08",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-empresas.html",
-   "titulo": "Fim da escala 6x1: o que muda para as empresas? Entenda os novos limites, os prazos de adequação e os cuidados que devem ser adotados",
-   "rotulo": "Direito do Trabalho para Empresas",
-   "area": "trabalhista",
-   "tese": "",
-   "data": "2026-12-08",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/empregados-21-mil-horas-extras.html",
-   "titulo": "Quem ganha acima de R$ 21 mil perde as horas extras? Entenda a nova regra:",
-   "rotulo": "Direito do Trabalho para empresas",
-   "area": "trabalhista",
-   "tese": "",
-   "data": "2026-12-08",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade.html",
-   "titulo": "Erro Médico: Quando Cabe Indenização?",
-   "rotulo": "Direito Médico",
-   "area": "direitomedico",
-   "tese": "",
-   "data": "2026-12-07",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html",
-   "titulo": "Preço Muito Baixo na Licitação? Saiba Como Defender Sua Proposta",
-   "rotulo": "Licitações e Contratos Administrativos",
-   "area": "licitacoes",
-   "tese": "",
-   "data": "2026-12-07",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html",
-   "titulo": "Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer",
-   "rotulo": "Mais Médicos",
-   "area": "direitomedico",
-   "tese": "transferencia-remanejamento",
-   "data": "2026-12-07",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html",
-   "titulo": "Indenizações e benefícios do Programa Mais Médicos: o que o médico precisa saber",
-   "rotulo": "Mais Médicos – Indenizações",
-   "area": "direitomedico",
-   "tese": "indenizacao-mais-medicos",
-   "data": "2026-12-04",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html",
-   "titulo": "Auxílio-Moradia para Médicos Residentes: guia jurídico atualizado",
-   "rotulo": "Direito Médico",
-   "area": "direitomedico",
-   "tese": "auxilio-moradia-residentes",
-   "data": "2026-07-28",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html",
-   "titulo": "Bônus de 10% na Residência Médica: quem tem direito e como garantir (PROVAB e Mais Médicos)",
-   "rotulo": "Direito Médico",
-   "area": "direitomedico",
-   "tese": "bonificacao-residencia-medica",
-   "data": "2026-07-28",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html",
-   "titulo": "Como Evitar Ser Desclassificado em Licitações: guia estratégico (Lei 14.133/2021)",
-   "rotulo": "Licitações e Contratos Administrativos",
-   "area": "licitacoes",
-   "tese": "",
-   "data": "2026-07-28",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/como-pagar-menos-impostos-legalmente.html",
-   "titulo": "Como Pagar Menos Impostos Legalmente: guia de planejamento tributário para empresas",
-   "rotulo": "Direito Tributário",
-   "area": "tributario",
-   "tese": "planejamento-tributario",
-   "data": "2026-07-28",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/iss-fixo-sociedades-uniprofissionais.html",
-   "titulo": "ISS Fixo para Sociedades Uniprofissionais: como não pagar ISS sobre o faturamento",
-   "rotulo": "Direito Tributário",
-   "area": "tributario",
-   "tese": "iss-fixo-sociedades-uniprofissionais",
-   "data": "2026-07-28",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/criminal/prisao-em-flagrante-primeiras-24-horas.html",
-   "titulo": "Prisão em Flagrante: o que fazer nas primeiras 24 horas",
-   "rotulo": "Direito Criminal",
-   "area": "criminal",
-   "tese": "",
-   "data": "2026-07-28",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/recuperacao-de-creditos-tributarios.html",
-   "titulo": "Recuperação de Créditos Tributários: como sua empresa pode reaver impostos pagos a mais",
-   "rotulo": "Direito Tributário",
-   "area": "tributario",
-   "tese": "recuperacao-de-creditos-tributarios",
-   "data": "2026-07-28",
-   "imagem": "",
-   "tipo": "artigo"
-  },
-  {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-de-municipio-no-mais-medicos.html",
-   "titulo": "Transferência de Município no Programa Mais Médicos: quando é possível e como pedir",
-   "rotulo": "Direito Médico",
-   "area": "direitomedico",
-   "tese": "transferencia-remanejamento",
-   "data": "2026-07-28",
-   "imagem": "",
-   "tipo": "artigo"
-  }
- ]
-}
 </file>
 
 <file path="src/css/artigo-plus.css">
@@ -4709,6 +4542,174 @@ Nesse contexto, a assessoria jurídica trabalhista preventiva desempenha importa
 </html>
 </file>
 
+<file path="publicacoes/indice.json">
+{
+ "versao": 1,
+ "itens": [
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-terceirizacao.html",
+   "titulo": "Fim da escala 6x1 nos contratos de terceirização: quem deverá arcar com os novos custos?",
+   "rotulo": "Direito do Trabalho para empresas",
+   "area": "trabalhista",
+   "tese": "fim-da-escala-6x1",
+   "data": "2026-12-08",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/medicos-clt-horas-extras.html",
+   "titulo": "Fim da escala 6x1: Médicos contratados pela CLT terão direito a horas extras após o fim da escala 6x1?",
+   "rotulo": "Direito médico do Trabalho",
+   "area": "trabalhista",
+   "tese": "fim-da-escala-6x1",
+   "data": "2026-12-08",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-empresas.html",
+   "titulo": "Fim da escala 6x1: o que muda para as empresas? Entenda os novos limites, os prazos de adequação e os cuidados que devem ser adotados",
+   "rotulo": "Direito do Trabalho para Empresas",
+   "area": "trabalhista",
+   "tese": "fim-da-escala-6x1",
+   "data": "2026-12-08",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/empregados-21-mil-horas-extras.html",
+   "titulo": "Quem ganha acima de R$ 21 mil perde as horas extras? Entenda a nova regra:",
+   "rotulo": "Direito do Trabalho para empresas",
+   "area": "trabalhista",
+   "tese": "fim-da-escala-6x1",
+   "data": "2026-12-08",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade.html",
+   "titulo": "Erro Médico: Quando Cabe Indenização?",
+   "rotulo": "Direito Médico",
+   "area": "direitomedico",
+   "tese": "",
+   "data": "2026-12-07",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html",
+   "titulo": "Preço Muito Baixo na Licitação? Saiba Como Defender Sua Proposta",
+   "rotulo": "Licitações e Contratos Administrativos",
+   "area": "licitacoes",
+   "tese": "",
+   "data": "2026-12-07",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html",
+   "titulo": "Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer",
+   "rotulo": "Mais Médicos",
+   "area": "direitomedico",
+   "tese": "transferencia-remanejamento",
+   "data": "2026-12-07",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html",
+   "titulo": "Indenizações e benefícios do Programa Mais Médicos: o que o médico precisa saber",
+   "rotulo": "Mais Médicos – Indenizações",
+   "area": "direitomedico",
+   "tese": "indenizacao-mais-medicos",
+   "data": "2026-12-04",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html",
+   "titulo": "Auxílio-moradia retroativo: como calcular",
+   "rotulo": "Direito Médico",
+   "area": "direitomedico",
+   "tese": "auxilio-moradia-residentes",
+   "data": "2026-07-28",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html",
+   "titulo": "Bônus de 10% na Residência Médica: quem tem direito e como garantir (PROVAB e Mais Médicos)",
+   "rotulo": "Direito Médico",
+   "area": "direitomedico",
+   "tese": "bonificacao-residencia-medica",
+   "data": "2026-07-28",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html",
+   "titulo": "Como Evitar Ser Desclassificado em Licitações: guia estratégico (Lei 14.133/2021)",
+   "rotulo": "Licitações e Contratos Administrativos",
+   "area": "licitacoes",
+   "tese": "",
+   "data": "2026-07-28",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/como-pagar-menos-impostos-legalmente.html",
+   "titulo": "Como Pagar Menos Impostos Legalmente: guia de planejamento tributário para empresas",
+   "rotulo": "Direito Tributário",
+   "area": "tributario",
+   "tese": "planejamento-tributario",
+   "data": "2026-07-28",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/iss-fixo-sociedades-uniprofissionais.html",
+   "titulo": "ISS Fixo para Sociedades Uniprofissionais: como não pagar ISS sobre o faturamento",
+   "rotulo": "Direito Tributário",
+   "area": "tributario",
+   "tese": "iss-fixo-sociedades-uniprofissionais",
+   "data": "2026-07-28",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/criminal/prisao-em-flagrante-primeiras-24-horas.html",
+   "titulo": "Prisão em Flagrante: o que fazer nas primeiras 24 horas",
+   "rotulo": "Direito Criminal",
+   "area": "criminal",
+   "tese": "",
+   "data": "2026-07-28",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/recuperacao-de-creditos-tributarios.html",
+   "titulo": "Recuperação de Créditos Tributários: como sua empresa pode reaver impostos pagos a mais",
+   "rotulo": "Direito Tributário",
+   "area": "tributario",
+   "tese": "recuperacao-de-creditos-tributarios",
+   "data": "2026-07-28",
+   "imagem": "",
+   "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-de-municipio-no-mais-medicos.html",
+   "titulo": "Transferência de Município no Programa Mais Médicos: quando é possível e como pedir",
+   "rotulo": "Direito Médico",
+   "area": "direitomedico",
+   "tese": "transferencia-remanejamento",
+   "data": "2026-07-28",
+   "imagem": "",
+   "tipo": "artigo"
+  }
+ ]
+}
+</file>
+
 <file path="src/css/artigo.css">
 /* Fonte padrão para corpo do artigo */
 article {
@@ -4941,6 +4942,566 @@ article h1 span.destaque-span
   font-weight: 800;                 /* equivale a font-bold */
   text-shadow: 0 1px 1px rgba(0, 0, 0, 0.08); /* equivale a drop-shadow-sm */
 }
+</file>
+
+<file path="src/css/landingpremium.css">
+/* SBA ADVOGADOS | LANDING PREMIUM v1.1
+   Tema independente, sem JavaScript adicional.
+   Importar por último no <head> das landings compatíveis.
+   Contrato piloto: bonificação na residência médica (HTML original).
+   Os seletores .sba-* são pontos de extensão para futuros templates.
+   Não altera links, dados, eventos, conteúdo, nem marcadores do CMS.
+   Os seletores estruturais do piloto devem ser substituídos por classes
+   semânticas quando o gerador de landings for padronizado. */
+
+/* 01 — Tokens e reset localizado ----------------------------------------- */
+:root {
+  --lp-ink: #171c1b;
+  --lp-deep: #101514;
+  --lp-dark: #202725;
+  --lp-paper: #f6f3ec;
+  --lp-white: #fffcf6;
+  --lp-gold: #c6a36a;
+  --lp-gold-light: #e5cc9a;
+  --lp-gold-dark: #795a2b;
+  --lp-muted: #535a55;
+  --lp-line: #ded6c7;
+  --lp-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --lp-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --lp-width: 1180px;
+  --lp-gutter: clamp(20px, 4.4vw, 76px);
+  --lp-section: clamp(60px, 7.5vw, 116px);
+  --lp-radius: 18px;
+  --lp-ease: cubic-bezier(.22, 1, .36, 1);
+  --lp-shadow: 0 20px 48px -26px #25251e4d;
+  --lp-header-height: 82px;
+}
+html { scroll-padding-top: calc(var(--lp-header-height) + 18px); }
+body { margin: 0; background: var(--lp-paper); color: var(--lp-ink); font-family: var(--lp-sans); font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+body *, body *::before, body *::after { box-sizing: border-box; }
+body img { max-width: 100%; }
+body a { text-decoration: none; }
+body a:focus-visible, body button:focus-visible, body summary:focus-visible, body input:focus-visible, body select:focus-visible, body textarea:focus-visible { outline: 3px solid #b18b4d; outline-offset: 5px; }
+body > section, body > footer { --lp-section-bg: var(--lp-paper); --lp-section-ink: var(--lp-ink); --lp-section-muted: var(--lp-muted); --lp-section-accent: var(--lp-gold-dark); --lp-section-card: var(--lp-white); --lp-section-line: var(--lp-line); position: relative; isolation: isolate; color: var(--lp-section-ink); background: var(--lp-section-bg); padding: var(--lp-section) max(var(--lp-gutter), calc((100% - var(--lp-width))/2)) !important; }
+body > section > div:not(.absolute) { position: relative; min-width: 0; }
+body > section :is(p,li,blockquote,span).text-gray-200, body > section :is(p,li,blockquote,span).text-gray-300, body > section :is(p,li,blockquote,span).text-gray-400, body > section :is(p,li,blockquote,span).text-gray-500, body > section :is(div,ul).text-gray-300, body > section :is(div,ul).text-gray-400 { color: var(--lp-section-muted); }
+body > section :is(strong,span).text-white, body > section strong { color: var(--lp-section-ink); font-weight: 650; }
+body > section [class*="text-[#C7A248]"] { color: var(--lp-section-accent); }
+body > section :is(p,blockquote) { font-size: clamp(.97rem, 1.05vw, 1.075rem); line-height: 1.8; text-wrap: pretty; overflow-wrap: anywhere; }
+body > section :is(h1,h2,h3) { overflow-wrap: anywhere; }
+body > section h2[class], body > section h3.gradient-text-glow, .sba-landing .sba-section-title { font-family: var(--lp-serif); font-size: clamp(2rem, 4vw, 3.6rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.13; text-transform: none; text-wrap: balance; color: var(--lp-section-ink); -webkit-text-fill-color: currentColor; background: none; filter: none; text-shadow: none; display: block; margin: 0 0 1.15rem; transform: none; }
+body > section h2::before, body > section h3.gradient-text-glow::before, .sba-section-title::before { content: ""; display: block; width: 44px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, var(--lp-section-accent, var(--lp-gold)), transparent); margin: 0 0 18px; transform-origin: left; transition: width .55s var(--lp-ease); }
+body > section .text-center > :is(h2,h3.gradient-text-glow)::before, body > section h2.text-center::before { margin-inline: auto; }
+body > section .gradient-text-glow::after { display: none; }
+body > section .gradient-text-glow:hover { transform: none; letter-spacing: -.045em; }
+body > section h2[class].gradient-text-glow { color: var(--lp-section-ink); -webkit-text-fill-color: currentColor; background: none; }
+body > section > .text-center:not([class*="mt-"]) { margin-bottom: clamp(30px,4vw,56px); }
+body > section > .text-center > p, body > section > div > .text-center > p { max-width: 68ch; margin-inline: auto; }
+body > section > div[class*="mt-"] { margin-top: clamp(30px,4vw,56px); }
+/* As manchas antigas são puramente decorativas. Mantemos o DOM intacto. */
+body > section:not(#home) > div.absolute.pointer-events-none[aria-hidden="true"],
+body > section:not(#home) > div.absolute.pointer-events-none:empty { display: none; }
+body > section .grid { min-width: 0; }
+body > section .grid > * { min-width: 0; }
+/* AOS existente continua ativo. Sem a biblioteca, o conteúdo continua visível. */
+body [data-aos]:not(.aos-init) { opacity: 1; transform: none; }
+
+/* 02 — Cabeçalho e breadcrumbs ------------------------------------------ */
+body > header[class] { position: fixed; inset: 0 0 auto; z-index: 50; background: #111816f5; color: #fff; border: 0; border-bottom: 1px solid #c6a36a40; box-shadow: 0 12px 40px #10151423; -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); }
+body > header > div:first-child { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: var(--lp-header-height); max-width: 1440px; margin-inline: auto; padding: 12px var(--lp-gutter) !important; }
+body > header > div:first-child > a:first-child { flex-shrink: 0; display: flex; align-items: center; }
+body > header > div:first-child > a:first-child img { width: auto; height: 49px; max-width: 185px; object-fit: contain; filter: none; }
+body > header nav { align-items: center; gap: clamp(12px, 1.7vw, 24px); font-size: .8rem; font-weight: 550; letter-spacing: .01em; }
+body > header nav a, body > header #mobile-menu > a { position: relative; color: #deded7; transition: color .25s ease; }
+body > header nav a::after { content: ""; position: absolute; bottom: -7px; left: 0; right: 0; height: 1px; background: var(--lp-gold-light); transform: scaleX(0); transform-origin: right; transition: transform .35s var(--lp-ease); }
+body > header nav a:hover::after, body > header nav a:focus-visible::after { transform: scaleX(1); transform-origin: left; }
+body > header nav a:hover, body > header #mobile-menu > a:hover { color: var(--lp-gold-light); }
+body > header #menu-toggle { min-width: 46px; min-height: 46px; border: 1px solid #c6a36a55; border-radius: 12px; color: var(--lp-gold-light); background: #ffffff08; font-size: 1.35rem; cursor: pointer; }
+body > header #mobile-menu { max-height: calc(100vh - var(--lp-header-height)); max-height: calc(100dvh - var(--lp-header-height)); overflow-y: auto; background: #17201e; border-color: #c6a36a44; padding: 12px var(--lp-gutter) 24px; }
+body > header #mobile-menu > a { display: block; padding: 9px 0; border-bottom: 1px solid #ffffff13; }
+body > header #mobile-menu.hidden { display: none !important; }
+body > nav[aria-label="breadcrumb"] { position: relative; z-index: 2; max-width: none; margin: 0; padding: calc(var(--lp-header-height) + 16px) max(var(--lp-gutter), calc((100% - var(--lp-width))/2)) 15px !important; background: var(--lp-deep); color: #b6bcb3; font-size: .78rem; border-bottom: 1px solid #ffffff16; }
+body > nav[aria-label="breadcrumb"] ol { display: flex; align-items: center; flex-wrap: wrap; list-style: none; gap: 8px; padding: 0; margin: 0; }
+body > nav[aria-label="breadcrumb"] a { color: #c5c8bf; }
+body > nav[aria-label="breadcrumb"] a:hover { color: var(--lp-gold-light); text-decoration: underline; text-underline-offset: 4px; }
+body > nav[aria-label="breadcrumb"] [aria-current] { color: var(--lp-gold-light); }
+
+/* 03 — Superfícies escuras e hero --------------------------------------- */
+body > #home, body > #sobre, body > #advogado, body > #perguntas-frequentes + section, body > footer, .sba-landing .sba-section--dark { --lp-section-bg: var(--lp-deep); --lp-section-ink: #f6f0e4; --lp-section-muted: #c4c9bf; --lp-section-accent: var(--lp-gold-light); --lp-section-card: #202a27; --lp-section-line: #bd9b6350; background: var(--lp-section-bg); color: var(--lp-section-ink); }
+body > #home { min-height: clamp(530px, 48vw, 720px); display: grid; align-items: center; overflow: hidden; background: radial-gradient(ellipse at 84% 38%,#35423a 0,transparent 47%), linear-gradient(120deg,#111715 20%,#1e2925 100%); padding-block: clamp(70px,8vw,120px) !important; }
+body > #home > .absolute:first-child { position: absolute; inset: 0; z-index: -2; background-size: cover; background-position: center; opacity: .23; filter: grayscale(.75) contrast(1.05); }
+body > #home > .absolute:nth-child(2) { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,#101715f5 5%,#101715a6 58%,#10171510); }
+body > #home::before { content: ""; position: absolute; z-index: -1; width: min(53vw,700px); aspect-ratio: 1; right: -9%; top: 50%; translate: 0 -50%; border: 1px solid #d6b77d30; border-radius: 50%; box-shadow: 0 0 0 40px #c6a36a09,0 0 0 80px #c6a36a09,0 0 0 120px #c6a36a07; pointer-events: none; animation: lp-orbit 8s ease-in-out 2 alternate both; }
+body > #home::after { content: ""; position: absolute; inset: auto 0 0; height: 2px; background: linear-gradient(90deg,transparent,#d4b579,transparent); background-size: 200% 100%; animation: lp-flow 5s ease-in-out 3; pointer-events: none; }
+body > #home > div.relative { width: 100%; max-width: var(--lp-width); margin: 0 auto; text-align: left; z-index: 1; }
+body > #home > div.relative > img { width: clamp(125px,16vw,205px); height: auto; display: block; margin: 0 0 27px; filter: none; animation: lp-intro .75s var(--lp-ease) both; }
+body > #home h1 { color: var(--lp-gold-light); font-family: var(--lp-serif); font-size: clamp(2.65rem,4.3vw,4.25rem); font-weight: 500; line-height: 1.075; letter-spacing: -.055em; margin: 0 0 26px; max-width: 880px; text-wrap: pretty; animation: lp-intro .85s .08s var(--lp-ease) both; }
+body > #home h1 span { color: #f8f4eb; font-weight: inherit; }
+body > #home p:first-of-type { max-width: 63ch; margin: 0 0 28px; font-size: clamp(1rem,1.35vw,1.21rem); font-style: normal; padding: 0; animation: lp-intro .85s .16s var(--lp-ease) both; }
+body > #home a { margin: 0; animation: lp-intro .85s .23s var(--lp-ease) both; }
+body > #home p:last-child { max-width: 75ch; margin: 27px 0 0; padding: 0; font-size: .76rem; letter-spacing: .075em; line-height: 1.7; color: #bdc5b9; }
+
+/* 04 — Botões / microinterações (sem trocar href ou evento) -------------- */
+body > section a[class*="bg-[#C7A248]"], body > header a[class*="bg-[#C7A248]"], .sba-landing .sba-button--primary, .sba-landing [data-sba-cta] { position: relative; isolation: isolate; display: inline-flex; justify-content: center; align-items: center; gap: 12px; max-width: 100%; min-height: 52px; padding: 14px 25px; border: 1px solid #b59460; border-radius: 9px; background: linear-gradient(115deg,#e5cd9b,#bd985f); color: #1b2019; font: 650 .96rem/1.4 var(--lp-sans); text-align: center; white-space: normal; box-shadow: 0 8px 20px -12px #141810a6; overflow: hidden; transition: translate .3s var(--lp-ease), box-shadow .3s, background-color .3s, border-color .3s; }
+body > header a[class*="bg-[#C7A248]"] { min-height: 44px; padding: 9px 17px; font-size: .82rem; }
+body > section a[class*="bg-[#C7A248]"]::before, body > header a[class*="bg-[#C7A248]"]::before, .sba-button--primary::before { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(110deg,transparent 20%,#fff8 47%,transparent 72%); translate: -120% 0; transition: translate .65s var(--lp-ease); pointer-events: none; }
+body > section a[class*="bg-[#C7A248]"] i, body > header a[class*="bg-[#C7A248]"] i { flex-shrink: 0; font-size: 1.14em; transition: transform .35s var(--lp-ease); }
+body > section a[class*="bg-[#C7A248]"]:active, body > header a[class*="bg-[#C7A248]"]:active { translate: 0 1px; }
+@media (hover:hover) and (pointer:fine) {
+  body > section a[class*="bg-[#C7A248]"]:hover, body > header a[class*="bg-[#C7A248]"]:hover, .sba-landing .sba-button--primary:hover { transform: none; translate: 0 -3px; box-shadow: 0 15px 28px -14px #9e784d9c; border-color: #f1d8a0; color: #131813; }
+  body > section a[class*="bg-[#C7A248]"]:hover::before, body > header a[class*="bg-[#C7A248]"]:hover::before, .sba-button--primary:hover::before { translate: 120% 0; }
+  body > section a[class*="bg-[#C7A248]"]:hover i, body > header a[class*="bg-[#C7A248]"]:hover i { transform: translateX(3px) rotate(-6deg); }
+}
+body > section a:not([class*="bg-[#C7A248]"]):not(.group), body > footer a { text-underline-offset: 4px; transition: color .25s ease; }
+
+/* 05 — Benefícios e fundamentação legal --------------------------------- */
+body > #home + section { background: var(--lp-white); }
+body > #home + section > .grid, body > #sobre + section > .grid, body > #advogado > .grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(28px,5vw,72px); align-items: center; max-width: var(--lp-width); margin-inline: auto; }
+body > #home + section > .grid > div:first-child { display: grid; gap: 0; }
+body > #home + section > .grid > div:first-child > div { display: flex; align-items: center; gap: 18px; padding: 20px 0; margin: 0; border-bottom: 1px solid var(--lp-line); transition: translate .35s var(--lp-ease); }
+body > #home + section > .grid > div:first-child > div:first-child { border-top: 1px solid var(--lp-line); }
+body > #home + section > .grid > div:first-child > div > div, body > #sobre .grid > div > div { display: grid; place-items: center; flex: 0 0 48px; width: 48px; height: 48px; border-radius: 12px; background: #c6a36a20; color: var(--lp-section-accent); box-shadow: none; transition: transform .38s var(--lp-ease), background .25s; }
+body > #home + section > .grid > div:last-child, body > #sobre + section > .grid > div:last-child, .sba-landing .sba-callout { position: relative; background: #202b27; color: #f6f0e4; padding: clamp(24px,4vw,44px) !important; border: 1px solid #c6a36a5c; border-radius: var(--lp-radius); box-shadow: var(--lp-shadow); overflow: hidden; }
+body > #home + section > .grid > div:last-child::before, body > #sobre + section > .grid > div:last-child::before { content: ""; position: absolute; top: 0; left: 0; width: 80px; height: 3px; background: var(--lp-gold-light); transition: width .5s var(--lp-ease); }
+body > #home + section > .grid > div:last-child :is(p,blockquote,strong,h3,i), body > #sobre + section > .grid > div:last-child :is(p,blockquote,strong,h3,i) { color: #e8e6d9; }
+body > #home + section > .grid > div:last-child h3 { font-family: var(--lp-serif); font-size: clamp(1.55rem,2.4vw,2.15rem); font-weight: 500; color: var(--lp-gold-light); line-height: 1.25; display: flex; align-items: center; gap: 13px; margin: 0 0 20px; }
+body > #home + section > .grid > div:last-child p + p { margin-top: 14px; }
+body > #sobre + section > .grid > div:last-child .absolute { display: none; }
+body > #sobre + section > .grid > div:last-child > div:last-child { display: flex; align-items: flex-start; gap: 16px; }
+body > #sobre + section > .grid > div:last-child i { flex-shrink: 0; color: var(--lp-gold-light); animation: none; }
+body > #sobre + section > .grid > div:first-child p { text-align: left; }
+@media (hover:hover) and (pointer:fine) {
+  body > #home + section > .grid > div:first-child > div:hover { transform: none; translate: 5px 0; }
+  body > #home + section > .grid > div:first-child > div:hover > div, body > #sobre .grid > div:hover > div { transform: rotate(-7deg) scale(1.08); background: #c6a36a37; }
+  body > #home + section > .grid > div:last-child:hover::before, body > #sobre + section > .grid > div:last-child:hover::before { width: 100%; }
+}
+
+/* 06 — Cards de documentos, tese, conteúdo e ferramentas ---------------- */
+body > #documentos { background: #efece3; }
+body > #documentos > .grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; max-width: var(--lp-width); margin-inline: auto; }
+body > #documentos > .grid > div, body > #sobre .grid > div, body > #sobre + section + section > .grid > div, body > #leia-tambem a.group.block, body > section :is(.sba-card,.sba-topic-card,.sba-card--tese,.sba-card--artigo,.sba-card--ferramenta) { position: relative; min-width: 0; border: 1px solid var(--lp-section-line,var(--lp-line)); border-radius: var(--lp-radius); background: var(--lp-section-card,var(--lp-white)); color: var(--lp-section-ink,var(--lp-ink)); padding: clamp(22px,2.6vw,34px) !important; box-shadow: 0 5px 14px -12px #211d1850; transition: translate .4s var(--lp-ease), box-shadow .4s var(--lp-ease), border-color .3s, background-color .3s; }
+body > #documentos > .grid > div { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 18px; text-align: left; min-height: 164px; }
+body > #documentos > .grid > div > i { display: grid; place-items: center; width: 49px; height: 49px; font-size: 1.42rem; border: 1px solid #b89c5a45; background: #f0e7d5; color: var(--lp-gold-dark); border-radius: 12px; margin: 0; transition: transform .4s var(--lp-ease), background-color .3s; }
+body > #documentos > .grid > div > p { color: var(--lp-ink); margin: 0; font-weight: 550; font-size: 1rem; line-height: 1.5; }
+body > #documentos > .grid > div::after, body > #leia-tambem a.group.block::after, body > section :is(.sba-card,.sba-topic-card)::after { content: ""; position: absolute; inset: auto 22px 0; height: 2px; border-radius: 2px; background: linear-gradient(90deg,transparent,var(--lp-gold),transparent); scale: .1 1; opacity: 0; transition: scale .5s var(--lp-ease),opacity .3s; pointer-events: none; }
+@media (hover:hover) and (pointer:fine) {
+  body > #documentos > .grid > div:hover, body > #sobre .grid > div:hover, body > #sobre + section + section > .grid > div:hover, body > #leia-tambem a.group.block:hover, body > section :is(.sba-card,.sba-topic-card):hover { transform: none; scale: 1 !important; translate: 0 -6px; border-color: var(--lp-gold); box-shadow: 0 20px 40px -23px #5041226b; }
+  body > #documentos > .grid > div:hover > i { transform: translateY(-3px) rotate(-7deg); background: #e8d7b4; }
+  body > #documentos > .grid > div:hover::after, body > #leia-tambem a.group.block:hover::after, body > section :is(.sba-card,.sba-topic-card):hover::after { scale: 1 1; opacity: 1; }
+}
+/* 07 — Blocos editoriais e núcleos temáticos ----------------------------- */
+body > #sobre { background: radial-gradient(ellipse at 90% 10%,#364039,transparent 50%),var(--lp-deep); }
+body > #sobre > div.relative { max-width: 1000px; margin-inline: auto; text-align: left; }
+body > #sobre > div.relative > p { max-width: 76ch; }
+body > #sobre .grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 15px; margin-top: 30px; }
+body > #sobre .grid > div { display: flex; align-items: flex-start; gap: 16px; }
+body > #sobre .grid > div > span { color: #e9e5d8; }
+body > #sobre .grid > div > div { color: var(--lp-gold-light); background: #c6a36a17; }
+body > #sobre + section { background: var(--lp-white); }
+body > #sobre + section + section { background: #efece3; }
+body > #sobre + section + section > .grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; max-width: var(--lp-width); margin-inline: auto; }
+body > #sobre + section + section > .grid > div { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+/* Rótulos dos tribunais antes ficavam sobrepostos ao texto em telas estreitas. */
+body > #sobre + section + section > .grid > div > .absolute { position: static; inset: auto; font-size: .72rem; letter-spacing: .085em; color: var(--lp-gold-dark); font-weight: 650; border-bottom: 1px solid var(--lp-line); padding-bottom: 10px; width: 100%; }
+body > #sobre + section + section > .grid > div > p { color: var(--lp-muted); margin: 0; }
+body > section :is(.sba-nucleo,[id^="sba-nucleo-"]) { margin-block: 36px; scroll-margin-top: 12px; }
+body > section :is(.sba-nucleo,[id^="sba-nucleo-"]) > h3 { font: 500 clamp(1.5rem,2.5vw,2.2rem)/1.2 var(--lp-serif); }
+body > section :is(.sba-card--ferramenta,.sba-tool-card) { border-color: var(--lp-gold); }
+body > section :is(.sba-card__titulo,.sba-card__title) { font: 500 clamp(1.25rem,2vw,1.7rem)/1.3 var(--lp-serif); color: var(--lp-section-ink); }
+body > section :is(.sba-card__acao,.sba-card__link) { color: var(--lp-section-accent); transition: translate .3s var(--lp-ease); }
+@media (hover:hover) and (pointer:fine) { body > section .sba-card:hover :is(.sba-card__acao,.sba-card__link) { translate: 5px 0; } }
+
+/* 08 — Equipe / imagem institucional ----------------------------------- */
+body > #advogado { background: linear-gradient(130deg,#101715,#202d28); }
+body > #advogado > .grid { grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); align-items: center; }
+body > #advogado > .grid > div:first-child { display: flex; flex-direction: column; align-items: center; gap: 24px; }
+body > #advogado > .grid > div:first-child > .absolute { display: none; }
+body > #advogado > .grid > div:first-child > div.relative { position: relative; width: 100%; max-width: 440px; min-width: 0; height: auto; aspect-ratio: 4/4.7; max-height: none; border: 1px solid #c6a36a66; border-radius: 160px 160px 20px 20px; background: #25312a; overflow: hidden; box-shadow: 0 0 0 7px #c6a36a0b; }
+body > #advogado > .grid > div:first-child > div.relative img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center top; filter: saturate(.8); transition: transform .8s var(--lp-ease),filter .55s; }
+@media (hover:hover) and (pointer:fine) { body > #advogado > .grid > div:first-child > div.relative:hover img { transform: scale(1.045); filter: saturate(1); } }
+body > #advogado > .grid > div:first-child > a { margin: 0; font-size: .87rem; }
+body > #advogado h2 { font-size: clamp(2.05rem,3.8vw,3.5rem); }
+body > #advogado .border-l-4 { background: #ffffff08; border-color: var(--lp-gold); border-radius: 0 10px 10px 0; padding: 18px; box-shadow: none; margin-block: 25px; }
+body > #advogado ul { padding-left: 1.15rem; list-style: disc; }
+body > #advogado ul li { padding-block: 4px; color: var(--lp-section-muted); }
+body > #advogado ul li::marker { color: var(--lp-gold); }
+
+/* 09 — Lista automática de artigos / ferramentas ------------------------ */
+body > #leia-tambem, body > #outros-temas { background: #f1eee6; }
+body > #leia-tambem > div > .grid, body > #outros-temas > div > .grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+body > #leia-tambem a.group.block { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; min-height: 210px; text-decoration: none; }
+body > #leia-tambem a.group.block > span:first-child { color: var(--lp-gold-dark); font-size: .69rem; letter-spacing: .12em; font-weight: 650; text-transform: uppercase; }
+body > #leia-tambem a.group.block h3 { color: var(--lp-ink); font: 500 clamp(1.3rem,2vw,1.7rem)/1.3 var(--lp-serif); margin: 0; }
+body > #leia-tambem a.group.block p { color: var(--lp-muted); font-size: .94rem; line-height: 1.65; margin: 0 0 10px; }
+body > #leia-tambem a.group.block > span:last-child { color: var(--lp-gold-dark); margin-top: auto; font-size: .86rem; font-weight: 650; transition: translate .4s var(--lp-ease); }
+body > #leia-tambem a.group.block:focus-visible { border-color: var(--lp-gold-dark); }
+@media (hover:hover) and (pointer:fine) { body > #leia-tambem a.group.block:hover > span:last-child { translate: 6px 0; } }
+/* Quando houver apenas um item, não fica uma coluna vazia. */
+body > #leia-tambem > div > .grid > a:only-child { grid-column: 1/-1; min-height: 0; }
+
+/* 10 — FAQ nativo (<details>) -------------------------------------------- */
+body > #perguntas-frequentes { background: var(--lp-white); }
+body > #perguntas-frequentes > div { max-width: 900px; margin-inline: auto; }
+body > #perguntas-frequentes > div > .text-center { margin-bottom: 35px; }
+body > #perguntas-frequentes details, body > section .sba-faq details { position: relative; margin: 0 0 12px; padding: 0 !important; background: var(--lp-white); color: var(--lp-ink); border: 1px solid var(--lp-line); border-radius: 12px; box-shadow: none; transition: border-color .3s,background .3s,box-shadow .3s; }
+body > #perguntas-frequentes details summary, body > section .sba-faq summary { min-height: 64px; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 20px; cursor: pointer; padding: 18px 23px; color: var(--lp-ink); font-size: 1.02rem; font-weight: 600; line-height: 1.45; }
+body > #perguntas-frequentes summary::-webkit-details-marker, body > section .sba-faq summary::-webkit-details-marker { display: none; }
+body > #perguntas-frequentes summary i { display: grid; place-items: center; width: 30px; height: 30px; flex: 0 0 30px; color: var(--lp-gold-dark); font-size: .8rem; border-radius: 50%; background: #eee7da; transition: transform .35s var(--lp-ease), background .3s; }
+body > #perguntas-frequentes details[open], body > section .sba-faq details[open] { background: #f5f1e8; border-color: #b18e57; }
+body > #perguntas-frequentes details[open] summary i { transform: rotate(180deg); background: #e3d2ae; }
+body > #perguntas-frequentes details > p, body > section .sba-faq details > p { color: var(--lp-muted); margin: 0; padding: 0 23px 21px; line-height: 1.75; font-size: .98rem; }
+body > #perguntas-frequentes details[open] > p { animation: lp-expand .35s var(--lp-ease) both; }
+@media (hover:hover) and (pointer:fine) { body > #perguntas-frequentes details:hover { border-color: #b18e57; box-shadow: 0 7px 17px -14px #72542166; } }
+
+/* 11 — Fechamento e rodapé ---------------------------------------------- */
+body > #perguntas-frequentes + section { background: radial-gradient(ellipse at 50% 0%,#36443a,transparent 65%),var(--lp-deep); text-align: center; }
+body > #perguntas-frequentes + section > div:not(.absolute) { max-width: 820px; margin-inline: auto; }
+body > #perguntas-frequentes + section h2::before { margin-inline: auto; }
+body > #perguntas-frequentes + section p { max-width: 66ch; margin-inline: auto; }
+body > #perguntas-frequentes + section a:not([class*="bg-[#C7A248]"]) { color: var(--lp-gold-light); text-decoration: underline; }
+body > footer { padding-block: 60px 30px !important; border-top: 1px solid #c6a36a44; background: #101715; }
+body > footer > .grid { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: clamp(30px,5vw,68px); }
+body > footer > .grid > div:first-child { display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 16px; }
+body > footer > .grid > div:first-child img { max-width: 210px; height: auto; }
+body > footer > .grid > div:nth-child(2) { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: start; gap: 20px; }
+body > footer h3 { color: var(--lp-gold-light); font-size: .74rem; font-weight: 650; letter-spacing: .08em; margin: 0 0 14px; }
+body > footer p, body > footer ul, body > footer span { color: #bac3b8; font-size: .87rem; line-height: 1.7; }
+body > footer ul { padding: 0; list-style: none; margin: 0; }
+body > footer li { margin: 8px 0; }
+body > footer a { color: #c7ccc2; overflow-wrap: anywhere; }
+body > footer a:hover { color: var(--lp-gold-light); text-decoration: underline; }
+body > footer > .border-t { border-top: 1px solid #c6a36a40; margin-block: 30px; }
+body > footer > div:last-child { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
+body > footer > div:last-child > div { display: flex; gap: 16px; }
+body > footer > div:last-child > div > a { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid #c6a36a35; border-radius: 50%; }
+
+/* 12 — Motion: CSS puro, sem interceptar eventos ------------------------- */
+@keyframes lp-logo-reveal { from { opacity: .2; scale: .93; } to { opacity: 1; scale: 1; } }
+@keyframes lp-intro { from { opacity: .25; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+@keyframes lp-orbit { from { scale: .94; opacity: .55; } to { scale: 1.06; opacity: 1; } }
+@keyframes lp-flow { 0%,100% { background-position: 0% 0; } 50% { background-position: 100% 0; } }
+@keyframes lp-expand { from { opacity: .4; translate: 0 -5px; } to { opacity: 1; translate: 0 0; } }
+@keyframes lp-scroll-in { from { opacity: .72; scale: .985; } to { opacity: 1; scale: 1; } }
+@keyframes lp-reading-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+/* Progressive enhancement: navegadores sem scroll-driven animations
+   conservam AOS, hover e as animações de entrada. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    body > header::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; background: linear-gradient(90deg,#9a7541,#f1d4a0); transform-origin: left; animation: lp-reading-progress linear both; animation-timeline: scroll(root block); pointer-events: none; }
+    body > section:not(#home) h2, body > #documentos > .grid > div, body > #leia-tambem a.group.block {
+      animation: lp-scroll-in linear both;
+      animation-timeline: view(); animation-range: entry 0% entry 80%;
+    }
+  }
+}
+@media (hover:hover) and (pointer:fine) { body > section :is(h2,h3.gradient-text-glow):hover::before { width: 86px; } }
+
+/* 13 — Responsividade: celular / iPhone / tablet / desktop ---------------- */
+@media (min-width: 1100px) {
+  body > #home { min-height: clamp(565px,43vw,690px); padding-block: clamp(72px,6vw,94px) !important; }
+  body > #home > div.relative { padding-right: clamp(200px,23vw,290px); }
+  body > #home > div.relative > img { position: absolute; right: 0; top: 50%; translate: 0 -50%; width: clamp(165px,16vw,230px); margin: 0; animation: lp-logo-reveal 1.1s var(--lp-ease) both; }
+  body > #home h1 { max-width: 920px; }
+  body > header nav { display: flex; }
+  body > header #menu-toggle, body > header #mobile-menu { display: none !important; }
+  body > header > div:first-child > a:last-child { display: inline-flex; }
+}
+@media (max-width: 1099px) {
+  :root { --lp-header-height: 72px; }
+  body > header nav { display: none !important; }
+  body > header #menu-toggle { display: grid !important; place-items: center; margin-left: auto; }
+  body > header #mobile-menu:not(.hidden) { display: block !important; }
+  body > header > div:first-child > a:last-child { display: none !important; }
+  body > header > div:first-child > a:first-child img { height: 45px; }
+  body > #home h1 { max-width: 850px; }
+}
+@media (min-width: 641px) and (max-width: 900px) {
+  body > #documentos > .grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  body > #advogado > .grid { grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); gap: 25px; }
+  body > footer > .grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) {
+  :root { --lp-gutter: clamp(18px,4.8vw,32px); --lp-section: 62px; }
+  body > section[class], body > footer[class] { padding-inline: var(--lp-gutter) !important; }
+  body > #home { min-height: 0; padding-block: 60px 70px !important; }
+  body > #home h1 { font-size: clamp(2.35rem,6.8vw,3.55rem); line-height: 1.12; }
+  body > #home h1 br { display: none; }
+  body > #home h1 span { display: block; margin-top: .08em; }
+  body > #home::before { width: 75vw; right: -32%; opacity: .65; }
+  body > #home > div.relative > img { width: 145px; margin-bottom: 23px; }
+  body > #home + section > .grid, body > #sobre + section > .grid, body > #advogado > .grid { grid-template-columns: 1fr !important; gap: 27px; }
+  body > #advogado > .grid > div:first-child > div.relative { max-width: 330px; }
+  body > section h2[class], body > section h3.gradient-text-glow { font-size: clamp(2rem,5.5vw,2.8rem); }
+  body > #sobre + section + section > .grid, body > #leia-tambem > div > .grid, body > #outros-temas > div > .grid { grid-template-columns: 1fr !important; }
+  body > footer > .grid { grid-template-columns: 1fr !important; }
+  body > footer > div:last-child { flex-direction: column; align-items: flex-start; }
+  body > #perguntas-frequentes details summary { font-size: .98rem; padding: 16px; }
+  body > #perguntas-frequentes details > p { padding-inline: 16px; }
+}
+@media (max-width: 640px) {
+  body > #documentos > .grid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 10px; }
+  body > #documentos > .grid > div { padding: 17px 14px !important; min-height: 140px; gap: 12px; }
+  body > #documentos > .grid > div > p { font-size: .9rem; }
+  body > #documentos > .grid > div > i { width: 42px; height: 42px; font-size: 1.2rem; }
+  body > #sobre .grid { grid-template-columns: 1fr !important; }
+  body > #home > div.relative > a, body > #perguntas-frequentes + section a[class*="bg-[#C7A248]"] { width: 100%; }
+  body > footer > .grid > div:nth-child(2) { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 22px 16px; }
+}
+@media (max-width: 360px) { body > #documentos > .grid { grid-template-columns: 1fr !important; } body > #home h1 { font-size: 2.15rem; } body > section a[class*="bg-[#C7A248]"] { padding-inline: 16px; } }
+@supports (padding: max(0px)) {
+  body > header > div:first-child { padding-left: max(var(--lp-gutter),env(safe-area-inset-left)) !important; padding-right: max(var(--lp-gutter),env(safe-area-inset-right)) !important; }
+  body > footer { padding-bottom: max(30px,env(safe-area-inset-bottom)) !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  body *, body *::before, body *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  body [data-aos] { opacity: 1 !important; transform: none !important; }
+  body > #home::before, body > #home::after, body > section h2, body > #documentos > .grid > div, body > #leia-tambem a.group.block { animation: none !important; }
+  body > section a:hover, body > section div:hover { translate: none !important; }
+  body > header::after { animation: none !important; display: none; }
+}
+
+
+/* 14 — Interações editoriais v1.1: títulos e FAQ -------------------------
+   Apenas apresentação. Não depende de JS, nem modifica o HTML do CMS.
+   As transições de altura do FAQ são melhoria progressiva. */
+:root {
+  --lp-motion-fast: 220ms;
+  --lp-motion-medium: 380ms;
+  --lp-motion-long: 560ms;
+  --lp-faq-gold: #94713b;
+  --lp-faq-line: #d9c9ac;
+  --lp-faq-surface: #fffdf8;
+  --lp-faq-open: #f2ecdf;
+}
+
+/* Títulos: manter contraste e geometria; animações não mudam a quebra de linha. */
+body > section :is(h1,h2,h3,h4),
+body > footer h3,
+.sba-landing :is(.sba-section-title,.sba-card__titulo,.sba-card__title) {
+  transition: color var(--lp-motion-medium) ease,
+              text-shadow var(--lp-motion-medium) ease,
+              transform var(--lp-motion-medium) var(--lp-ease),
+              text-decoration-color var(--lp-motion-medium) ease;
+}
+body > section :is(h2,h3.gradient-text-glow)::before,
+.sba-landing .sba-section-title::before {
+  background: linear-gradient(90deg,var(--lp-section-accent,var(--lp-gold-dark)),var(--lp-gold),transparent);
+  transition: width var(--lp-motion-long) var(--lp-ease),
+              box-shadow var(--lp-motion-medium) ease;
+}
+body > #home h1 span { transition: color .4s ease,text-shadow .4s ease; }
+body > #home h1::after {
+  content: "";
+  display: block;
+  width: 58px;
+  height: 2px;
+  border-radius: 2px;
+  margin-top: 22px;
+  background: linear-gradient(90deg,var(--lp-gold-light),var(--lp-gold),transparent);
+  transition: width .65s var(--lp-ease),box-shadow .38s ease;
+  pointer-events: none;
+}
+body > #leia-tambem a.group.block h3,
+body > section :is(.sba-card__titulo,.sba-card__title),
+body > #home + section > .grid > div:last-child h3 {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .22em;
+  text-decoration-color: transparent;
+}
+body > #home + section > .grid > div:last-child h3 i {
+  transition: transform .38s var(--lp-ease),color .3s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  body > section :is(h2[class],h3.gradient-text-glow):hover,
+  .sba-landing .sba-section-title:hover {
+    color: var(--lp-section-accent,var(--lp-gold-dark));
+    transform: translateY(-3px);
+    text-shadow: 0 5px 20px #a77c3320;
+  }
+  body > section :is(h2,h3.gradient-text-glow):hover::before,
+  .sba-landing .sba-section-title:hover::before {
+    width: min(160px,45%);
+    box-shadow: 0 3px 12px #c6a36a45;
+  }
+  body > #home h1:hover { color: #f1d9a7; transform: translateY(-3px); text-shadow: 0 5px 26px #d5b06d35; }
+  body > #home h1:hover span { color: #fff8e9; text-shadow: 0 3px 25px #e5cc9a26; }
+  body > #home h1:hover::after { width: min(230px,55%); box-shadow: 0 3px 15px #c6a36a65; }
+  body > section :is(.sba-nucleo,[id^="sba-nucleo-"]) > h3:hover { color: var(--lp-section-accent,var(--lp-gold-dark)); transform: translateX(4px); }
+  body > #home + section > .grid > div:last-child h3:hover { color: #fff1cf; text-decoration-color: #c6a36a88; }
+  body > #home + section > .grid > div:last-child h3:hover i { transform: rotate(-9deg) scale(1.13); color: #fff1cf; }
+  body > #leia-tambem a.group.block:hover h3,
+  body > section :is(.sba-card,.sba-topic-card):hover :is(.sba-card__titulo,.sba-card__title,h3,h4) {
+    color: var(--lp-section-accent,var(--lp-gold-dark));
+    text-decoration-color: #b89c5a99;
+  }
+  body > footer h3:hover { color: #fff1cf; transform: translateX(3px); }
+}
+body > #leia-tambem a.group.block:focus-visible h3,
+body > section :is(.sba-card,.sba-topic-card):focus-visible :is(.sba-card__titulo,.sba-card__title,h3,h4) {
+  color: var(--lp-section-accent,var(--lp-gold-dark)); text-decoration-color: #b89c5a99;
+}
+
+/* FAQ: componente nativo, clicável e operável por teclado. */
+body > #perguntas-frequentes > div { max-width: 960px; }
+body > #perguntas-frequentes details,
+body > section .sba-faq details {
+  position: relative;
+  background: var(--lp-faq-surface);
+  border: 1px solid var(--lp-faq-line);
+  border-radius: 15px;
+  box-shadow: 0 4px 14px -12px #41301950;
+  transition: border-color .3s ease,background-color .35s ease,
+              box-shadow .4s var(--lp-ease),transform .38s var(--lp-ease);
+}
+body > #perguntas-frequentes details::before,
+body > section .sba-faq details::before {
+  content: "";
+  position: absolute;
+  inset: 14px auto 14px 0;
+  width: 3px;
+  border-radius: 0 4px 4px 0;
+  background: linear-gradient(180deg,#ddbf85,#94713b);
+  transform: scaleY(.24);
+  opacity: 0;
+  transform-origin: center;
+  transition: transform .45s var(--lp-ease),opacity .28s ease;
+  pointer-events: none;
+}
+body > #perguntas-frequentes details > summary,
+body > section .sba-faq details > summary {
+  position: relative;
+  min-height: 80px;
+  padding: 21px clamp(18px,3vw,30px);
+  gap: 16px;
+  border-radius: 14px;
+  color: var(--lp-ink);
+  font-size: clamp(1rem,1.35vw,1.13rem);
+  font-weight: 650;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  transition: color .3s ease,background-color .3s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+body > #perguntas-frequentes details > summary i,
+body > section .sba-faq details > summary i {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  /* Evita somar a rotação individual do Tailwind ao transform do tema. */
+  rotate: none !important;
+  font-size: .91rem;
+  color: var(--lp-faq-gold);
+  background: #eee5d3;
+  border: 1px solid #d9c49e;
+  border-radius: 50%;
+  transition: transform .48s var(--lp-ease),background-color .3s ease,
+              color .3s ease,box-shadow .35s ease,border-color .3s ease;
+}
+body > #perguntas-frequentes details[open],
+body > section .sba-faq details[open] {
+  background: var(--lp-faq-open);
+  border-color: #ad8b54;
+  box-shadow: 0 18px 38px -25px #6c522d7a;
+}
+body > #perguntas-frequentes details[open]::before,
+body > section .sba-faq details[open]::before,
+body > #perguntas-frequentes details:focus-within::before,
+body > section .sba-faq details:focus-within::before { opacity: 1; transform: scaleY(1); }
+body > #perguntas-frequentes details[open] > summary,
+body > section .sba-faq details[open] > summary { color: #725126; }
+body > #perguntas-frequentes details[open] > summary i,
+body > section .sba-faq details[open] > summary i {
+  color: #fff9eb;
+  background: #795a2b;
+  border-color: #795a2b;
+  transform: rotate(180deg);
+  box-shadow: 0 5px 13px #795a2b26;
+}
+/* Resposta em um painel editorial, sem alterar seu texto ou sua semântica. */
+body > #perguntas-frequentes details > p,
+body > section .sba-faq details > p {
+  position: relative;
+  margin: 0 clamp(16px,2.4vw,28px) 22px;
+  padding: clamp(17px,2.2vw,24px);
+  border: 1px solid #dfd3bd;
+  border-left: 3px solid #bd9a63;
+  border-radius: 4px 11px 11px 4px;
+  background: #fffdf8;
+  color: #414842;
+  font-size: clamp(.98rem,1.15vw,1.06rem);
+  line-height: 1.85;
+  text-align: left;
+  transition: background-color .35s ease,border-color .35s ease,box-shadow .35s ease;
+  overflow-wrap: anywhere;
+}
+body > #perguntas-frequentes details[open] > p,
+body > section .sba-faq details[open] > p { animation: lp-faq-answer-in .46s var(--lp-ease) both; }
+body > #perguntas-frequentes details > p a,
+body > section .sba-faq details > p a { color: #795a2b; text-decoration: underline; text-underline-offset: .18em; }
+body > #perguntas-frequentes details > summary:focus-visible,
+body > section .sba-faq details > summary:focus-visible { outline: 3px solid #94713b; outline-offset: -5px; }
+@media (hover: hover) and (pointer: fine) {
+  body > #perguntas-frequentes details:hover,
+  body > section .sba-faq details:hover { border-color: #b18e57; box-shadow: 0 15px 32px -23px #6c522d80; }
+  body > #perguntas-frequentes details:not([open]):hover,
+  body > section .sba-faq details:not([open]):hover { transform: translateY(-3px); }
+  body > #perguntas-frequentes details:hover::before,
+  body > section .sba-faq details:hover::before { opacity: 1; transform: scaleY(1); }
+  body > #perguntas-frequentes details > summary:hover,
+  body > section .sba-faq details > summary:hover { color: #795a2b; background: #e6d8bc35; }
+  body > #perguntas-frequentes details:not([open]) > summary:hover i,
+  body > section .sba-faq details:not([open]) > summary:hover i { transform: translateY(2px) scale(1.1); background: #e5d1aa; border-color: #b18e57; }
+  body > #perguntas-frequentes details[open] > summary:hover i,
+  body > section .sba-faq details[open] > summary:hover i { transform: rotate(180deg) scale(1.08); background: #5d441e; }
+  body > #perguntas-frequentes details > p:hover,
+  body > section .sba-faq details > p:hover { background: #fff; border-left-color: #94713b; box-shadow: 0 8px 18px -14px #795a2b70; }
+}
+body > #perguntas-frequentes details > summary:active i,
+body > section .sba-faq details > summary:active i { box-shadow: 0 0 0 5px #b89c5a30; }
+@keyframes lp-faq-answer-in {
+  from { opacity: 0; transform: translateY(-7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* Anima o tamanho real do conteúdo em ambos os sentidos, quando disponível.
+   Sem suporte: details nativo permanece funcional, com entrada animada. */
+@supports selector(details::details-content) and (interpolate-size: allow-keywords) and (transition-behavior: allow-discrete) {
+  body > #perguntas-frequentes details,
+  body > section .sba-faq details { interpolate-size: allow-keywords; }
+  body > #perguntas-frequentes details::details-content,
+  body > section .sba-faq details::details-content {
+    block-size: 0;
+    opacity: 0;
+    overflow: clip;
+    transition: block-size .52s var(--lp-ease),opacity .34s ease,content-visibility .52s allow-discrete;
+  }
+  body > #perguntas-frequentes details[open]::details-content,
+  body > section .sba-faq details[open]::details-content { block-size: auto; opacity: 1; }
+  body > #perguntas-frequentes details[open] > p,
+  body > section .sba-faq details[open] > p { animation: none; }
+}
+@media (max-width: 767px) {
+  body > #perguntas-frequentes details > summary,
+  body > section .sba-faq details > summary { min-height: 72px; padding: 17px 15px; gap: 12px; }
+  body > #perguntas-frequentes details > summary i,
+  body > section .sba-faq details > summary i { width: 38px; height: 38px; flex-basis: 38px; }
+  body > #perguntas-frequentes details > p,
+  body > section .sba-faq details > p { margin: 0 13px 15px; padding: 15px; line-height: 1.75; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body > section :is(h1,h2,h3,h4), body > footer h3,
+  .sba-landing .sba-section-title { transform: none !important; }
+  body > #perguntas-frequentes details,
+  body > section .sba-faq details { transform: none !important; }
+  body > #perguntas-frequentes details > p,
+  body > section .sba-faq details > p { animation: none !important; }
+  body > #perguntas-frequentes details::details-content,
+  body > section .sba-faq details::details-content { transition: none !important; }
+}
+/* Fim v1.1 — apenas CSS. */
 </file>
 
 <file path="src/js/sba-medicao.js">
@@ -9074,6 +9635,342 @@ Nenhum desses testes toca no repositório remoto.
 </html>
 </file>
 
+<file path="src/css/style.css">
+/* --------------------------------------------------
+  ANIMAÇÕES PADRÃO
+-------------------------------------------------- */
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  
+  .animate-fade-in-up {
+    animation: fadeInUp 1s ease-out forwards;
+  }
+  
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+  }
+/* EFEITO FLUTUANTE */
+
+  @keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes drift {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(6px);
+  }
+}
+/* FIM DO EFEITO FLUTUANTE*/
+
+.animate-drift {
+  animation: drift 5s ease-in-out infinite;
+}
+  
+  
+  /* Botão flutuante do WhatsApp */
+  .joinchat__button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: pulse 2s infinite;
+  }
+  
+  .joinchat__icon-inner {
+    background-color: #25d366;
+    border: 2px solid white;
+    border-radius: 50%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .joinchat__icon-inner img {
+    width: 30px;
+    height: 30px;
+  }
+  
+  /* Tooltip escondida de verdade */
+  .joinchat__tooltip {
+    position: absolute;
+    right: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-right: 10px;
+    background-color: #202c33;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    white-space: nowrap;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+  
+  /* Aparece no hover */
+  .joinchat__button:hover .joinchat__tooltip {
+    visibility: visible;
+    opacity: 1;
+  }
+
+    /* NAV DE SERVIÇOS DE CADA ADVOGADO (SUBPÁGINA - landing pages) */
+  .dropdown:hover .dropdown-menu {
+    opacity: 1 !important;
+    transform: scale(1) !important;
+    pointer-events: auto !important;
+  }
+  
+  /* --------------------------------------------------
+    EFEITOS VISUAIS - CARDS DOS SERVIÇOS
+  -------------------------------------------------- */
+  #services .group:hover {
+    background-color: #f9f5ef;
+    border-color: #c49b57;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* --------------------------------------------------
+    ESTILO DO MENU DE NAVEGAÇÃO
+  -------------------------------------------------- */
+  .nav-link {
+    position: relative;
+    display: block;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    color: #000;
+    transition: all 0.3s;
+  }
+  
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -14px;
+    left: 1rem;
+    right: 1rem;
+    height: 2px;
+    background-color: #facc15;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+  }
+  
+  .nav-link:hover {
+    background-color: #eab800;
+    color: white;
+  }
+  
+  .nav-link:hover::after,
+  .nav-link.active::after {
+    transform: scaleX(1);
+  }
+  
+  .nav-link.active {
+    color: #facc15;
+    font-weight: 600;
+  }
+  /*  */
+.gradient-text {
+  background: linear-gradient(90deg, #facc15, #eab308);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* Efeito LINHA embaixo do titulo h2 Landing page mateus */
+.gradient-text-glow {
+  background: linear-gradient(to right, #C7A248, #b6974b);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  }
+.gradient-text-glow::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(to right, #C7A248, transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.gradient-text-glow:hover {
+  transform: scale(1.06);            /* Leve aumento */
+  letter-spacing: 2.0px;             /* Aumenta o espaçamento entre letras */
+}
+.gradient-text-glow:hover::after {
+  opacity: 1;
+}
+  
+  /* --------------------------------------------------
+    RESPONSIVIDADE GERAL - MOBILE FIRST
+  -------------------------------------------------- */
+  @media (max-width: 768px) {
+
+
+    
+    html, body {
+      overflow-x: hidden; /* ok */
+      margin: 0;
+      padding: 0;
+    }
+  
+    /* Ajuste de fundo com parallax */
+    .bg-parallax {
+      background-attachment: scroll !important;
+    }
+  
+    /* Tipografia geral */
+    h1, .text-5xl, .text-6xl, .text-7xl { font-size: 1.75rem; }
+    h2, .text-4xl, .text-3xl { font-size: 1.5rem; }
+    h3, .text-2xl { font-size: 1.25rem; }
+    p, .text-lg, .text-base { font-size: 1rem; }
+  
+    /* Grid padrão de 1 coluna */
+    .md\:grid-cols-2,
+    .md\:grid-cols-3,
+    .lg\:grid-cols-2,
+    .lg\:grid-cols-3,
+    .xl\:grid-cols-3 {
+      grid-template-columns: 1fr !important;
+    }
+  
+    /* Espaçamentos horizontais */
+    .px-6, .lg\:px-6, .lg\:px-8, .px-4 {
+      padding-left: 1rem !important;
+      padding-right: 1rem !important;
+    }
+  
+    /* Espaçamentos verticais */
+    .py-12, .py-24, .lg\:py-16, .lg\:py-12 {
+      padding-top: 2rem !important;
+      padding-bottom: 2rem !important;
+    }
+  
+    /* Imagens responsivas */
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  
+    /* Cards com padding reduzido */
+    .p-10, .p-8, .p-6 {
+      padding: 1rem !important;
+    }
+  
+    /* Justify vira alinhamento à esquerda */
+    .text-justify {
+      text-align: left !important;
+    }
+  
+    /* Seções que usavam full height */
+    .h-screen {
+      height: auto !important;
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+    }
+  
+
+  
+    /* HOME */
+    #home h1 {
+      font-size: 1.9rem;
+      line-height: 2.4rem;
+    }
+  
+    #home p {
+      font-size: 1.05rem;
+      padding: 0 1rem;
+    }
+  
+    /* SOBRE */
+    #about .grid-cols-1 {
+      display: flex;
+      flex-direction: column-reverse;
+    }
+  
+    #about img {
+      max-height: 250px;
+      object-fit: cover;
+    }
+  
+    #about h2 {
+      font-size: 1.6rem;
+      text-align: center;
+    }
+  
+    #about p,
+    #about ul {
+      font-size: 0.95rem;
+    }
+  
+    /* AOS (Animações) */
+    [data-aos="slide-right"] {
+      transform: translateX(20px);
+    }
+  
+    /* EQUIPE */
+    #team img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+    }
+  
+    #team .text-xl {
+      font-size: 1.1rem;
+    }
+  
+    #team .text-justify {
+      text-align: left;
+    }
+  
+    /* DEPOIMENTOS */
+    #testimonial-carousel p {
+      font-size: 1.05rem;
+    }
+  
+    #testimonial-carousel strong {
+      font-size: 0.95rem;
+    }
+  
+    /* FOOTER - grid simplificado */
+    footer [class*="grid-cols-2"][class*="sm:grid-cols-3"] {
+      grid-template-columns: 1fr;
+    }
+  }
+</file>
+
 <file path="src/js/script.js">
 document.addEventListener("DOMContentLoaded", () => {
   console.log("JavaScript carregado com sucesso!");
@@ -10133,6 +11030,253 @@ const perguntas = [
 </html>
 </file>
 
+<file path="publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="https://souzabarrosaraujo.adv.br/faviconn.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://souzabarrosaraujo.adv.br/src/images/favicon/favicon-32x32.png">
+  
+  <!-- AOS (Animate On Scroll) - CSS + JS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preço Muito Baixo na Licitação? Saiba Como Defender Sua Proposta | SBA Advogados</title>
+    <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html" />
+  <meta name="description" content="Sua proposta foi desclassificada por estar abaixo de 75% do valor estimado? Descubra como reverter esse cenário com base na Lei 14.133/2021.">
+  <meta name="author" content="Souza Barros Araújo Advogados Associados">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Preço Muito Baixo na Licitação? Saiba Como Defender Sua Proposta | SBA Advogados">
+  <meta property="og:description" content="Sua proposta foi desclassificada por inexequibilidade? Entenda seus direitos e saiba por que a presunção pode ser relativa.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
+  <meta property="og:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" />
+  <meta name="keywords" content="Licitação, Proposta Desclassificada, Proposta Inexequível, Lance Inexequível, Abaixo de 75%, Especialista em Defesa Licitatória, Pesquisa de Advogado, Direito Administrativo">
+  <link rel="stylesheet" href="../../src/css/style.css">
+  <link rel="stylesheet" href="../../src/css/artigo.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet"> 
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Structured Data: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://souzabarrosaraujo.adv.br/" },
+      { "@type": "ListItem", "position": 2, "name": "Publicações", "item": "https://souzabarrosaraujo.adv.br/publicacoes/" },
+      { "@type": "ListItem", "position": 3, "name": "Licitações", "item": "https://souzabarrosaraujo.adv.br/publicacoes/" },
+      { "@type": "ListItem", "position": 4, "name": "Inexequibilidade de proposta", "item": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html" }
+    ]
+  }
+  </script>
+
+  <!-- Structured Data: Article -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html"
+    },
+    "headline": "Preço muito baixo na licitação? Presunção absoluta ou relativa de inexequibilidade",
+    "description": "Análise técnica sobre a desclassificação de propostas por preço inexequível na Lei 14.133/2021, com o entendimento consolidado pelo TCU e o caminho para defender a proposta.",
+    "inLanguage": "pt-BR",
+    "image": "https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png",
+    "author": {
+      "@type": "Organization",
+      "name": "Souza Barros Araújo Advogados Associados",
+      "url": "https://souzabarrosaraujo.adv.br/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Souza Barros Araújo Advogados Associados",
+      "url": "https://souzabarrosaraujo.adv.br/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png"
+      }
+    },
+    "about": [
+      { "@type": "Thing", "name": "Licitações públicas" },
+      { "@type": "Thing", "name": "Lei 14.133/2021" },
+      { "@type": "Thing", "name": "Inexequibilidade de proposta" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../../src/css/artigo-plus.css">
+  <script src="../../src/js/artigo-plus.js" defer></script>
+  <script src="/src/js/sba-medicao.js" defer></script>
+</head>
+
+<body>
+<header class="apx-header" id="apxHeader">
+  <div class="apx-bar">
+    <a class="apx-logo" href="https://souzabarrosaraujo.adv.br/#home" aria-label="Início — SBA Advogados">
+      <img src="../../src/images/novaslogos/svg/sba-horizontal-dourado.svg" alt="Souza Barros Araújo Advogados Associados" height="38">
+    </a>
+    <button class="apx-burger" id="apxBurger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="apx-menu" id="apxMenu" aria-label="Menu principal">
+      <a href="https://souzabarrosaraujo.adv.br/#home">Início</a>
+      <a href="https://souzabarrosaraujo.adv.br/#about">Sobre</a>
+      <a href="https://souzabarrosaraujo.adv.br/#services">Serviços</a>
+      <a href="https://souzabarrosaraujo.adv.br/#team">Nossa Equipe</a>
+      <a href="https://souzabarrosaraujo.adv.br/#areas">Áreas de Atuação</a>
+      <a href="https://souzabarrosaraujo.adv.br/publicacoes/">Publicações</a>
+      <a class="apx-contact" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20da%20SBA."><i class="fab fa-whatsapp"></i> Contato</a>
+    </nav>
+  </div>
+  <div class="apx-progress"><span id="scrollProgress"></span></div>
+</header>
+<nav aria-label="breadcrumb" class="max-w-screen-xl mx-auto px-4 pt-4 text-sm text-gray-500"><ol class="flex flex-wrap items-center gap-2"><li><a href="/" class="hover:text-yellow-600">Início</a></li><li aria-hidden="true">›</li><li><a href="/publicacoes/" class="hover:text-yellow-600">Publicações</a></li><li aria-hidden="true">›</li><li><a href="/publicacoes/" class="hover:text-yellow-600">Licitações</a></li><li aria-hidden="true">›</li><li aria-current="page" class="text-gray-800">Inexequibilidade de proposta</li></ol></nav>
+
+
+<!-- NAVBAR PARA ARTIGOS -->
+<article>
+    <!-- TÍTULO DO ARTIGO -->
+    <header class="text-center">
+      <h1 class="titulo-principal">Preço Muito Baixo na Licitação? Entenda Por Que Você Ainda <span class="destaque-span"> Pode Defender Sua Proposta </span> com Base na Nova Lei de Licitações</h1>
+      <p>Por <strong>Mateus Cerqueira Barros </strong> • Publicado em 13/05/2025</p>
+    </header>
+
+    <!-- ARTIGO -->
+    <section>
+      <div class="resumo">
+        <p> <strong>Resumo:</strong> A nova Lei de Licitações trouxe mudanças significativas, incluindo a presunção de inexequibilidade de propostas com valor inferior a 75% do orçamento estimado. Neste artigo, você entenderá por que essa presunção pode ser considerada relativa e como agir diante da desclassificação da sua proposta.</p>
+      </div>
+
+      <!-- TÓPICO 1 -->
+      <h2> Tópicos abordados</h2>
+      <ul>
+        <li>O que diz a nova Lei de Licitações sobre inexequibilidade</li>
+        <li>O caso emblemático julgado pelo TCU</li>
+        <li>Presunção absoluta ou relativa?</li>
+        <li>Impactos práticos e jurídicos para licitantes</li>
+        <li>Como se defender de uma desclassificação</li>
+      </ul>
+
+
+      <!-- TÓPICO 1 -->
+      <h2>
+        Uma Nova Realidade das Licitações Públicas: 
+        <br>
+        <span class="destaque-span">
+          O Desafio do Preço Inexequível
+        </span>
+      </h2>
+      <p>A Nova Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021) trouxe avanços significativos na tentativa de modernizar e racionalizar o processo licitatório no Brasil. No entanto, algumas de suas inovações têm gerado dúvidas e controvérsias, especialmente quando confrontadas com entendimentos anteriores e com os princípios constitucionais que regem a Administração Pública.</p>
+      <p>É o que se observa em relação ao § 4º do art. 59, que trata da inexequibilidade de propostas em obras e serviços de engenharia. Segundo o dispositivo, "serão consideradas inexequíveis as propostas cujos valores forem inferiores a 75% do valor orçado pela Administração". Mas... essa presunção seria absoluta, impedindo qualquer defesa da empresa licitante? Ou seria relativa, admitindo a possibilidade de demonstração de exequibilidade?</p>
+      
+      <!-- TÓPICO 2 -->
+      <h2>
+        O Caso Prático Analisado pelo 
+      <span class="destaque-span">Tribunal de Contas da União.</span>      </h2>
+      <div class="jurisprudencia">
+        <p><strong>Acórdão nº 2.198/2023:</strong> A Corte de Contas decidiu que a proposta com preço abaixo de 75% do valor orçado era inexequível, sem que a empresa pudesse justificar sua viabilidade.</p>
+      </div>
+      <p>Essa prática, segundo o TCU, estaria amparada no texto literal do § 4º do art. 59 da nova Lei de Licitações e no inciso III do mesmo artigo, que autoriza a desclassificação de propostas com preços inexequíveis. Em interpretação estritamente gramatical, a Corte de Contas entendeu que não caberia à Administração realizar diligência para verificar a viabilidade da proposta, pois o próprio texto legal já consideraria o preço como inexequível — ou seja, uma presunção absoluta.</p>
+     
+      <!-- TÓPICO 3 -->
+      <h2>
+        Presunção de Inexequibilidade:
+        <span class="destaque-span"> Absoluta ou Relativa?</span>
+      </h2>
+      <p>A conclusão do TCU, embora tecnicamente defensável, levanta sérias preocupações práticas e jurídicas. O conceito de inexequibilidade, em sua essência, está diretamente relacionado à capacidade específica da empresa licitante de cumprir com o objeto contratual. Ou seja, o que é inexequível para uma empresa pode ser perfeitamente viável para outra, a depender de sua estrutura de custos, poder de negociação, regime tributário, entre outros fatores estratégicos.</p>
+      <p>Dessa forma, interpretar o § 4º do art. 59 como uma presunção absoluta engessa o processo licitatório e compromete a busca pela proposta mais vantajosa para a Administração Pública, conforme determina o art. 11, inciso I da própria Lei nº 14.133/2021.</p>
+      <p>Além disso, tal interpretação contraria diretamente os princípios da economicidade, do interesse público e da competitividade, consagrados nos arts. 5º e 11 da Lei.</p>
+      
+      <!-- TÓPICO 4 -->
+      <h2>
+        Uma Leitura Jurídica Completa:
+        <span class="destaque-span">Interpretação Sistêmica da Norma.</span>
+      </h2>
+      <p>Ao analisar a norma dentro do sistema jurídico mais amplo — conforme exige a boa hermenêutica — é possível defender que o § 4º do art. 59 estabelece, na verdade, uma presunção relativa de inexequibilidade, sujeita à comprovação em sentido contrário por parte do licitante.</p>
+      <p>Esse entendimento, aliás, estava consolidado durante a vigência da antiga Lei nº 8.666/1993, conforme expressa a Súmula nº 262 do próprio TCU. A simples mudança legislativa, sem alteração significativa na finalidade da norma, não deve ser interpretada como ruptura total de entendimentos jurisprudenciais bem fundamentados.</p>
+      <p>Portanto, embora o texto da nova Lei seja mais direto, ele não pode ser lido isoladamente, sem considerar o objetivo maior do processo licitatório: obter a proposta mais vantajosa sem violar o equilíbrio concorrencial ou a justiça procedimental.</p>
+      
+      <!-- TÓPICO 5 (TÍTULO) -->
+      <h2>
+        Conclusão Estratégica:
+        <span class="destaque-span"> Sua Empresa Pode (e Deve) se Defender</span>
+      </h2>
+      <!-- TEXTO DO TÓPICO 5 -->
+      <div>
+          <p>Diante desse cenário, é perfeitamente legítimo que empresas desclassificadas em razão de preço inferior a 75% do valor orçado pleiteiem o direito de demonstrar a viabilidade da proposta apresentada.</p>
+        
+          <p>Negar essa possibilidade de forma automática não apenas fere os princípios norteadores da Administração Pública, como também compromete a competitividade do certame, favorecendo modelos engessados e desfavoráveis à inovação e eficiência na contratação pública.</p>
+        
+          <p>Defendemos que a correta leitura do § 4º do art. 59 da Lei nº 14.133/2021 deve ser a de que se trata de uma presunção relativa de inexequibilidade — que pode (e deve) ser afastada quando o licitante comprova, de forma idônea e fundamentada, a viabilidade de sua proposta.</p>
+        
+          <!-- BACKGROUND DO TÓPICO 5 -->
+        <div class="destaque-estrategico">
+          <p class="etapas-titulo">
+            ⚙️ Etapas recomendadas para fortalecer sua defesa:
+          </p>
+          <ul>
+            <li>Identifique a base legal da desclassificação;</li>
+            <li>Reúna documentos que comprovem a viabilidade da proposta;</li>
+            <li>Solicite o direito de defesa e diligência junto ao órgão competente;</li>
+            <li>Consulte um escritório especializado em licitações e contratos administrativos.</li>
+          </ul>
+        </div>
+        <p>Em um ambiente jurídico cada vez mais técnico e competitivo, o preparo estratégico e o domínio da legislação vigente são diferenciais que podem determinar o sucesso de uma proposta. Não aceite a desclassificação sem lutar por seus direitos.</p>
+      </div>
+
+      <!-- TÓPICO 6 - DICA PROFISSIONAL -->
+      <div class="dica-profissional">
+        <h4 class="dica-titulo">⚠️ Dica Profissional</h4>
+        <p>Mesmo diante de uma desclassificação automática, busque apoio técnico-jurídico. Muitos processos são revertidos com argumentação sólida e provas técnicas. Atenção: tempo de reação pode ser decisivo para garantir seus direitos.</p>
+      </div>
+    </section>
+
+    <!-- LEIA TAMBÉM -->
+  <section style="margin: 2rem 0; padding: 1rem 1.25rem; border-left: 4px solid #eab308; background: #fef9c3; border-radius: 0 0.5rem 0.5rem 0;">
+    <p style="text-transform:uppercase; letter-spacing:0.12em; font-size:0.75rem; color:#a16207; font-weight:600; margin:0 0 0.5rem;">📖 Leia também</p>
+    <p style="margin:0;"><a href="/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html" style="color:#a16207; text-decoration:underline;"><strong>Como evitar ser desclassificado em licitações</strong></a> — causas mais comuns, checklist de proposta, defesa administrativa e caminhos judiciais sob a Lei 14.133/2021.</p>
+  </section>
+
+    <!-- CTA RELACIONADO AO ASSUNTO DO ARTIGO -->
+  <section class="cta">
+    <h3>Precisa defender sua proposta desclassificada?</h3>
+    <p>
+      O <strong>Souza Barros Araújo Advogados Associados</strong> é referência nacional em direito administrativo e no assessoramento de empresas em processos licitatórios, com sólida atuação em licitações públicas e defesa estratégica de empresas desclassificadas.
+    </p>
+    <div>
+      <a href="https://wa.me/5591986344794?text=Olá,%20Tudo%20Bem?%20Vim%20através%20do%20artigo%20publicado%20no%20site%20do%20escritório.%20Gostaria%20de%20conversar%20com%20o%20Advogado%20Especialista." class="cta-botao">
+        Fale com um Advogado Especialista
+      </a>
+    </div>
+  </section>
+
+    <!-- COMO CITAR ESTE ARTIGO ?-->
+    <section class="como-citar">
+      <h4 class="como-citar h4">Como citar este artigo</h4>
+      <p>
+        BARROS, Mateus Cerqueira. <strong>Preço muito baixo na licitação? Entenda por que você ainda pode defender sua proposta com base na nova Lei de Licitações</strong>. 13 de maio de 2025. Disponível em: 
+        <a href="https://souzabarrosaraujo.adv.br" class="text-indigo-600 underline" target="_blank">https://souzabarrosaraujo.adv.br</a>. Acesso em: dd mmm. aaaa.
+      </p>
+    </section>
+
+    <footer class="mt-16 text-sm text-gray-600 border-t pt-6 text-center">
+      <p>Publicado em: 13 de maio de 2025</p>
+      <p><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="text-indigo-600 underline">&larr; Voltar para lista de artigos</a></p>
+      <p class="mt-2">&copy; 2025 Souza Barros Araújo Advogados Associados</p>
+    </footer>
+
+  </article>
+
+  <script src="../../src/js/script.js" defer></script>
+  <script src="../../src/js/head.js" defer></script>
+
+</body>
+</html>
+</file>
+
 <file path="direitomedico/index.html">
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
@@ -10473,14 +11617,14 @@ const perguntas = [
         <div class="grid md:grid-cols-2 gap-6">
           <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
             <span class="text-xs uppercase tracking-widest text-yellow-600">Programa Mais Médicos</span>
-            <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Indenização Mais Médicos: critérios e valores</h3>
-            <p class="text-sm text-gray-600">Indenizações a participantes do Programa Mais Médicos conforme critérios territoriais, temporais e formativos: municípios abrangidos, ciclos, períodos de atuação, requerimento e indeferimentos.</p>
+            <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Indenizações e benefícios do Programa Mais Médicos: o que o médico precisa saber</h3>
+            <p class="text-sm text-gray-600">Entenda os critérios para receber integralmente a indenização no Mais Médicos valores das parcelas e benefícios no Programa Mais Médicos.</p>
             <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ver o tema completo →</span>
           </a>
           <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
             <span class="text-xs uppercase tracking-widest text-yellow-600">Programa Mais Médicos</span>
-            <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Transferência e Remanejamento no Mais Médicos: Guia Completo</h3>
-            <p class="text-sm text-gray-600">Movimentação de participantes entre municípios: modalidades, hipóteses normativas, procedimento administrativo e indeferimentos.</p>
+            <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer</h3>
+            <p class="text-sm text-gray-600">Saiba como solicitar transferência/remanejamento no Mais Médicos, quais documentos são necessários e como recorrer de uma negativa. Guia completo para médicos.</p>
             <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ver o tema completo →</span>
           </a>
         </div>
@@ -10500,7 +11644,7 @@ const perguntas = [
           </ul>
         </details>
         <details class="rounded-xl border border-gray-200 bg-white p-4 mb-3">
-          <summary class="cursor-pointer font-semibold text-gray-900">Transferência e Remanejamento no Mais Médicos: Guia Completo (1)</summary>
+          <summary class="cursor-pointer font-semibold text-gray-900">Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer (1)</summary>
           <ul class="mt-3 space-y-2">
             <li><a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-de-municipio-no-mais-medicos.html" class="text-yellow-700 hover:underline">Transferência de Município no Programa Mais Médicos: quando é possível e como pedir</a></li>
           </ul>
@@ -10517,12 +11661,6 @@ const perguntas = [
       </p>
       <!-- sba-lista:direitomedico limite=6 -->
       <div class="grid md:grid-cols-2 gap-6">
-        <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
-          <span class="text-xs uppercase tracking-widest text-yellow-600">Direito Médico</span>
-          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Auxílio-moradia retroativo: como calcular</h3>
-          <p class="text-sm text-gray-600">Como calcular o auxílio-moradia retroativo da residência médica: meses no prazo de 5 anos, 30% da bolsa bruta até 20/10/2025, 10% depois, exemplo e simulador.</p>
-          <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ler o artigo →</span>
-        </a>
         <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
           <span class="text-xs uppercase tracking-widest text-yellow-600">Direito Médico</span>
           <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Erro Médico: Quando Cabe Indenização?</h3>
@@ -10530,15 +11668,21 @@ const perguntas = [
           <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ler o artigo →</span>
         </a>
         <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
-          <span class="text-xs uppercase tracking-widest text-yellow-600">Direito Médico</span>
-          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Transferência e Remanejamento no Mais Médicos: Guia Completo</h3>
+          <span class="text-xs uppercase tracking-widest text-yellow-600">Mais Médicos</span>
+          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer</h3>
           <p class="text-sm text-gray-600">Saiba como solicitar transferência/remanejamento no Mais Médicos, quais documentos são necessários e como recorrer de uma negativa. Guia completo para médicos.</p>
           <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ler o artigo →</span>
         </a>
         <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
-          <span class="text-xs uppercase tracking-widest text-yellow-600">Direito Médico</span>
-          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Indenização Mais Médicos: critérios e valores</h3>
+          <span class="text-xs uppercase tracking-widest text-yellow-600">Mais Médicos – Indenizações</span>
+          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Indenizações e benefícios do Programa Mais Médicos: o que o médico precisa saber</h3>
           <p class="text-sm text-gray-600">Entenda os critérios para receber integralmente a indenização no Mais Médicos valores das parcelas e benefícios no Programa Mais Médicos.</p>
+          <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ler o artigo →</span>
+        </a>
+        <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
+          <span class="text-xs uppercase tracking-widest text-yellow-600">Direito Médico</span>
+          <h3 class="text-xl font-semibold mt-2 mb-2 text-gray-900 group-hover:text-yellow-700">Auxílio-moradia retroativo: como calcular</h3>
+          <p class="text-sm text-gray-600">Como calcular o auxílio-moradia retroativo da residência médica: meses no prazo de 5 anos, 30% da bolsa bruta até 20/10/2025, 10% depois, exemplo e simulador.</p>
           <span class="inline-block mt-3 text-sm font-medium text-[#b89c5a]">Ler o artigo →</span>
         </a>
         <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
@@ -10679,589 +11823,6 @@ const perguntas = [
 
 </body>
 </html>
-</file>
-
-<file path="publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
-<!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
-<head>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="icon" href="https://souzabarrosaraujo.adv.br/faviconn.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="https://souzabarrosaraujo.adv.br/src/images/favicon/favicon-32x32.png">
-  
-  <!-- AOS (Animate On Scroll) - CSS + JS -->
-  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Preço Muito Baixo na Licitação? Saiba Como Defender Sua Proposta | SBA Advogados</title>
-    <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html" />
-  <meta name="description" content="Sua proposta foi desclassificada por estar abaixo de 75% do valor estimado? Descubra como reverter esse cenário com base na Lei 14.133/2021.">
-  <meta name="author" content="Souza Barros Araújo Advogados Associados">
-  <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Preço Muito Baixo na Licitação? Saiba Como Defender Sua Proposta | SBA Advogados">
-  <meta property="og:description" content="Sua proposta foi desclassificada por inexequibilidade? Entenda seus direitos e saiba por que a presunção pode ser relativa.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
-  <meta property="og:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" />
-  <meta name="keywords" content="Licitação, Proposta Desclassificada, Proposta Inexequível, Lance Inexequível, Abaixo de 75%, Especialista em Defesa Licitatória, Pesquisa de Advogado, Direito Administrativo">
-  <link rel="stylesheet" href="../../src/css/style.css">
-  <link rel="stylesheet" href="../../src/css/artigo.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet"> 
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Structured Data: BreadcrumbList -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://souzabarrosaraujo.adv.br/" },
-      { "@type": "ListItem", "position": 2, "name": "Publicações", "item": "https://souzabarrosaraujo.adv.br/publicacoes/" },
-      { "@type": "ListItem", "position": 3, "name": "Licitações", "item": "https://souzabarrosaraujo.adv.br/publicacoes/" },
-      { "@type": "ListItem", "position": 4, "name": "Inexequibilidade de proposta", "item": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html" }
-    ]
-  }
-  </script>
-
-  <!-- Structured Data: Article -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html"
-    },
-    "headline": "Preço muito baixo na licitação? Presunção absoluta ou relativa de inexequibilidade",
-    "description": "Análise técnica sobre a desclassificação de propostas por preço inexequível na Lei 14.133/2021, com o entendimento consolidado pelo TCU e o caminho para defender a proposta.",
-    "inLanguage": "pt-BR",
-    "image": "https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png",
-    "author": {
-      "@type": "Organization",
-      "name": "Souza Barros Araújo Advogados Associados",
-      "url": "https://souzabarrosaraujo.adv.br/"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Souza Barros Araújo Advogados Associados",
-      "url": "https://souzabarrosaraujo.adv.br/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png"
-      }
-    },
-    "about": [
-      { "@type": "Thing", "name": "Licitações públicas" },
-      { "@type": "Thing", "name": "Lei 14.133/2021" },
-      { "@type": "Thing", "name": "Inexequibilidade de proposta" }
-    ]
-  }
-  </script>
-  <link rel="stylesheet" href="../../src/css/artigo-plus.css">
-  <script src="../../src/js/artigo-plus.js" defer></script>
-  <script src="/src/js/sba-medicao.js" defer></script>
-</head>
-
-<body>
-<header class="apx-header" id="apxHeader">
-  <div class="apx-bar">
-    <a class="apx-logo" href="https://souzabarrosaraujo.adv.br/#home" aria-label="Início — SBA Advogados">
-      <img src="../../src/images/novaslogos/svg/sba-horizontal-dourado.svg" alt="Souza Barros Araújo Advogados Associados" height="38">
-    </a>
-    <button class="apx-burger" id="apxBurger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="apx-menu" id="apxMenu" aria-label="Menu principal">
-      <a href="https://souzabarrosaraujo.adv.br/#home">Início</a>
-      <a href="https://souzabarrosaraujo.adv.br/#about">Sobre</a>
-      <a href="https://souzabarrosaraujo.adv.br/#services">Serviços</a>
-      <a href="https://souzabarrosaraujo.adv.br/#team">Nossa Equipe</a>
-      <a href="https://souzabarrosaraujo.adv.br/#areas">Áreas de Atuação</a>
-      <a href="https://souzabarrosaraujo.adv.br/publicacoes/">Publicações</a>
-      <a class="apx-contact" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20da%20SBA."><i class="fab fa-whatsapp"></i> Contato</a>
-    </nav>
-  </div>
-  <div class="apx-progress"><span id="scrollProgress"></span></div>
-</header>
-<nav aria-label="breadcrumb" class="max-w-screen-xl mx-auto px-4 pt-4 text-sm text-gray-500"><ol class="flex flex-wrap items-center gap-2"><li><a href="/" class="hover:text-yellow-600">Início</a></li><li aria-hidden="true">›</li><li><a href="/publicacoes/" class="hover:text-yellow-600">Publicações</a></li><li aria-hidden="true">›</li><li><a href="/publicacoes/" class="hover:text-yellow-600">Licitações</a></li><li aria-hidden="true">›</li><li aria-current="page" class="text-gray-800">Inexequibilidade de proposta</li></ol></nav>
-
-
-<!-- NAVBAR PARA ARTIGOS -->
-<article>
-    <!-- TÍTULO DO ARTIGO -->
-    <header class="text-center">
-      <h1 class="titulo-principal">Preço Muito Baixo na Licitação? Entenda Por Que Você Ainda <span class="destaque-span"> Pode Defender Sua Proposta </span> com Base na Nova Lei de Licitações</h1>
-      <p>Por <strong>Mateus Cerqueira Barros </strong> • Publicado em 13/05/2025</p>
-    </header>
-
-    <!-- ARTIGO -->
-    <section>
-      <div class="resumo">
-        <p> <strong>Resumo:</strong> A nova Lei de Licitações trouxe mudanças significativas, incluindo a presunção de inexequibilidade de propostas com valor inferior a 75% do orçamento estimado. Neste artigo, você entenderá por que essa presunção pode ser considerada relativa e como agir diante da desclassificação da sua proposta.</p>
-      </div>
-
-      <!-- TÓPICO 1 -->
-      <h2> Tópicos abordados</h2>
-      <ul>
-        <li>O que diz a nova Lei de Licitações sobre inexequibilidade</li>
-        <li>O caso emblemático julgado pelo TCU</li>
-        <li>Presunção absoluta ou relativa?</li>
-        <li>Impactos práticos e jurídicos para licitantes</li>
-        <li>Como se defender de uma desclassificação</li>
-      </ul>
-
-
-      <!-- TÓPICO 1 -->
-      <h2>
-        Uma Nova Realidade das Licitações Públicas: 
-        <br>
-        <span class="destaque-span">
-          O Desafio do Preço Inexequível
-        </span>
-      </h2>
-      <p>A Nova Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021) trouxe avanços significativos na tentativa de modernizar e racionalizar o processo licitatório no Brasil. No entanto, algumas de suas inovações têm gerado dúvidas e controvérsias, especialmente quando confrontadas com entendimentos anteriores e com os princípios constitucionais que regem a Administração Pública.</p>
-      <p>É o que se observa em relação ao § 4º do art. 59, que trata da inexequibilidade de propostas em obras e serviços de engenharia. Segundo o dispositivo, "serão consideradas inexequíveis as propostas cujos valores forem inferiores a 75% do valor orçado pela Administração". Mas... essa presunção seria absoluta, impedindo qualquer defesa da empresa licitante? Ou seria relativa, admitindo a possibilidade de demonstração de exequibilidade?</p>
-      
-      <!-- TÓPICO 2 -->
-      <h2>
-        O Caso Prático Analisado pelo 
-      <span class="destaque-span">Tribunal de Contas da União.</span>      </h2>
-      <div class="jurisprudencia">
-        <p><strong>Acórdão nº 2.198/2023:</strong> A Corte de Contas decidiu que a proposta com preço abaixo de 75% do valor orçado era inexequível, sem que a empresa pudesse justificar sua viabilidade.</p>
-      </div>
-      <p>Essa prática, segundo o TCU, estaria amparada no texto literal do § 4º do art. 59 da nova Lei de Licitações e no inciso III do mesmo artigo, que autoriza a desclassificação de propostas com preços inexequíveis. Em interpretação estritamente gramatical, a Corte de Contas entendeu que não caberia à Administração realizar diligência para verificar a viabilidade da proposta, pois o próprio texto legal já consideraria o preço como inexequível — ou seja, uma presunção absoluta.</p>
-     
-      <!-- TÓPICO 3 -->
-      <h2>
-        Presunção de Inexequibilidade:
-        <span class="destaque-span"> Absoluta ou Relativa?</span>
-      </h2>
-      <p>A conclusão do TCU, embora tecnicamente defensável, levanta sérias preocupações práticas e jurídicas. O conceito de inexequibilidade, em sua essência, está diretamente relacionado à capacidade específica da empresa licitante de cumprir com o objeto contratual. Ou seja, o que é inexequível para uma empresa pode ser perfeitamente viável para outra, a depender de sua estrutura de custos, poder de negociação, regime tributário, entre outros fatores estratégicos.</p>
-      <p>Dessa forma, interpretar o § 4º do art. 59 como uma presunção absoluta engessa o processo licitatório e compromete a busca pela proposta mais vantajosa para a Administração Pública, conforme determina o art. 11, inciso I da própria Lei nº 14.133/2021.</p>
-      <p>Além disso, tal interpretação contraria diretamente os princípios da economicidade, do interesse público e da competitividade, consagrados nos arts. 5º e 11 da Lei.</p>
-      
-      <!-- TÓPICO 4 -->
-      <h2>
-        Uma Leitura Jurídica Completa:
-        <span class="destaque-span">Interpretação Sistêmica da Norma.</span>
-      </h2>
-      <p>Ao analisar a norma dentro do sistema jurídico mais amplo — conforme exige a boa hermenêutica — é possível defender que o § 4º do art. 59 estabelece, na verdade, uma presunção relativa de inexequibilidade, sujeita à comprovação em sentido contrário por parte do licitante.</p>
-      <p>Esse entendimento, aliás, estava consolidado durante a vigência da antiga Lei nº 8.666/1993, conforme expressa a Súmula nº 262 do próprio TCU. A simples mudança legislativa, sem alteração significativa na finalidade da norma, não deve ser interpretada como ruptura total de entendimentos jurisprudenciais bem fundamentados.</p>
-      <p>Portanto, embora o texto da nova Lei seja mais direto, ele não pode ser lido isoladamente, sem considerar o objetivo maior do processo licitatório: obter a proposta mais vantajosa sem violar o equilíbrio concorrencial ou a justiça procedimental.</p>
-      
-      <!-- TÓPICO 5 (TÍTULO) -->
-      <h2>
-        Conclusão Estratégica:
-        <span class="destaque-span"> Sua Empresa Pode (e Deve) se Defender</span>
-      </h2>
-      <!-- TEXTO DO TÓPICO 5 -->
-      <div>
-          <p>Diante desse cenário, é perfeitamente legítimo que empresas desclassificadas em razão de preço inferior a 75% do valor orçado pleiteiem o direito de demonstrar a viabilidade da proposta apresentada.</p>
-        
-          <p>Negar essa possibilidade de forma automática não apenas fere os princípios norteadores da Administração Pública, como também compromete a competitividade do certame, favorecendo modelos engessados e desfavoráveis à inovação e eficiência na contratação pública.</p>
-        
-          <p>Defendemos que a correta leitura do § 4º do art. 59 da Lei nº 14.133/2021 deve ser a de que se trata de uma presunção relativa de inexequibilidade — que pode (e deve) ser afastada quando o licitante comprova, de forma idônea e fundamentada, a viabilidade de sua proposta.</p>
-        
-          <!-- BACKGROUND DO TÓPICO 5 -->
-        <div class="destaque-estrategico">
-          <p class="etapas-titulo">
-            ⚙️ Etapas recomendadas para fortalecer sua defesa:
-          </p>
-          <ul>
-            <li>Identifique a base legal da desclassificação;</li>
-            <li>Reúna documentos que comprovem a viabilidade da proposta;</li>
-            <li>Solicite o direito de defesa e diligência junto ao órgão competente;</li>
-            <li>Consulte um escritório especializado em licitações e contratos administrativos.</li>
-          </ul>
-        </div>
-        <p>Em um ambiente jurídico cada vez mais técnico e competitivo, o preparo estratégico e o domínio da legislação vigente são diferenciais que podem determinar o sucesso de uma proposta. Não aceite a desclassificação sem lutar por seus direitos.</p>
-      </div>
-
-      <!-- TÓPICO 6 - DICA PROFISSIONAL -->
-      <div class="dica-profissional">
-        <h4 class="dica-titulo">⚠️ Dica Profissional</h4>
-        <p>Mesmo diante de uma desclassificação automática, busque apoio técnico-jurídico. Muitos processos são revertidos com argumentação sólida e provas técnicas. Atenção: tempo de reação pode ser decisivo para garantir seus direitos.</p>
-      </div>
-    </section>
-
-    <!-- LEIA TAMBÉM -->
-  <section style="margin: 2rem 0; padding: 1rem 1.25rem; border-left: 4px solid #eab308; background: #fef9c3; border-radius: 0 0.5rem 0.5rem 0;">
-    <p style="text-transform:uppercase; letter-spacing:0.12em; font-size:0.75rem; color:#a16207; font-weight:600; margin:0 0 0.5rem;">📖 Leia também</p>
-    <p style="margin:0;"><a href="/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html" style="color:#a16207; text-decoration:underline;"><strong>Como evitar ser desclassificado em licitações</strong></a> — causas mais comuns, checklist de proposta, defesa administrativa e caminhos judiciais sob a Lei 14.133/2021.</p>
-  </section>
-
-    <!-- CTA RELACIONADO AO ASSUNTO DO ARTIGO -->
-  <section class="cta">
-    <h3>Precisa defender sua proposta desclassificada?</h3>
-    <p>
-      O <strong>Souza Barros Araújo Advogados Associados</strong> é referência nacional em direito administrativo e no assessoramento de empresas em processos licitatórios, com sólida atuação em licitações públicas e defesa estratégica de empresas desclassificadas.
-    </p>
-    <div>
-      <a href="https://wa.me/5591986344794?text=Olá,%20Tudo%20Bem?%20Vim%20através%20do%20artigo%20publicado%20no%20site%20do%20escritório.%20Gostaria%20de%20conversar%20com%20o%20Advogado%20Especialista." class="cta-botao">
-        Fale com um Advogado Especialista
-      </a>
-    </div>
-  </section>
-
-    <!-- COMO CITAR ESTE ARTIGO ?-->
-    <section class="como-citar">
-      <h4 class="como-citar h4">Como citar este artigo</h4>
-      <p>
-        BARROS, Mateus Cerqueira. <strong>Preço muito baixo na licitação? Entenda por que você ainda pode defender sua proposta com base na nova Lei de Licitações</strong>. 13 de maio de 2025. Disponível em: 
-        <a href="https://souzabarrosaraujo.adv.br" class="text-indigo-600 underline" target="_blank">https://souzabarrosaraujo.adv.br</a>. Acesso em: dd mmm. aaaa.
-      </p>
-    </section>
-
-    <footer class="mt-16 text-sm text-gray-600 border-t pt-6 text-center">
-      <p>Publicado em: 13 de maio de 2025</p>
-      <p><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="text-indigo-600 underline">&larr; Voltar para lista de artigos</a></p>
-      <p class="mt-2">&copy; 2025 Souza Barros Araújo Advogados Associados</p>
-    </footer>
-
-  </article>
-
-  <script src="../../src/js/script.js" defer></script>
-  <script src="../../src/js/head.js" defer></script>
-
-</body>
-</html>
-</file>
-
-<file path="src/css/style.css">
-/* --------------------------------------------------
-  ANIMAÇÕES PADRÃO
--------------------------------------------------- */
-@keyframes fadeInUp {
-    0% { opacity: 0; transform: translateY(20px); }
-    100% { opacity: 1; transform: translateY(0); }
-  }
-  
-  .animate-fade-in-up {
-    animation: fadeInUp 1s ease-out forwards;
-  }
-  
-  @keyframes pulse {
-    0% { transform: scale(1); }
-    50% { transform: scale(1.1); }
-    100% { transform: scale(1); }
-  }
-/* EFEITO FLUTUANTE */
-
-  @keyframes float {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-8px);
-  }
-}
-.animate-float {
-  animation: float 6s ease-in-out infinite;
-}
-
-@keyframes drift {
-  0%, 100% {
-    transform: translateX(0);
-  }
-  50% {
-    transform: translateX(6px);
-  }
-}
-/* FIM DO EFEITO FLUTUANTE*/
-
-.animate-drift {
-  animation: drift 5s ease-in-out infinite;
-}
-  
-  
-  /* Botão flutuante do WhatsApp */
-  .joinchat__button {
-    position: fixed;
-    bottom: 30px;
-    right: 30px;
-    background-color: #25d366;
-    color: white;
-    border-radius: 50%;
-    width: 60px;
-    height: 60px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    z-index: 9999;
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    animation: pulse 2s infinite;
-  }
-  
-  .joinchat__icon-inner {
-    background-color: #25d366;
-    border: 2px solid white;
-    border-radius: 50%;
-    padding: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  
-  .joinchat__icon-inner img {
-    width: 30px;
-    height: 30px;
-  }
-  
-  /* Tooltip escondida de verdade */
-  .joinchat__tooltip {
-    position: absolute;
-    right: 100%;
-    top: 50%;
-    transform: translateY(-50%);
-    margin-right: 10px;
-    background-color: #202c33;
-    color: white;
-    padding: 6px 12px;
-    border-radius: 6px;
-    font-size: 14px;
-    white-space: nowrap;
-    visibility: hidden;
-    opacity: 0;
-    transition: opacity 0.3s ease, visibility 0.3s ease;
-  }
-  
-  /* Aparece no hover */
-  .joinchat__button:hover .joinchat__tooltip {
-    visibility: visible;
-    opacity: 1;
-  }
-
-    /* NAV DE SERVIÇOS DE CADA ADVOGADO (SUBPÁGINA - landing pages) */
-  .dropdown:hover .dropdown-menu {
-    opacity: 1 !important;
-    transform: scale(1) !important;
-    pointer-events: auto !important;
-  }
-  
-  /* --------------------------------------------------
-    EFEITOS VISUAIS - CARDS DOS SERVIÇOS
-  -------------------------------------------------- */
-  #services .group:hover {
-    background-color: #f9f5ef;
-    border-color: #c49b57;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-  }
-  
-  /* --------------------------------------------------
-    ESTILO DO MENU DE NAVEGAÇÃO
-  -------------------------------------------------- */
-  .nav-link {
-    position: relative;
-    display: block;
-    padding: 0.5rem 1rem;
-    border-radius: 0.375rem;
-    color: #000;
-    transition: all 0.3s;
-  }
-  
-  .nav-link::after {
-    content: '';
-    position: absolute;
-    bottom: -14px;
-    left: 1rem;
-    right: 1rem;
-    height: 2px;
-    background-color: #facc15;
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 0.3s ease;
-  }
-  
-  .nav-link:hover {
-    background-color: #eab800;
-    color: white;
-  }
-  
-  .nav-link:hover::after,
-  .nav-link.active::after {
-    transform: scaleX(1);
-  }
-  
-  .nav-link.active {
-    color: #facc15;
-    font-weight: 600;
-  }
-  /*  */
-.gradient-text {
-  background: linear-gradient(90deg, #facc15, #eab308);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-
-/* Efeito LINHA embaixo do titulo h2 Landing page mateus */
-.gradient-text-glow {
-  background: linear-gradient(to right, #C7A248, #b6974b);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  display: inline-block;
-  position: relative;
-  transition: all 0.3s ease-in-out;
-  }
-.gradient-text-glow::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  bottom: -2px;
-  height: 1px;
-  width: 100%;
-  background: linear-gradient(to right, #C7A248, transparent);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-.gradient-text-glow:hover {
-  transform: scale(1.06);            /* Leve aumento */
-  letter-spacing: 2.0px;             /* Aumenta o espaçamento entre letras */
-}
-.gradient-text-glow:hover::after {
-  opacity: 1;
-}
-  
-  /* --------------------------------------------------
-    RESPONSIVIDADE GERAL - MOBILE FIRST
-  -------------------------------------------------- */
-  @media (max-width: 768px) {
-
-
-    
-    html, body {
-      overflow-x: hidden; /* ok */
-      margin: 0;
-      padding: 0;
-    }
-  
-    /* Ajuste de fundo com parallax */
-    .bg-parallax {
-      background-attachment: scroll !important;
-    }
-  
-    /* Tipografia geral */
-    h1, .text-5xl, .text-6xl, .text-7xl { font-size: 1.75rem; }
-    h2, .text-4xl, .text-3xl { font-size: 1.5rem; }
-    h3, .text-2xl { font-size: 1.25rem; }
-    p, .text-lg, .text-base { font-size: 1rem; }
-  
-    /* Grid padrão de 1 coluna */
-    .md\:grid-cols-2,
-    .md\:grid-cols-3,
-    .lg\:grid-cols-2,
-    .lg\:grid-cols-3,
-    .xl\:grid-cols-3 {
-      grid-template-columns: 1fr !important;
-    }
-  
-    /* Espaçamentos horizontais */
-    .px-6, .lg\:px-6, .lg\:px-8, .px-4 {
-      padding-left: 1rem !important;
-      padding-right: 1rem !important;
-    }
-  
-    /* Espaçamentos verticais */
-    .py-12, .py-24, .lg\:py-16, .lg\:py-12 {
-      padding-top: 2rem !important;
-      padding-bottom: 2rem !important;
-    }
-  
-    /* Imagens responsivas */
-    img {
-      max-width: 100%;
-      height: auto;
-    }
-  
-    /* Cards com padding reduzido */
-    .p-10, .p-8, .p-6 {
-      padding: 1rem !important;
-    }
-  
-    /* Justify vira alinhamento à esquerda */
-    .text-justify {
-      text-align: left !important;
-    }
-  
-    /* Seções que usavam full height */
-    .h-screen {
-      height: auto !important;
-      padding-top: 2rem;
-      padding-bottom: 2rem;
-    }
-  
-
-  
-    /* HOME */
-    #home h1 {
-      font-size: 1.9rem;
-      line-height: 2.4rem;
-    }
-  
-    #home p {
-      font-size: 1.05rem;
-      padding: 0 1rem;
-    }
-  
-    /* SOBRE */
-    #about .grid-cols-1 {
-      display: flex;
-      flex-direction: column-reverse;
-    }
-  
-    #about img {
-      max-height: 250px;
-      object-fit: cover;
-    }
-  
-    #about h2 {
-      font-size: 1.6rem;
-      text-align: center;
-    }
-  
-    #about p,
-    #about ul {
-      font-size: 0.95rem;
-    }
-  
-    /* AOS (Animações) */
-    [data-aos="slide-right"] {
-      transform: translateX(20px);
-    }
-  
-    /* EQUIPE */
-    #team img {
-      width: 100px;
-      height: 100px;
-      object-fit: cover;
-    }
-  
-    #team .text-xl {
-      font-size: 1.1rem;
-    }
-  
-    #team .text-justify {
-      text-align: left;
-    }
-  
-    /* DEPOIMENTOS */
-    #testimonial-carousel p {
-      font-size: 1.05rem;
-    }
-  
-    #testimonial-carousel strong {
-      font-size: 0.95rem;
-    }
-  
-    /* FOOTER - grid simplificado */
-    footer [class*="grid-cols-2"][class*="sm:grid-cols-3"] {
-      grid-template-columns: 1fr;
-    }
-  }
 </file>
 
 <file path="socios/mateusbarros/index.html">
@@ -11708,6 +12269,7 @@ const perguntas = [
       ]
     }
     </script>
+    <link rel="stylesheet" href="/src/css/landingpremium.css" />
   </head>
 
   <body class="bg-black text-white font-inter">
@@ -12965,14 +13527,14 @@ const perguntas = [
               </a>
               <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html" class="group block rounded-2xl p-6 border border-[#C7A248]/30 bg-white/5 hover:border-[#C7A248] hover:bg-white/10 transition">
                 <span class="text-xs uppercase tracking-widest text-[#C7A248]">Programa Mais Médicos</span>
-                <h3 class="text-lg font-semibold mt-2 mb-2 text-white">Indenização Mais Médicos: critérios e valores</h3>
-                <p class="text-sm text-gray-400">Indenizações a participantes do Programa Mais Médicos conforme critérios territoriais, temporais e formativos: municípios abrangidos, ciclos, períodos de atuação, requerimento e indeferimentos.</p>
+                <h3 class="text-lg font-semibold mt-2 mb-2 text-white">Indenizações e benefícios do Programa Mais Médicos: o que o médico precisa saber</h3>
+                <p class="text-sm text-gray-400">Entenda os critérios para receber integralmente a indenização no Mais Médicos valores das parcelas e benefícios no Programa Mais Médicos.</p>
                 <span class="inline-block mt-3 text-sm font-semibold text-[#C7A248] group-hover:underline">Ver o tema completo →</span>
               </a>
               <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html" class="group block rounded-2xl p-6 border border-[#C7A248]/30 bg-white/5 hover:border-[#C7A248] hover:bg-white/10 transition">
                 <span class="text-xs uppercase tracking-widest text-[#C7A248]">Programa Mais Médicos</span>
-                <h3 class="text-lg font-semibold mt-2 mb-2 text-white">Transferência e Remanejamento no Mais Médicos: Guia Completo</h3>
-                <p class="text-sm text-gray-400">Movimentação de participantes entre municípios: modalidades, hipóteses normativas, procedimento administrativo e indeferimentos.</p>
+                <h3 class="text-lg font-semibold mt-2 mb-2 text-white">Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer</h3>
+                <p class="text-sm text-gray-400">Saiba como solicitar transferência/remanejamento no Mais Médicos, quais documentos são necessários e como recorrer de uma negativa. Guia completo para médicos.</p>
                 <span class="inline-block mt-3 text-sm font-semibold text-[#C7A248] group-hover:underline">Ver o tema completo →</span>
               </a>
             </div>

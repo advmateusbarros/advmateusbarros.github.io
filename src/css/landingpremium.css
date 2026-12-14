@@ -555,3 +555,329 @@ body > section .sba-faq details > summary:active i { box-shadow: 0 0 0 5px #b89c
   body > section .sba-faq details::details-content { transition: none !important; }
 }
 /* Fim v1.1 — apenas CSS. */
+
+/* 14 — Refinamentos interativos v1.2 ------------------------------------ */
+/* Títulos: aumento perceptível, linha inferior e resposta mais rica ao hover */
+body > section :is(h2[class],h3.gradient-text-glow),
+.sba-landing .sba-section-title {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  transition:
+    color .38s ease,
+    transform .42s var(--lp-ease),
+    text-shadow .42s ease,
+    letter-spacing .38s ease,
+    filter .38s ease;
+}
+body > section .text-center > :is(h2[class],h3.gradient-text-glow),
+body > section h2.text-center {
+  margin-inline: auto;
+}
+body > section :is(h2[class],h3.gradient-text-glow)::after,
+.sba-landing .sba-section-title::after {
+  content: "";
+  display: block;
+  width: 58px;
+  max-width: 100%;
+  height: 2px;
+  margin-top: 16px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--lp-section-accent, var(--lp-gold)) 88%, white 12%), transparent);
+  opacity: .72;
+  transform: scaleX(.68);
+  transform-origin: left center;
+  transition:
+    width .58s var(--lp-ease),
+    opacity .38s ease,
+    transform .58s var(--lp-ease),
+    box-shadow .38s ease;
+}
+body > section .text-center > :is(h2[class],h3.gradient-text-glow)::after,
+body > section h2.text-center::after {
+  margin-inline: auto;
+  transform-origin: center;
+}
+@media (hover:hover) and (pointer:fine) {
+  body > section :is(h2[class],h3.gradient-text-glow):hover,
+  .sba-landing .sba-section-title:hover {
+    color: color-mix(in srgb, var(--lp-section-accent, var(--lp-gold)) 74%, var(--lp-section-ink) 26%);
+    transform: translateY(-4px) scale(1.03);
+    text-shadow: 0 8px 22px color-mix(in srgb, var(--lp-section-accent, var(--lp-gold)) 24%, transparent);
+    letter-spacing: -.05em;
+    filter: saturate(1.06);
+  }
+  body > section :is(h2[class],h3.gradient-text-glow):hover::before,
+  .sba-landing .sba-section-title:hover::before {
+    width: clamp(92px, 10vw, 138px);
+    box-shadow: 0 0 0 transparent, 0 6px 18px color-mix(in srgb, var(--lp-section-accent, var(--lp-gold)) 26%, transparent);
+  }
+  body > section :is(h2[class],h3.gradient-text-glow):hover::after,
+  .sba-landing .sba-section-title:hover::after {
+    width: clamp(112px, 18vw, 200px);
+    opacity: 1;
+    transform: scaleX(1);
+    box-shadow: 0 0 20px color-mix(in srgb, var(--lp-section-accent, var(--lp-gold)) 30%, transparent);
+  }
+}
+body > section :is(h2[class],h3.gradient-text-glow):active,
+.sba-landing .sba-section-title:active {
+  transform: translateY(-1px) scale(1.015);
+}
+
+/* Cards de conteúdo automático: título cresce no hover do card */
+body > #leia-tambem a.group.block h3,
+body > #outros-temas a.group.block h3,
+body > section .sba-card :is(.sba-card__titulo,.sba-card__title) {
+  transition:
+    color .35s ease,
+    transform .4s var(--lp-ease),
+    text-shadow .35s ease;
+  transform-origin: left center;
+}
+@media (hover:hover) and (pointer:fine) {
+  body > #leia-tambem a.group.block:hover h3,
+  body > #outros-temas a.group.block:hover h3,
+  body > section .sba-card:hover :is(.sba-card__titulo,.sba-card__title) {
+    transform: scale(1.055);
+    color: var(--lp-gold-dark);
+    text-shadow: 0 8px 18px rgba(121, 90, 43, .12);
+  }
+}
+
+/* Mini cards de benefícios ao lado da seção “Por que buscar esse reconhecimento?” */
+body > #home + section .grid.md\:grid-cols-2 > div:first-child {
+  display: grid;
+  gap: 16px;
+}
+body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group {
+  position: relative;
+  overflow: hidden;
+  align-items: center;
+  gap: 18px;
+  min-height: 104px;
+  padding: 20px 22px;
+  border: 1px solid rgba(198, 163, 106, .18);
+  border-radius: 22px;
+  background:
+    linear-gradient(145deg, rgba(255,255,255,.05), rgba(255,255,255,.015)),
+    linear-gradient(135deg, rgba(198,163,106,.08), rgba(198,163,106,0) 62%),
+    rgba(18, 23, 22, .88);
+  box-shadow: 0 16px 36px -28px rgba(0,0,0,.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transform-origin: center;
+  transition:
+    transform .48s var(--lp-ease),
+    border-color .38s ease,
+    box-shadow .48s ease,
+    background .45s ease,
+    translate .48s var(--lp-ease);
+}
+body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(120deg, transparent 0 20%, rgba(255,255,255,.13) 38%, transparent 58% 100%);
+  translate: -120% 0;
+  transition: translate .72s var(--lp-ease), opacity .38s ease;
+  opacity: .66;
+  pointer-events: none;
+}
+body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group::after {
+  content: "";
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 0;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, rgba(229, 204, 154, .9), transparent);
+  transform: scaleX(.22);
+  transform-origin: center;
+  opacity: .74;
+  transition: transform .48s var(--lp-ease), opacity .35s ease, box-shadow .35s ease;
+  pointer-events: none;
+}
+body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group > div:first-child {
+  position: relative;
+  flex: 0 0 58px;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  color: var(--lp-gold-light);
+  background:
+    radial-gradient(circle at 30% 30%, rgba(229,204,154,.18), transparent 55%),
+    linear-gradient(145deg, rgba(198,163,106,.18), rgba(198,163,106,.05));
+  border: 1px solid rgba(198,163,106,.25);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 10px 24px -18px rgba(229,204,154,.55);
+  transition:
+    transform .48s var(--lp-ease),
+    background .38s ease,
+    color .28s ease,
+    box-shadow .42s ease,
+    border-color .34s ease;
+}
+body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group > div:first-child i {
+  transition: transform .48s var(--lp-ease), color .28s ease, filter .38s ease;
+}
+body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group > span {
+  position: relative;
+  flex: 1 1 auto;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #d7ddd3;
+  transition: color .32s ease, transform .42s var(--lp-ease), text-shadow .32s ease;
+}
+body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group > span strong {
+  color: #fff8e9;
+  transition: color .32s ease;
+}
+@media (hover:hover) and (pointer:fine) {
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group:hover {
+    transform: translateY(-6px) scale(1.015);
+    border-color: rgba(229,204,154,.42);
+    box-shadow: 0 26px 58px -32px rgba(0,0,0,.92), 0 0 0 1px rgba(229,204,154,.09);
+    background:
+      linear-gradient(145deg, rgba(255,255,255,.08), rgba(255,255,255,.02)),
+      linear-gradient(135deg, rgba(198,163,106,.16), rgba(198,163,106,.02) 64%),
+      rgba(24, 30, 28, .96);
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group:hover::before {
+    translate: 140% 0;
+    opacity: .92;
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group:hover::after {
+    transform: scaleX(1);
+    opacity: 1;
+    box-shadow: 0 0 18px rgba(229,204,154,.34);
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group:hover > div:first-child {
+    transform: translateY(-3px) scale(1.08) rotate(-6deg);
+    background:
+      radial-gradient(circle at 30% 30%, rgba(229,204,154,.28), transparent 55%),
+      linear-gradient(145deg, rgba(229,204,154,.28), rgba(198,163,106,.08));
+    border-color: rgba(229,204,154,.42);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 18px 32px -24px rgba(229,204,154,.8);
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group:hover > div:first-child i {
+    transform: scale(1.12);
+    color: #fff5dc;
+    filter: drop-shadow(0 4px 12px rgba(229,204,154,.25));
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group:hover > span {
+    color: #f0ede6;
+    transform: translateX(3px);
+    text-shadow: 0 6px 18px rgba(229,204,154,.08);
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group:hover > span strong {
+    color: var(--lp-gold-light);
+  }
+}
+body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group:active {
+  transform: translateY(-2px) scale(1.008);
+}
+
+/* Fundamentação legal ao lado ganha mais destaque e diálogo visual */
+body > #home + section .grid.md\:grid-cols-2 > div:last-child {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top right, rgba(198,163,106,.12), transparent 36%),
+    linear-gradient(145deg, rgba(255,255,255,.04), rgba(255,255,255,.015)),
+    #111111 !important;
+  transition:
+    transform .48s var(--lp-ease),
+    border-color .34s ease,
+    box-shadow .42s ease,
+    background .42s ease;
+}
+body > #home + section .grid.md\:grid-cols-2 > div:last-child::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, rgba(229,204,154,.95), rgba(198,163,106,.45), transparent);
+  transform: scaleX(.28);
+  transform-origin: left;
+  transition: transform .58s var(--lp-ease), box-shadow .4s ease;
+}
+@media (hover:hover) and (pointer:fine) {
+  body > #home + section .grid.md\:grid-cols-2 > div:last-child:hover {
+    transform: translateY(-6px);
+    border-color: rgba(229,204,154,.55) !important;
+    box-shadow: 0 32px 62px -34px rgba(0,0,0,.92), 0 0 0 1px rgba(229,204,154,.08);
+    background:
+      radial-gradient(circle at top right, rgba(198,163,106,.18), transparent 36%),
+      linear-gradient(145deg, rgba(255,255,255,.06), rgba(255,255,255,.02)),
+      #151515 !important;
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:last-child:hover::before {
+    transform: scaleX(1);
+    box-shadow: 0 4px 16px rgba(229,204,154,.28);
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:last-child:hover h3 {
+    transform: translateX(3px) scale(1.03);
+    color: #efd7a7;
+  }
+}
+body > #home + section .grid.md\:grid-cols-2 > div:last-child h3 {
+  transition: transform .42s var(--lp-ease), color .32s ease, text-shadow .32s ease;
+}
+body > #home + section .grid.md\:grid-cols-2 > div:last-child p {
+  transition: color .32s ease;
+}
+@media (hover:hover) and (pointer:fine) {
+  body > #home + section .grid.md\:grid-cols-2 > div:last-child:hover p {
+    color: #e2e6dd;
+  }
+}
+
+/* Sinais perceptíveis também em touch: estado base mais rico e resposta ao toque */
+@media (hover:none) {
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group {
+    border-color: rgba(229,204,154,.22);
+    box-shadow: 0 18px 34px -28px rgba(0,0,0,.9);
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group::after {
+    transform: scaleX(.88);
+    opacity: .92;
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group:active {
+    transform: scale(.985);
+    background:
+      linear-gradient(145deg, rgba(255,255,255,.08), rgba(255,255,255,.02)),
+      linear-gradient(135deg, rgba(198,163,106,.16), rgba(198,163,106,.02) 64%),
+      rgba(24, 30, 28, .96);
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:last-child:active {
+    transform: scale(.99);
+  }
+}
+
+@media (max-width: 767px) {
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group {
+    min-height: 0;
+    padding: 18px 18px;
+    border-radius: 20px;
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group > div:first-child {
+    flex-basis: 52px;
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+  }
+  body > #home + section .grid.md\:grid-cols-2 > div:first-child > .group > span {
+    font-size: .98rem;
+    line-height: 1.68;
+  }
+  body > section :is(h2[class],h3.gradient-text-glow)::after,
+  .sba-landing .sba-section-title::after {
+    width: 76px;
+  }
+}
