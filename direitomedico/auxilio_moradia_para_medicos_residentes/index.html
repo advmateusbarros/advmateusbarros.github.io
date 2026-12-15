@@ -200,6 +200,7 @@
     <link rel="stylesheet" href="/src/css/landingdark.css" />
 </head>
     <body class="bg-black text-white font-inter">
+        <div id="scrollProgress" aria-hidden="true"></div>
 <nav aria-label="breadcrumb" class="max-w-screen-xl mx-auto px-4 pt-4 text-sm text-gray-400"><ol class="flex flex-wrap items-center gap-2"><li><a href="/" class="hover:text-yellow-400">Início</a></li><li aria-hidden="true">›</li><li><a href="/direitomedico/" class="hover:text-yellow-400">Direito Médico</a></li><li aria-hidden="true">›</li><li aria-current="page" class="text-gray-200">Auxílio-Moradia para Residentes</li></ol></nav>
 
     <!-- BARRA NAV INICIAL RESPONSIVA -->
@@ -767,5 +768,51 @@
         <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
         <script>AOS.init({ once: false, duration: 800 });</script>
 
+            <!-- SBA Scroll Motion: fallback progressivo, sem modificar regiões automáticas. -->
+        <script>
+        (() => {
+          const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+          const nativeMotion = window.CSS && CSS.supports('animation-timeline: view()') && CSS.supports('animation-range: entry 0% entry 90%');
+          // A barra usa o script.js existente; atualiza também no load/resize,
+          // inclusive quando a página abre restaurada em uma posição de scroll.
+          const progress = document.getElementById('scrollProgress');
+          let pending = false;
+          function updateProgress() {
+            pending = false;
+            const doc = document.scrollingElement || document.documentElement;
+            const total = doc.scrollHeight - doc.clientHeight;
+            if (progress) progress.style.width = (total > 0 ? Math.max(0, Math.min(1, doc.scrollTop / total)) * 100 : 0) + '%';
+          }
+          function queueProgress() {
+            if (!pending) { pending = true; requestAnimationFrame(updateProgress); }
+          }
+          // Complementa a barra existente sem alterar seu código. O CSS nativo
+          // prevalece quando disponível; a largura inline é a alternativa.
+          window.addEventListener('scroll', queueProgress, { passive: true });
+          window.addEventListener('resize', queueProgress, { passive: true });
+          window.addEventListener('pageshow', queueProgress);
+          window.addEventListener('load', queueProgress, { once: true });
+          if ('ResizeObserver' in window) new ResizeObserver(queueProgress).observe(document.body);
+          queueProgress();
+          if (nativeMotion || reduce.matches || !('IntersectionObserver' in window)) return;
+          const groups = [
+            ['body > section:not(#home)', 'sba-motion-chapter'],
+            ['body > section:not(#home) :is(h2,h3.gradient-text-glow)', 'sba-motion-heading'],
+            ['body > section:not(#home) :is(.sba-card,article[class*="bg-[#111]"],.grid > :is(div,li)[class*="bg-[#11"],.grid > div[class*="bg-[#1a"],.grid > div[class*="bg-[#161"],a.group.block,.sba-topic-card,.sba-tool-card,.sba-jurisprudencia-card),body > #sobre > .grid > ul > li,body > section > .grid > div:first-child > div.group', 'sba-motion-card'],
+            ['body > section:not(#home) :is(.sba-disclosure,.sba-inline-cta,.sba-window,.sba-detail-panel > h3,.sba-detail-panel > p),body > #perguntas-frequentes details,body > #sobre > .grid > div:first-child > p,body > section:not(#home) .sba-section-intro > p:last-child,body > #cta > div > p:first-of-type,body > #referencias li', 'sba-motion-detail'],
+            ['body > #advogado > .grid > div:first-child > div:not(.absolute)', 'sba-motion-image']
+          ];
+          const targets = new Map();
+          groups.forEach(([selector, cls]) => document.querySelectorAll(selector).forEach(el => targets.set(el, cls)));
+          const observer = new IntersectionObserver(entries => {
+            for (const entry of entries) {
+              const cls = targets.get(entry.target);
+              if (entry.isIntersecting && !reduce.matches) entry.target.classList.add(cls);
+              else if (!entry.isIntersecting) entry.target.classList.remove(cls);
+            }
+          }, { threshold: 0, rootMargin: '0px 0px -5% 0px' });
+          targets.forEach((cls, el) => observer.observe(el));
+        })();
+        </script>
     </body>
 </html>

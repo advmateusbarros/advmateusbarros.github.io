@@ -1,10 +1,10 @@
-/* SBA ADVOGADOS — LANDING DARK v1.1
+/* SBA ADVOGADOS — LANDING DARK v1.2
    Variante independente da Landing Premium v1.3. Não importar os dois temas.
    Pilotos: auxílio-moradia e bonificação. Nenhuma dependência nova.
    Tokens, layout, componentes e estados organizados para futuro Design System. */
 :root {
   color-scheme: dark;
-  --lp-dark-version: 1.1;
+  --lp-dark-version: 1.2;
   --lp-ink:#f2eee5; --lp-deep:#0b0b0b; --lp-dark:#1c1c1c;
   --lp-paper:#151515; --lp-white:#242424; --lp-gold:#c49b57;
   --lp-gold-light:#e5cc9a; --lp-gold-dark:#d8b77d;
@@ -308,7 +308,6 @@ body > #perguntas-frequentes details[open] > p,body > section .sba-faq details[o
 @keyframes lp-orbit{from{scale:.94;opacity:.55;}to{scale:1.06;opacity:1;}}
 @keyframes lp-flow{0%,100%{background-position:0% 0;}50%{background-position:100% 0;}}
 @keyframes ld-reveal{from{opacity:.75;translate:0 15px;}to{opacity:1;translate:0 0;}}
-@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){body > section:not(#home) h2,body > section:not(#home) :is(article,.grid > div,.grid > li,a.group.block) > h3{animation:ld-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 75%;}}}
 /* 13 — Responsividade e touch */
 @media(min-width:1100px){
  body > #home{min-height:clamp(530px,43vw,690px);padding-block:85px!important;}
@@ -450,3 +449,121 @@ body > section .sba-window p{font-size:.88rem;margin:0;}
 /* Limita a exceção ao componente editorial: style.css legado força .grid a
    uma coluna até 768px, inclusive. A partir de 768px, estes pares são iguais. */
 @media(min-width:768px){body > section .sba-equal-grid.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch!important;}body > section .sba-equal-grid.grid > .sba-card{height:auto;align-self:stretch;}}
+
+
+/* 15 — SBA Scroll Motion v1.2
+   A animação usa a posição real do scroll quando suportada. Sem suporte,
+   o observador leve do HTML dispara a mesma entrada, sem esconder conteúdo.
+   O desenho, alturas e regras de hover de v1.1 permanecem independentes. */
+:root { --sba-motion-distance: 30px; --sba-motion-side: 14px; }
+
+/* Barra fixa: o script.js original atualiza width nos navegadores antigos.
+   Em navegadores modernos, o compositor CSS acompanha o scroll diretamente. */
+body > #scrollProgress {
+  position: fixed; z-index: 9999; top: 0; left: 0;
+  width: 0; height: 4px; max-width: 100%; pointer-events: none;
+  background: linear-gradient(90deg,#9c7137,#c49b57 34%,#d4af37 70%,#ffe9b0);
+  box-shadow: 0 0 10px #d4af3790, 0 1px 8px #c49b5740;
+  border-radius: 0 3px 3px 0; transform-origin: left center;
+  transition: width .12s linear;
+}
+@keyframes sba-reading-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@supports (animation-timeline: scroll(root block)) {
+  @media (prefers-reduced-motion: no-preference) {
+    body > #scrollProgress {
+      width: 100% !important; transition: none;
+      animation: sba-reading-progress linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
+/* Entrada de capítulos: a linha decorativa se abre conforme a seção chega. */
+body > section:not(#home)::before {
+  content: ""; position: absolute; top: 0; left: 10%; right: 10%;
+  height: 1px; pointer-events: none;
+  background: linear-gradient(90deg,transparent,#c49b5777 24%,#d4af37 50%,#c49b5777 76%,transparent);
+  transform-origin: center; opacity: .68;
+}
+@keyframes sba-section-divider { from { transform: scaleX(.16); opacity: .15; } to { transform: scaleX(1); opacity: .68; } }
+/* Transform independente de translate: o hover dos cards permanece funcional.
+   Conteúdo nunca inicia invisível, e o fill termina quando a entrada acaba. */
+@keyframes sba-scroll-heading { from { opacity: .55; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes sba-scroll-card {
+  from { opacity: .50; transform: translate3d(var(--sba-enter-x,0px),var(--sba-motion-distance),0) scale(.97); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes sba-scroll-detail { from { opacity: .58; transform: translateY(21px) scale(.985); } to { opacity: 1; transform: none; } }
+@keyframes sba-scroll-image { from { opacity: .55; transform: translate3d(-14px,24px,0) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes sba-scroll-meter { from { opacity: .6; transform: scaleX(.12); } to { opacity: 1; transform: scaleX(1); } }
+
+/* Efeitos diferentes por papel, sem depender do texto ou editar as listas CMS. */
+body > section:not(#home) :is(.sba-card,article[class*="bg-[#111]"],.grid > :is(div,li)[class*="bg-[#11"],.grid > div[class*="bg-[#1a"],.grid > div[class*="bg-[#161"],a.group.block,.sba-topic-card,.sba-tool-card,.sba-jurisprudencia-card),
+body > #sobre > .grid > ul > li,
+body > section > .grid > div:first-child > div.group {
+  --sba-enter-x: 0px; --sba-entry-start: 0%; --sba-entry-end: 75%; --sba-entry-delay: 0ms;
+}
+/* As colunas se revelam em sequência no desktop. No celular, entram de baixo. */
+@media (min-width:768px) {
+  body > section :is(.sba-law-grid,.sba-equal-grid,.grid) > :is(.sba-card,a.group.block,div[class*="bg-[#11"],div[class*="bg-[#1a"],div[class*="bg-[#161"],li[class*="bg-[#11"]):nth-child(odd) { --sba-enter-x: calc(-1 * var(--sba-motion-side)); }
+  body > section :is(.sba-law-grid,.sba-equal-grid,.grid) > :is(.sba-card,a.group.block,div[class*="bg-[#11"],div[class*="bg-[#1a"],div[class*="bg-[#161"],li[class*="bg-[#11"]):nth-child(even) { --sba-enter-x: var(--sba-motion-side); --sba-entry-start: 5%; --sba-entry-end: 88%; --sba-entry-delay: 95ms; }
+  body > section .sba-law-grid > .sba-card:nth-child(3) { --sba-enter-x: var(--sba-motion-side); --sba-entry-start: 12%; --sba-entry-end: 95%; --sba-entry-delay: 175ms; }
+  body > section .sba-law-grid > .sba-card:nth-child(2) { --sba-enter-x: 0px; }
+}
+@media (max-width:767px) { :root { --sba-motion-distance: 21px; --sba-motion-side: 0px; } }
+
+@supports (animation-timeline: view()) and (animation-range: entry 0% entry 90%) {
+ @media (prefers-reduced-motion: no-preference) {
+  body > section:not(#home) { view-timeline-name: --sba-chapter; view-timeline-axis: block; }
+  body > section:not(#home)::before { animation: sba-section-divider linear backwards; animation-timeline: --sba-chapter; animation-range: entry 0% entry 60%; }
+  body > section:not(#home) :is(h2,h3.gradient-text-glow) {
+    animation: sba-scroll-heading linear backwards; animation-timeline: view(); animation-range: entry 0% entry 75%;
+  }
+  body > section:not(#home) :is(.sba-card,article[class*="bg-[#111]"],.grid > :is(div,li)[class*="bg-[#11"],.grid > div[class*="bg-[#1a"],.grid > div[class*="bg-[#161"],a.group.block,.sba-topic-card,.sba-tool-card,.sba-jurisprudencia-card),
+  body > #sobre > .grid > ul > li, body > section > .grid > div:first-child > div.group {
+    animation: sba-scroll-card linear backwards; animation-timeline: view();
+    animation-range: entry var(--sba-entry-start,0%) entry var(--sba-entry-end,75%);
+  }
+  body > section:not(#home) :is(.sba-disclosure,.sba-inline-cta,.sba-window,.sba-detail-panel > h3,.sba-detail-panel > p),
+  body > #perguntas-frequentes details, body > #sobre > .grid > div:first-child > p,
+  body > section:not(#home) .sba-section-intro > p:last-child,body > #cta > div > p:first-of-type,
+  body > #referencias li {
+    animation: sba-scroll-detail linear backwards; animation-timeline: view(); animation-range: entry 0% entry 80%;
+  }
+  body > #advogado > .grid > div:first-child > div:not(.absolute) { animation: sba-scroll-image linear backwards; animation-timeline: view(); animation-range: entry 0% entry 75%; }
+  body > section .sba-window-track > span:nth-child(2) { transform-origin: left center; animation: sba-scroll-meter linear backwards; animation-timeline: view(); animation-range: entry 0% entry 95%; }
+ }
+}
+
+/* Fallback por IntersectionObserver: classes só no DOM em execução.
+   Sem JavaScript, todo conteúdo permanece visível e funcional. */
+@media (prefers-reduced-motion: no-preference) {
+  body > section.sba-motion-chapter::before { animation: sba-section-divider .8s var(--lp-ease) backwards; }
+  body .sba-motion-heading { animation: sba-scroll-heading .72s var(--lp-ease) backwards; }
+  body .sba-motion-card { animation: sba-scroll-card .78s var(--lp-ease) var(--sba-entry-delay,0ms) backwards; }
+  body .sba-motion-detail { animation: sba-scroll-detail .66s var(--lp-ease) backwards; }
+  body .sba-motion-image { animation: sba-scroll-image .88s var(--lp-ease) backwards; }
+  body .sba-motion-detail.sba-window .sba-window-track > span:nth-child(2) {
+    transform-origin: left center; animation: sba-scroll-meter .9s var(--lp-ease) .15s backwards;
+  }
+}
+/* Touch e teclado: nenhuma transição deve prejudicar o acesso aos links. */
+body > section :is(.sba-card,a.group.block,details):focus-within { animation: none; opacity: 1; }
+@media (hover:none),(pointer:coarse) {
+  body > section :is(.sba-card,a.group.block,.grid > :is(div,li)[class*="bg-[#11"]):active { scale: .985; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body > #scrollProgress { width: 0; animation: none !important; transition: none !important; transform: none !important; }
+  body > section:not(#home)::before { transform: none; opacity: .68; }
+  body :is(.sba-motion-heading,.sba-motion-card,.sba-motion-detail,.sba-motion-image) { animation: none !important; opacity: 1; }
+}
+/* overflow:hidden cria um scrollport intermediário, mesmo sem rolagem.
+   clip mantém o recorte visual e permite que view() acompanhe o documento. */
+@supports (overflow: clip) and (animation-timeline: view()) {
+  body > section:not(#home).overflow-hidden { overflow: clip; }
+  body > section .sba-window-track { overflow: clip; }
+  @media (max-width:768px) {
+    html, body { overflow-x: clip; overflow-y: visible; }
+  }
+}
+/* Fim — Landing Dark v1.2 */
