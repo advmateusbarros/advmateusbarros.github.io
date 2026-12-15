@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR" class="scroll-smooth sba-portal-document">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -20,17 +20,13 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../src/images/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="96x96" href="../src/images/favicon/favicon-96x96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../src/images/favicon/favicon-180x180.png">
-  <meta name="theme-color" content="#1a202c">
+  <meta name="theme-color" content="#0b0b0b">
   <meta name="apple-mobile-web-app-title" content="SBA Advogados">
 
   <!-- Assets -->
-  <script src="https://cdn.tailwindcss.com"></script>
+
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../src/css/style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
-  <link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet" />
+
   <script src="../src/js/head.js" defer></script>
   <script src="../src/js/script.js" defer></script>
 
@@ -136,177 +132,38 @@
   }
   </script>
   <script src="/src/js/sba-medicao.js" defer></script>
+
+  <link rel="stylesheet" href="/src/css/portalpremium.css?v=1.0" />
 </head>
-
-<body class="bg-white text-gray-900">
-
-  <!-- SCROLL PROGRESS -->
-  <div class="fixed top-0 left-0 w-full h-1 z-50 bg-transparent">
-    <div id="scrollProgress" class="h-full bg-yellow-500 w-0 transition-all duration-300 ease-out"></div>
-  </div>
-
-  <!-- NAVBAR -->
-  <nav class="sticky top-0 z-40 w-full bg-white border-b border-yellow-500 shadow-md">
-    <div class="max-w-screen-xl mx-auto flex flex-wrap items-center justify-center md:justify-between p-4 text-center">
-      <a href="https://souzabarrosaraujo.adv.br/" class="flex items-center space-x-3">
-        <img src="../src/images/logo/colorida_semfundo_legenda.png" alt="Souza Barros Araújo Advogados" width="240" height="135" class="w-56 md:w-48 h-auto">
-      </a>
-      <div class="flex md:order-2 items-center space-x-2">
-        <a href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20de%20Direito%20M%C3%A9dico."
-           class="px-5 py-2 rounded-full border border-yellow-500 text-black hover:bg-yellow-500 hover:text-white font-medium transition duration-300 text-sm shadow">
-          Falar com um advogado
-        </a>
-        <button data-collapse-toggle="navbar-med" type="button" class="md:hidden p-2 text-black rounded focus:outline-none focus:ring-2 focus:ring-yellow-500 hover:bg-yellow-100 transition" aria-controls="navbar-med" aria-expanded="false" aria-label="Abrir o menu">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
-      </div>
-      <div class="hidden w-full md:flex md:w-auto md:order-1" id="navbar-med">
-        <ul class="flex flex-col md:flex-row md:space-x-8 mt-4 md:mt-0 text-sm font-medium">
-          <li><a href="https://souzabarrosaraujo.adv.br/" class="nav-link">Início</a></li>
-          <li><a href="#servicos" class="nav-link">Serviços</a></li>
-          <li><a href="#residencia" class="nav-link">Temas</a></li>
-          <li><a href="#artigos" class="nav-link">Artigos</a></li>
-          <li><a href="#faq" class="nav-link">FAQ</a></li>
-          <li><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="nav-link">Publicações</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <!-- BREADCRUMB -->
-  <nav aria-label="breadcrumb" class="max-w-screen-xl mx-auto px-4 pt-6 text-sm text-gray-500">
-    <ol class="flex flex-wrap items-center gap-2">
-      <li><a href="https://souzabarrosaraujo.adv.br/" class="hover:text-yellow-600">Início</a></li>
-      <li aria-hidden="true">›</li>
-      <li aria-current="page" class="text-gray-800">Direito Médico</li>
-    </ol>
-  </nav>
-
-  <!-- HERO -->
-  <header class="max-w-screen-xl mx-auto px-4 pt-6 pb-10">
-    <p class="text-xs uppercase tracking-widest text-yellow-600 font-semibold mb-3">Direito Médico e da Saúde</p>
-    <h1 class="text-4xl md:text-5xl font-[Playfair Display] font-extrabold text-[#1a1a1a] leading-tight mb-5">
-      Advogado de Direito Médico em Belém, com atuação em todo o Brasil
-    </h1>
-    <p class="text-lg text-gray-700 max-w-3xl leading-relaxed mb-6">
-      A SBA Advogados atua na defesa de <strong>médicos, residentes, clínicas e hospitais</strong> e no assessoramento de <strong>pacientes</strong> em situações que envolvem responsabilidade civil, processos éticos, direito da residência médica e questões regulatórias do setor da saúde.
-    </p>
-    <div class="flex flex-wrap gap-3">
-      <a href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20de%20Direito%20M%C3%A9dico."
-         class="inline-flex items-center gap-2 bg-yellow-500 text-black font-semibold py-3 px-6 rounded-full hover:bg-yellow-400 transition">
-        <i class="fab fa-whatsapp text-xl"></i> Falar com um advogado
-      </a>
-      <a href="#servicos"
-         class="inline-flex items-center gap-2 border border-yellow-500 text-yellow-700 font-semibold py-3 px-6 rounded-full hover:bg-yellow-500 hover:text-white transition">
-        Ver áreas de atuação
-      </a>
+<body class="sba-portal-page" data-sba-area="direitomedico">
+  <a class="pp-skip" href="#conteudo">Ir para o conteúdo</a>
+  <div class="pp-progress" aria-hidden="true"><div id="scrollProgress"></div></div>
+  <header class="pp-header" id="topo">
+    <div class="pp-shell pp-header-inner">
+      <a href="https://souzabarrosaraujo.adv.br/" class="pp-brand" aria-label="SBA Advogados — início"><img src="/src/images/novaslogos/ATUAL/svg/sba-horizontal-dourado.svg" alt="Souza Barros Araújo Advogados" width="1082" height="280" /></a>
+      <nav class="pp-desktop-nav" aria-label="Menu principal"><ul><li><a href="https://souzabarrosaraujo.adv.br/" class="pp-nav-link">Início</a></li><li><a href="#residencia" class="pp-nav-link">Temas</a></li><li><a href="#artigos" class="pp-nav-link">Artigos</a></li><li><a href="#servicos" class="pp-nav-link">Atuação</a></li><li><a href="#faq" class="pp-nav-link">FAQ</a></li><li><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="pp-nav-link">Publicações</a></li></ul></nav>
+      <div class="pp-header-action"><a class="pp-button pp-button--gold" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20de%20Direito%20M%C3%A9dico." data-sba-pos="cabecalho"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 20l.9-4.5a8.5 8.5 0 1 1 16.1-4Z"/><path d="M8 9c0 4 3 7 7 7l1-3-3-1-1 1-2-2 1-1-1-3Z"/></svg><span>Atendimento</span></a></div>
+      <details id="navbar-med" class="pp-mobile-menu"><summary aria-label="Menu de navegação"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></summary><nav aria-label="Menu principal para dispositivos móveis"><ul><li><a href="https://souzabarrosaraujo.adv.br/" class="pp-nav-link">Início</a></li><li><a href="#residencia" class="pp-nav-link">Temas</a></li><li><a href="#artigos" class="pp-nav-link">Artigos</a></li><li><a href="#servicos" class="pp-nav-link">Atuação</a></li><li><a href="#faq" class="pp-nav-link">FAQ</a></li><li><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="pp-nav-link">Publicações</a></li></ul><a class="pp-button pp-button--gold" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20de%20Direito%20M%C3%A9dico." data-sba-pos="cabecalho"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 20l.9-4.5a8.5 8.5 0 1 1 16.1-4Z"/><path d="M8 9c0 4 3 7 7 7l1-3-3-1-1 1-2-2 1-1-1-3Z"/></svg><span>Falar com um advogado</span></a></nav></details>
     </div>
   </header>
-
-  <main class="max-w-screen-xl mx-auto px-4 space-y-16">
-
-    <!-- O QUE É -->
-    <section aria-labelledby="h2-oque">
-      <h2 id="h2-oque" class="text-3xl font-[Playfair Display] font-bold text-[#1a1a1a] mb-4">O que é Direito Médico?</h2>
-      <div class="text-gray-700 leading-relaxed space-y-4 max-w-4xl">
-        <p>
-          <strong>Direito Médico</strong> é o ramo da advocacia que trata das relações jurídicas na área da saúde: médicos e demais profissionais, pacientes, hospitais, planos de saúde, operadoras, instituições de ensino em residência médica e o poder público. Envolve, ao mesmo tempo, <strong>responsabilidade civil</strong>, <strong>direito administrativo sanitário</strong>, <strong>direito do consumidor</strong>, <strong>direito trabalhista</strong> aplicado a profissionais da saúde e <strong>direito ético-disciplinar</strong> perante o Conselho Regional de Medicina (CRM) e o Conselho Federal de Medicina (CFM).
-        </p>
-        <p>
-          A atuação exige domínio combinado da legislação — Código Civil (arts. 186, 927 e 951), Código de Defesa do Consumidor (art. 14, §4º), Lei 8.080/90 (SUS), Lei 6.932/81 (residência médica), Lei 12.842/13 (Ato Médico), resoluções do CFM e o Código de Ética Médica — e da <strong>linguagem técnica da medicina</strong>, essencial para leitura de prontuários, laudos e perícias.
-        </p>
-      </div>
+  <div class="pp-hero-band pp-dark">
+    <nav class="pp-shell pp-breadcrumb" aria-label="breadcrumb"><ol><li><a href="https://souzabarrosaraujo.adv.br/">Início</a></li><li aria-hidden="true">›</li><li aria-current="page">Direito Médico</li></ol></nav>
+    <section class="pp-shell pp-hero" aria-labelledby="h1-portal">
+      <div class="pp-hero-copy"><p class="pp-kicker">SBA · Central de conhecimento jurídico</p><h1 id="h1-portal">Direito Médico <span>e da Saúde.</span></h1><p class="pp-hero-subtitle">Advocacia em Belém (PA), com atuação em todo o Brasil.</p><p class="pp-hero-lead">A SBA Advogados atua na defesa de <strong>médicos, residentes, clínicas e hospitais</strong> e no assessoramento de <strong>pacientes</strong> em situações que envolvem responsabilidade civil, processos éticos, direito da residência médica e questões regulatórias do setor da saúde.</p><div class="pp-actions"><a class="pp-button pp-button--gold" href="#residencia"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg><span>Explorar os temas</span></a><a class="pp-button pp-button--outline" href="#servicos"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg><span>Ver áreas de atuação</span></a></div></div>
+      <aside class="pp-hero-index" aria-labelledby="pp-index-title"><p class="pp-kicker">Navegação editorial</p><h2 id="pp-index-title">Por onde começar?</h2><p>Encontre o conteúdo certo para sua situação.</p><a href="#residencia"><span class="pp-index-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6 6-2Z"/></svg></span><span><strong>Temas e guias jurídicos</strong><small>Explore os assuntos por núcleo.</small></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="#artigos"><span class="pp-index-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0 0 4h14M8 7h8m-8 4h6"/></svg></span><span><strong>Publicações recentes</strong><small>Leia análises e orientações.</small></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="#servicos"><span class="pp-index-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m-5 0h10M3 7h18M5 7l-3 7h6L5 7Zm14 0-3 7h6l-3-7Z"/></svg></span><span><strong>Áreas de atuação</strong><small>Conheça o atendimento jurídico.</small></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></aside>
     </section>
-
-    <!-- PARA QUEM -->
-    <section aria-labelledby="h2-quem">
-      <h2 id="h2-quem" class="text-3xl font-[Playfair Display] font-bold text-[#1a1a1a] mb-6">A quem se destina o serviço</h2>
-      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="border border-yellow-500/30 rounded-xl p-6 bg-[#faf7f0]">
-          <div class="text-yellow-600 mb-3"><i class="fas fa-user-md text-2xl"></i></div>
-          <h3 class="font-semibold mb-2">Médicos</h3>
-          <p class="text-sm text-gray-600">Defesa em ações de responsabilidade civil, processos éticos junto ao CRM/CFM e consultoria preventiva.</p>
-        </div>
-        <div class="border border-yellow-500/30 rounded-xl p-6 bg-[#faf7f0]">
-          <div class="text-yellow-600 mb-3"><i class="fas fa-user-graduate text-2xl"></i></div>
-          <h3 class="font-semibold mb-2">Médicos residentes</h3>
-          <p class="text-sm text-gray-600">Auxílio-moradia, bônus para a prova de residência (Mais Médicos), carga horária e demais direitos previstos em lei.</p>
-        </div>
-        <div class="border border-yellow-500/30 rounded-xl p-6 bg-[#faf7f0]">
-          <div class="text-yellow-600 mb-3"><i class="fas fa-hospital text-2xl"></i></div>
-          <h3 class="font-semibold mb-2">Clínicas e hospitais</h3>
-          <p class="text-sm text-gray-600">Consultoria regulatória, contratos, gestão de riscos, contencioso institucional e adequação a normas sanitárias.</p>
-        </div>
-        <div class="border border-yellow-500/30 rounded-xl p-6 bg-[#faf7f0]">
-          <div class="text-yellow-600 mb-3"><i class="fas fa-heart text-2xl"></i></div>
-          <h3 class="font-semibold mb-2">Pacientes</h3>
-          <p class="text-sm text-gray-600">Análise técnica de caso, orientação sobre erro médico e reparação civil por danos decorrentes de atendimento em saúde.</p>
-        </div>
+    <div class="pp-shell pp-hero-foot"><span>Direito Médico e da Saúde</span><span>Conhecimento · Orientação · Atuação jurídica</span></div>
+  </div>
+  <main id="conteudo">
+    <section id="residencia" class="pp-section pp-light" aria-labelledby="h2-temas"><div class="pp-shell">
+      <div class="pp-section-heading"><p class="pp-kicker">01 / Explore o conhecimento</p><h2 id="h2-temas" class="pp-title">Temas de Direito Médico</h2><p class="pp-lead">Cada tema tem uma página principal, com a base legal, quem tem direito e o caminho para reivindicar, e conteúdos que aprofundam pontos específicos.</p></div>
+      <div class="pp-search" role="search" aria-label="Buscar neste portal" hidden>
+        <div><label for="pp-search-query">Buscar neste portal</label><small>Localize temas e publicações já disponíveis nesta página.</small></div>
+        <div class="pp-search-field"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="pp-search-query" placeholder="Ex.: auxílio-moradia" autocomplete="off" maxlength="100" aria-controls="pp-search-results" /><button class="pp-search-clear" type="button" aria-label="Limpar busca" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+        <div class="pp-search-results" id="pp-search-results" hidden><p class="pp-search-status" role="status" aria-live="polite"></p><ul></ul></div>
       </div>
-    </section>
-
-    <!-- SERVIÇOS -->
-    <section id="servicos" aria-labelledby="h2-servicos">
-      <h2 id="h2-servicos" class="text-3xl font-[Playfair Display] font-bold text-[#1a1a1a] mb-6">Áreas de atuação</h2>
-      <div class="grid md:grid-cols-2 gap-6">
-
-        <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg hover:border-yellow-500 transition">
-          <h3 class="text-xl font-semibold mb-2 text-gray-900"><i class="fas fa-balance-scale text-yellow-600 mr-2"></i>Responsabilidade civil médica</h3>
-          <p class="text-gray-600 text-sm mb-3">
-            Atuação para médicos e instituições de saúde em ações que discutem erro médico, falha na prestação do serviço, quebra do dever de informação e danos decorrentes de intervenções cirúrgicas, obstétricas ou estéticas.
-          </p>
-          <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade" class="text-yellow-700 font-medium text-sm">Ler artigo: quando cabe indenização →</a>
-        </div>
-
-        <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg hover:border-yellow-500 transition">
-          <h3 class="text-xl font-semibold mb-2 text-gray-900"><i class="fas fa-user-graduate text-yellow-600 mr-2"></i>Direitos da residência médica</h3>
-          <p class="text-gray-600 text-sm mb-3">
-            Reivindicação judicial e administrativa do auxílio-moradia (Lei 6.932/81) e do bônus de 10% na prova de residência para egressos do Programa Mais Médicos, além de discussões sobre carga horária e condições do programa.
-          </p>
-          <a href="#residencia" class="text-yellow-700 font-medium text-sm">Ver os temas →</a>
-        </div>
-
-        <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg hover:border-yellow-500 transition">
-          <h3 class="text-xl font-semibold mb-2 text-gray-900"><i class="fas fa-shield-alt text-yellow-600 mr-2"></i>Processos ético-disciplinares</h3>
-          <p class="text-gray-600 text-sm">
-            Defesa técnica de médicos em sindicâncias e processos éticos perante Conselhos Regionais de Medicina e Conselho Federal de Medicina, com atuação em todas as instâncias.
-          </p>
-        </div>
-
-        <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg hover:border-yellow-500 transition">
-          <h3 class="text-xl font-semibold mb-2 text-gray-900"><i class="fas fa-hospital-user text-yellow-600 mr-2"></i>Consultoria a clínicas e hospitais</h3>
-          <p class="text-gray-600 text-sm">
-            Adequação a normas da Anvisa e do Ministério da Saúde, contratos com profissionais, planos de saúde e prestadores, gestão de riscos assistenciais e políticas internas de compliance.
-          </p>
-        </div>
-
-        <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg hover:border-yellow-500 transition">
-          <h3 class="text-xl font-semibold mb-2 text-gray-900"><i class="fas fa-file-medical text-yellow-600 mr-2"></i>Planos de saúde e SUS</h3>
-          <p class="text-gray-600 text-sm">
-            Negativa de cobertura, tratamentos de alto custo, medicamentos, home care e fornecimento de insumos pelo SUS, com base na jurisprudência consolidada dos tribunais superiores.
-          </p>
-        </div>
-
-        <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg hover:border-yellow-500 transition">
-          <h3 class="text-xl font-semibold mb-2 text-gray-900"><i class="fas fa-briefcase-medical text-yellow-600 mr-2"></i>Direito do trabalho médico</h3>
-          <p class="text-gray-600 text-sm">
-            Vínculos empregatícios, plantões, cooperativas médicas, contratos de prestação de serviço, jornada e demais questões da relação de trabalho na área da saúde.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- TEMAS — portal por núcleo temático. A Central de Publicações preenche a região com as
-         páginas pilar de cada tema, as ferramentas e as publicações por tema. Não edite entre as marcas. -->
-    <section id="residencia" aria-labelledby="h2-temas">
-      <h2 id="h2-temas" class="text-3xl font-[Playfair Display] font-bold text-[#1a1a1a] mb-4">Temas de Direito Médico</h2>
-      <p class="text-gray-700 leading-relaxed max-w-3xl mb-8">
-        Cada tema tem uma página principal, com a base legal, quem tem direito e o caminho para reivindicar, e conteúdos que aprofundam pontos específicos.
-      </p>
-      <!-- sba-portal:direitomedico -->
+      <div class="pp-cms">
+<!-- sba-portal:direitomedico -->
       <nav aria-label="Encontre o seu tema" class="mb-10">
         <ul class="flex flex-wrap gap-2 list-none p-0 m-0">
           <li><a href="#sba-nucleo-residencia-medica" class="inline-block rounded-full border border-yellow-600/40 bg-white px-4 py-2 text-sm text-gray-800 hover:border-yellow-600 hover:text-yellow-700">Residência médica</a></li>
@@ -371,15 +228,13 @@
         </details>
       </section>
       <!-- /sba-portal -->
-    </section>
-
-    <!-- ARTIGOS -->
-    <section id="artigos" aria-labelledby="h2-artigos">
-      <h2 id="h2-artigos" class="text-3xl font-[Playfair Display] font-bold text-[#1a1a1a] mb-6">Publicações recentes</h2>
-      <p class="text-gray-700 max-w-3xl mb-6">
-        Publicamos análises voltadas a orientar médicos, residentes e pacientes sobre temas concretos do Direito Médico:
-      </p>
-      <!-- sba-lista:direitomedico limite=6 -->
+        <p class="pp-empty">Os temas serão exibidos aqui quando houver publicações disponíveis. <a href="https://souzabarrosaraujo.adv.br/publicacoes/">Consultar a central de publicações →</a></p>
+      </div>
+    </div></section>
+    <section id="artigos" class="pp-section pp-dark pp-library" aria-labelledby="h2-artigos"><div class="pp-shell">
+      <div class="pp-section-heading"><p class="pp-kicker">02 / Biblioteca jurídica</p><h2 id="h2-artigos" class="pp-title">Publicações recentes</h2><p class="pp-lead">Publicamos análises voltadas a orientar médicos, residentes e pacientes sobre temas concretos do Direito Médico:</p></div>
+      <div class="pp-latest">
+<!-- sba-lista:direitomedico limite=6 -->
       <div class="grid md:grid-cols-2 gap-6">
         <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade.html" class="group block bg-white rounded-xl p-6 shadow border border-gray-100 hover:border-yellow-500 hover:shadow-lg transition">
           <span class="text-xs uppercase tracking-widest text-yellow-600">Direito Médico</span>
@@ -419,127 +274,143 @@
         </a>
       </div>
       <!-- /sba-lista -->
-      <p class="mt-6 text-sm text-gray-600">
-        Todos os artigos do escritório estão organizados na página de <a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="text-yellow-700 hover:underline">Publicações</a>.
-      </p>
-    </section>
-
-    <!-- COMO ESCOLHER -->
-    <section aria-labelledby="h2-escolher">
-      <h2 id="h2-escolher" class="text-3xl font-[Playfair Display] font-bold text-[#1a1a1a] mb-4">Como escolher um advogado de Direito Médico</h2>
-      <div class="text-gray-700 leading-relaxed space-y-4 max-w-4xl">
-        <p>
+        <p class="pp-empty">Ainda não há publicações nesta lista. <a href="https://souzabarrosaraujo.adv.br/publicacoes/">Ver a central de publicações →</a></p>
+      </div><div class="pp-library-end"><a class="pp-button pp-button--outline" href="https://souzabarrosaraujo.adv.br/publicacoes/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg><span>Todas as publicações</span></a></div>
+    </div></section>
+    <section id="para-quem" class="pp-section pp-light pp-compact" aria-labelledby="h2-quem"><div class="pp-shell">
+      <div class="pp-section-heading"><p class="pp-kicker">03 / Para quem atuamos</p><h2 id="h2-quem" class="pp-title">A quem se destina o serviço</h2></div>
+      <div class="pp-audience"><article class="pp-person"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span><h3>Médicos</h3><p>Defesa em ações de responsabilidade civil, processos éticos junto ao CRM/CFM e consultoria preventiva.</p></article>
+<article class="pp-person"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6m4-2v7"/></svg></span><h3>Médicos residentes</h3><p>Auxílio-moradia, bônus para a prova de residência (Mais Médicos), carga horária e demais direitos previstos em lei.</p></article>
+<article class="pp-person"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V5h14v16M9 21v-5h6v5M12 7v6m-3-3h6"/></svg></span><h3>Clínicas e hospitais</h3><p>Consultoria regulatória, contratos, gestão de riscos, contencioso institucional e adequação a normas sanitárias.</p></article>
+<article class="pp-person"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 5.7a5.4 5.4 0 0 0-7.6 0L12 6.9l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 22l8.8-8.7a5.4 5.4 0 0 0 0-7.6Z"/></svg></span><h3>Pacientes</h3><p>Análise técnica de caso, orientação sobre erro médico e reparação civil por danos decorrentes de atendimento em saúde.</p></article>
+</div></div></section>
+    <section id="servicos" class="pp-section pp-light pp-services-band" aria-labelledby="h2-servicos"><div class="pp-shell">
+<div class="pp-section-heading"><p class="pp-kicker">04 / Atuação jurídica</p><h2 id="h2-servicos" class="pp-title">Áreas de atuação</h2><p class="pp-lead">Conheça as frentes de atendimento em Direito Médico e da Saúde.</p></div><div class="pp-services">
+<article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m-5 0h10M3 7h18M5 7l-3 7h6L5 7Zm14 0-3 7h6l-3-7Z"/></svg></span><span class="pp-ordinal">01</span></div><h3>Responsabilidade civil médica</h3><p>Atuação para médicos e instituições de saúde em ações que discutem erro médico, falha na prestação do serviço, quebra do dever de informação e danos decorrentes de intervenções cirúrgicas, obstétricas ou estéticas.</p><a class="pp-text-link" href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade.html">Ler artigo: quando cabe indenização <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article>
+<article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6m4-2v7"/></svg></span><span class="pp-ordinal">02</span></div><h3>Direitos da residência médica</h3><p>Análise dos direitos à moradia e ao auxílio-moradia, das regras de bonificação na seleção de residência (inclusive a transição legislativa e o direito adquirido), da carga horária e das condições do programa.</p><a class="pp-text-link" href="#residencia">Ver os temas <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article>
+<article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22S3 18 3 10V5l9-3 9 3v5c0 8-9 12-9 12Zm-4-10 3 3 5-6"/></svg></span><span class="pp-ordinal">03</span></div><h3>Processos ético-disciplinares</h3><p>Defesa técnica de médicos em sindicâncias e processos éticos perante Conselhos Regionais de Medicina e Conselho Federal de Medicina, com atuação em todas as instâncias.</p></article>
+<article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V5h14v16M9 21v-5h6v5M12 7v6m-3-3h6"/></svg></span><span class="pp-ordinal">04</span></div><h3>Consultoria a clínicas e hospitais</h3><p>Adequação a normas da Anvisa e do Ministério da Saúde, contratos com profissionais, planos de saúde e prestadores, gestão de riscos assistenciais e políticas internas de compliance.</p></article>
+<article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l5 5v13H6zM14 3v6h6M9 13h8m-8 4h8"/></svg></span><span class="pp-ordinal">05</span></div><h3>Planos de saúde e SUS</h3><p>Negativa de cobertura, tratamentos de alto custo, medicamentos, home care e fornecimento de insumos pelo SUS, com base na jurisprudência consolidada dos tribunais superiores.</p></article>
+<article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12h18m-9-1v3"/></svg></span><span class="pp-ordinal">06</span></div><h3>Direito do trabalho médico</h3><p>Vínculos empregatícios, plantões, cooperativas médicas, contratos de prestação de serviço, jornada e demais questões da relação de trabalho na área da saúde.</p></article>
+</div></div></section>
+    <section id="sobre" class="pp-section pp-dark" aria-labelledby="h2-oque"><div class="pp-shell pp-editorial-split">
+      <div class="pp-section-heading"><p class="pp-kicker">05 / Contexto jurídico</p><h2 id="h2-oque" class="pp-title">O que é Direito Médico?</h2></div><div class="pp-prose"><p>
+<strong>Direito Médico</strong> é o ramo da advocacia que trata das relações jurídicas na área da saúde: médicos e demais profissionais, pacientes, hospitais, planos de saúde, operadoras, instituições de ensino em residência médica e o poder público. Envolve, ao mesmo tempo, <strong>responsabilidade civil</strong>, <strong>direito administrativo sanitário</strong>, <strong>direito do consumidor</strong>, <strong>direito trabalhista</strong> aplicado a profissionais da saúde e <strong>direito ético-disciplinar</strong> perante o Conselho Regional de Medicina (CRM) e o Conselho Federal de Medicina (CFM).
+        </p><p>
+          A atuação exige domínio combinado da legislação — Código Civil (arts. 186, 927 e 951), Código de Defesa do Consumidor (art. 14, §4º), Lei 8.080/90 (SUS), Lei 6.932/81 (residência médica), Lei 12.842/13 (Ato Médico), resoluções do CFM e o Código de Ética Médica — e da <strong>linguagem técnica da medicina</strong>, essencial para leitura de prontuários, laudos e perícias.
+        </p></div></div></section>
+    <section id="como-escolher" class="pp-section pp-light" aria-labelledby="h2-escolher"><div class="pp-shell pp-editorial-split">
+      <div class="pp-section-heading"><p class="pp-kicker">06 / Orientação</p><h2 id="h2-escolher" class="pp-title">Como escolher um advogado de Direito Médico</h2></div><div class="pp-prose"><p>
           Direito Médico é uma área <strong>fortemente técnica</strong> e sensível: um bom advogado precisa entender tanto o direito quanto a linguagem clínica. Alguns pontos ajudam a identificar um profissional preparado para o caso:
-        </p>
-        <ul class="list-disc pl-6 space-y-2">
-          <li><strong>Experiência específica em saúde</strong>, e não em Direito Civil em geral — a interpretação de prontuários, protocolos assistenciais e pareceres de conselhos de medicina exige familiaridade com o setor.</li>
-          <li><strong>Atuação nos dois lados</strong> (defesa de médicos/instituições e apoio a pacientes) ajuda o advogado a antecipar argumentos e organizar melhor as provas.</li>
-          <li><strong>Domínio de perícia médica</strong>: grande parte das ações se decide na fase pericial. A elaboração de quesitos precisos e a análise crítica de laudos costuma ser decisiva.</li>
-          <li><strong>Postura ética e discreta</strong>: a matéria envolve sigilo médico, dados sensíveis e, muitas vezes, exposição pública. A confidencialidade não é opcional.</li>
-          <li><strong>Transparência sobre expectativas</strong>: um advogado sério apresenta cenários realistas, prazos e riscos, sem prometer resultados.</li>
-        </ul>
-        <p>
+        </p><ul class="pp-checklist"><li><strong>Experiência específica em saúde</strong>, e não em Direito Civil em geral — a interpretação de prontuários, protocolos assistenciais e pareceres de conselhos de medicina exige familiaridade com o setor.</li><li><strong>Atuação nos dois lados</strong> (defesa de médicos/instituições e apoio a pacientes) ajuda o advogado a antecipar argumentos e organizar melhor as provas.</li><li><strong>Domínio de perícia médica</strong>: grande parte das ações se decide na fase pericial. A elaboração de quesitos precisos e a análise crítica de laudos costuma ser decisiva.</li><li><strong>Postura ética e discreta</strong>: a matéria envolve sigilo médico, dados sensíveis e, muitas vezes, exposição pública. A confidencialidade não é opcional.</li><li><strong>Transparência sobre expectativas</strong>: um advogado sério apresenta cenários realistas, prazos e riscos, sem prometer resultados.</li></ul><p>
           Na SBA Advogados, a área de Direito Médico é conduzida por profissional com <strong>vivência anterior na Consultoria Jurídica da UNIMED</strong> e experiência em contencioso de responsabilidade civil, licitações da saúde e processos éticos em conselhos profissionais.
-        </p>
-      </div>
-    </section>
-
-    <!-- LEGISLAÇÃO -->
-    <section aria-labelledby="h2-legislacao">
-      <h2 id="h2-legislacao" class="text-3xl font-[Playfair Display] font-bold text-[#1a1a1a] mb-4">Principais normas de referência</h2>
-      <p class="text-gray-700 max-w-3xl mb-6">
-        A atuação em Direito Médico se apoia em um conjunto amplo de normas. As mais recorrentes na prática do escritório são:
-      </p>
-      <div class="grid md:grid-cols-2 gap-4 max-w-4xl text-sm">
-        <div class="border border-gray-200 rounded-lg p-4"><strong>Código Civil (Lei 10.406/2002)</strong> — arts. 186, 927 e 951: fundamento da responsabilidade civil.</div>
-        <div class="border border-gray-200 rounded-lg p-4"><strong>Código de Defesa do Consumidor (Lei 8.078/1990)</strong> — art. 14, §4º: responsabilidade objetiva de instituições e subjetiva dos profissionais liberais.</div>
-        <div class="border border-gray-200 rounded-lg p-4"><strong>Lei 8.080/1990</strong> — Lei Orgânica do SUS, base para ações contra o poder público em saúde.</div>
-        <div class="border border-gray-200 rounded-lg p-4"><strong>Lei 6.932/1981</strong> — regime jurídico da residência médica, incluindo moradia e auxílio-moradia, regulamentados pelo Decreto 12.681/2025.</div>
-        <div class="border border-gray-200 rounded-lg p-4"><strong>Lei 12.871/2013 (Mais Médicos)</strong> — bônus de 10% na prova de residência para egressos do programa.</div>
-        <div class="border border-gray-200 rounded-lg p-4"><strong>Lei 12.842/2013 (Ato Médico)</strong> — atividades privativas do médico.</div>
-        <div class="border border-gray-200 rounded-lg p-4"><strong>Resoluções do CFM</strong> e Código de Ética Médica — parâmetros para a conduta profissional e processos ético-disciplinares.</div>
-        <div class="border border-gray-200 rounded-lg p-4"><strong>Normas da Anvisa</strong> — funcionamento de estabelecimentos, dispositivos médicos e boas práticas assistenciais.</div>
-      </div>
-      <p class="text-xs text-gray-500 mt-4 max-w-3xl">Este conteúdo tem caráter informativo e não substitui a análise técnica de um advogado no caso concreto.</p>
-    </section>
-
-    <!-- FAQ -->
-    <section id="faq" aria-labelledby="h2-faq">
-      <h2 id="h2-faq" class="text-3xl font-[Playfair Display] font-bold text-[#1a1a1a] mb-6">Perguntas frequentes</h2>
-      <div class="space-y-4 max-w-4xl">
-        <details class="group border border-gray-200 rounded-xl p-5 open:border-yellow-500 transition">
-          <summary class="flex items-center justify-between cursor-pointer font-semibold text-gray-900">
-            O que é Direito Médico?
-            <i class="fas fa-chevron-down text-yellow-600 group-open:rotate-180 transition"></i>
-          </summary>
-          <p class="mt-3 text-gray-700 leading-relaxed">
-            É o ramo dedicado às relações jurídicas envolvendo profissionais da saúde, instituições hospitalares, pacientes e o poder público. Reúne responsabilidade civil, direito administrativo sanitário, direito trabalhista aplicado à saúde, direito da residência médica e defesa em processos éticos junto ao CRM e ao CFM.
-          </p>
-        </details>
-        <details class="group border border-gray-200 rounded-xl p-5 open:border-yellow-500 transition">
-          <summary class="flex items-center justify-between cursor-pointer font-semibold text-gray-900">
-            Médico residente tem direito a auxílio-moradia?
-            <i class="fas fa-chevron-down text-yellow-600 group-open:rotate-180 transition"></i>
-          </summary>
-          <p class="mt-3 text-gray-700 leading-relaxed">
-            Sim. Quando a instituição de ensino não fornece moradia adequada, a Lei 6.932/81 assegura ao residente o pagamento de auxílio-moradia. O direito pode ser reivindicado judicialmente, inclusive quanto a valores retroativos, dentro do prazo prescricional aplicável.
-          </p>
-        </details>
-        <details class="group border border-gray-200 rounded-xl p-5 open:border-yellow-500 transition">
-          <summary class="flex items-center justify-between cursor-pointer font-semibold text-gray-900">
-            O que caracteriza erro médico para fins de indenização?
-            <i class="fas fa-chevron-down text-yellow-600 group-open:rotate-180 transition"></i>
-          </summary>
-          <p class="mt-3 text-gray-700 leading-relaxed">
-            A responsabilidade do médico é, em regra, subjetiva: exige prova da conduta profissional afastada do padrão técnico (imprudência, negligência ou imperícia), do dano ao paciente e do nexo causal. Já a de hospitais e clínicas costuma ser objetiva, aplicando-se o Código de Defesa do Consumidor.
-          </p>
-        </details>
-        <details class="group border border-gray-200 rounded-xl p-5 open:border-yellow-500 transition">
-          <summary class="flex items-center justify-between cursor-pointer font-semibold text-gray-900">
-            O escritório atende médicos e instituições fora de Belém?
-            <i class="fas fa-chevron-down text-yellow-600 group-open:rotate-180 transition"></i>
-          </summary>
-          <p class="mt-3 text-gray-700 leading-relaxed">
-            Sim. Estamos sediados em Belém (PA) e atuamos em processos judiciais e administrativos em todo o Brasil, com apoio de recursos digitais para reuniões, envio de documentos e acompanhamento de audiências virtuais.
-          </p>
-        </details>
-        <details class="group border border-gray-200 rounded-xl p-5 open:border-yellow-500 transition">
-          <summary class="flex items-center justify-between cursor-pointer font-semibold text-gray-900">
-            Como funciona a primeira consulta em Direito Médico?
-            <i class="fas fa-chevron-down text-yellow-600 group-open:rotate-180 transition"></i>
-          </summary>
-          <p class="mt-3 text-gray-700 leading-relaxed">
-            É dedicada a compreender o caso concreto, analisar prontuários e documentos disponíveis e apresentar as alternativas jurídicas cabíveis. O sigilo profissional é integral, e o atendimento pode ser presencial ou remoto.
-          </p>
-        </details>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="bg-gradient-to-br from-[#1a1a1a] to-[#2b2b2b] text-white rounded-2xl p-8 md:p-12 text-center">
-      <h2 class="text-2xl md:text-3xl font-bold font-[Playfair Display] mb-3">Precisa de um advogado de Direito Médico?</h2>
-      <p class="text-gray-300 mb-6 max-w-2xl mx-auto">
-        Descreva sua situação e a equipe da SBA Advogados retornará o contato para análise técnica e confidencial do caso.
-      </p>
-      <a href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20de%20Direito%20M%C3%A9dico."
-         class="inline-flex items-center gap-3 bg-yellow-500 text-black font-semibold py-3 px-8 rounded-full hover:bg-yellow-400 transition">
-        <i class="fab fa-whatsapp text-xl"></i> Falar com um advogado
-      </a>
-    </section>
-
+        </p></div></div></section>
+    <section id="normas" class="pp-section pp-light pp-norms-band" aria-labelledby="h2-legislacao"><div class="pp-shell">
+      <div class="pp-section-heading"><p class="pp-kicker">07 / Referências</p><h2 id="h2-legislacao" class="pp-title">Principais normas de referência</h2><p class="pp-lead">A atuação em Direito Médico se apoia em um conjunto amplo de normas. As mais recorrentes na prática do escritório são:</p></div><div class="pp-norms"><div class="pp-norm"><span class="pp-ordinal">01</span><p><strong>Código Civil (Lei 10.406/2002)</strong> — arts. 186, 927 e 951: fundamento da responsabilidade civil.</p></div>
+<div class="pp-norm"><span class="pp-ordinal">02</span><p><strong>Código de Defesa do Consumidor (Lei 8.078/1990)</strong> — art. 14, §4º: responsabilidade objetiva de instituições e subjetiva dos profissionais liberais.</p></div>
+<div class="pp-norm"><span class="pp-ordinal">03</span><p><strong>Lei 8.080/1990</strong> — Lei Orgânica do SUS, base para ações contra o poder público em saúde.</p></div>
+<div class="pp-norm"><span class="pp-ordinal">04</span><p><strong>Lei 6.932/1981</strong> — regime jurídico da residência médica, incluindo moradia e auxílio-moradia, regulamentados pelo Decreto 12.681/2025.</p></div>
+<div class="pp-norm"><span class="pp-ordinal">05</span><p><strong>Lei 12.871/2013 (Mais Médicos)</strong> — regras do programa e da bonificação, com as alterações da Lei nº 15.233/2025.</p></div>
+<div class="pp-norm"><span class="pp-ordinal">06</span><p><strong>Lei 12.842/2013 (Ato Médico)</strong> — atividades privativas do médico.</p></div>
+<div class="pp-norm"><span class="pp-ordinal">07</span><p><strong>Resoluções do CFM</strong> e Código de Ética Médica — parâmetros para a conduta profissional e processos ético-disciplinares.</p></div>
+<div class="pp-norm"><span class="pp-ordinal">08</span><p><strong>Normas da Anvisa</strong> — funcionamento de estabelecimentos, dispositivos médicos e boas práticas assistenciais.</p></div>
+</div><p class="pp-note">Este conteúdo tem caráter informativo e não substitui a análise técnica de um advogado no caso concreto.</p></div></section>
+    <section id="faq" class="pp-section pp-light pp-faq-band" aria-labelledby="h2-faq"><div class="pp-shell pp-editorial-split">
+      <div class="pp-section-heading"><p class="pp-kicker">08 / Dúvidas frequentes</p><h2 id="h2-faq" class="pp-title">Perguntas frequentes</h2><p class="pp-lead">Respostas para as questões mais comuns sobre a área.</p></div><div class="pp-faq"><details><summary>O que é Direito Médico?<span class="pp-toggle-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="pp-answer"><p>É o ramo dedicado às relações jurídicas envolvendo profissionais da saúde, instituições hospitalares, pacientes e o poder público. Reúne responsabilidade civil, direito administrativo sanitário, direito trabalhista aplicado à saúde, direito da residência médica e defesa em processos éticos junto ao CRM e ao CFM.</p></div></details>
+<details><summary>Médico residente tem direito a auxílio-moradia?<span class="pp-toggle-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="pp-answer"><p>Sim. Quando a instituição de ensino não fornece moradia adequada, a Lei 6.932/81 assegura ao residente o pagamento de auxílio-moradia. O direito pode ser reivindicado judicialmente, inclusive quanto a valores retroativos, dentro do prazo prescricional aplicável.</p></div></details>
+<details><summary>O que caracteriza erro médico para fins de indenização?<span class="pp-toggle-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="pp-answer"><p>A responsabilidade do médico é, em regra, subjetiva: exige prova da conduta profissional afastada do padrão técnico (imprudência, negligência ou imperícia), do dano ao paciente e do nexo causal. Já a de hospitais e clínicas costuma ser objetiva, aplicando-se o Código de Defesa do Consumidor.</p></div></details>
+<details><summary>O escritório atende médicos e instituições fora de Belém?<span class="pp-toggle-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="pp-answer"><p>Sim. Estamos sediados em Belém (PA) e atuamos em processos judiciais e administrativos em todo o Brasil, com apoio de recursos digitais para reuniões, envio de documentos e acompanhamento de audiências virtuais.</p></div></details>
+<details><summary>Como funciona a primeira consulta em Direito Médico?<span class="pp-toggle-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="pp-answer"><p>É dedicada a compreender o caso concreto, analisar prontuários e documentos disponíveis e apresentar as alternativas jurídicas cabíveis. O sigilo profissional é integral, e o atendimento pode ser presencial ou remoto.</p></div></details>
+</div></div></section>
+    <section id="contato" class="pp-section pp-dark pp-contact" aria-labelledby="h2-contato"><div class="pp-shell pp-contact-inner"><div class="pp-section-heading"><p class="pp-kicker">09 / Atendimento</p><h2 id="h2-contato" class="pp-title">Precisa de um advogado de Direito Médico?</h2><p class="pp-lead">Descreva sua situação e a equipe da SBA Advogados retornará o contato para análise técnica e confidencial do caso.</p></div><a class="pp-button pp-button--gold" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20de%20Direito%20M%C3%A9dico." data-sba-pos="conteudo"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 20l.9-4.5a8.5 8.5 0 1 1 16.1-4Z"/><path d="M8 9c0 4 3 7 7 7l1-3-3-1-1 1-2-2 1-1-1-3Z"/></svg><span>Falar com um advogado</span></a></div></section>
   </main>
-
-  <footer class="border-t border-gray-200 mt-16">
-    <div class="max-w-screen-xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-600">
-      <div>© Souza Barros Araújo Advogados Associados — Belém/PA</div>
-      <div class="flex items-center gap-4 flex-wrap justify-center">
-        <a href="https://souzabarrosaraujo.adv.br/" class="hover:text-yellow-600">Início</a>
-        <a href="https://souzabarrosaraujo.adv.br/direitomedico/" class="hover:text-yellow-600">Direito Médico</a>
-        <a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="hover:text-yellow-600">Publicações</a>
-        <a href="https://souzabarrosaraujo.adv.br/#areas" class="hover:text-yellow-600">Áreas de atuação</a>
-      </div>
-    </div>
-  </footer>
-
+  <footer class="pp-footer pp-dark"><div class="pp-shell pp-footer-inner"><div><a class="pp-brand" href="https://souzabarrosaraujo.adv.br/" aria-label="SBA Advogados — início"><img src="/src/images/novaslogos/ATUAL/svg/sba-horizontal-dourado.svg" alt="SBA Advogados" width="1082" height="280" loading="lazy" /></a><p>© Souza Barros Araújo Advogados Associados — Belém/PA</p></div><nav aria-label="Navegação do rodapé"><ul><li><a href="https://souzabarrosaraujo.adv.br/">Início</a></li><li><a href="https://souzabarrosaraujo.adv.br/direitomedico/">Direito Médico</a></li><li><a href="https://souzabarrosaraujo.adv.br/publicacoes/">Publicações</a></li><li><a href="https://souzabarrosaraujo.adv.br/#areas">Áreas de atuação</a></li><li><a href="#topo">Voltar ao topo ↑</a></li></ul></nav></div></footer>
+  <!-- Portal: melhoria progressiva local; nao altera o CMS ou os scripts compartilhados. -->
+  <script>
+(function () {
+  'use strict';
+  const menu = document.querySelector('.pp-mobile-menu');
+  if (menu) {
+    const summary = menu.querySelector('summary');
+    menu.addEventListener('click', event => {
+      if (event.target.closest('a[href]')) menu.open = false;
+    });
+    menu.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.open) { menu.open = false; summary.focus(); }
+    });
+    document.addEventListener('pointerdown', event => {
+      if (menu.open && !menu.contains(event.target)) menu.open = false;
+    });
+  }
+  // Active navigation is derived only from top-level sections (not CMS child offsets).
+  const navLinks = Array.from(document.querySelectorAll('.pp-nav-link[href^="#"]'));
+  const navSections = Array.from(new Set(navLinks.map(a => a.getAttribute('href')))).map(href => ({ href, element: document.getElementById(href.slice(1)) })).filter(x => x.element);
+  let navFrame = 0;
+  function updateNavigation() {
+    navFrame = 0;
+    const header = document.querySelector('.pp-header');
+    const threshold = (header ? header.getBoundingClientRect().height : 76) + 36;
+    let active = null;
+    for (const item of navSections) if (item.element.getBoundingClientRect().top <= threshold) active = item.href;
+    for (const a of navLinks) {
+      if (a.getAttribute('href') === active) a.setAttribute('aria-current', 'location');
+      else a.removeAttribute('aria-current');
+    }
+  }
+  function scheduleNavigation() { if (!navFrame) navFrame = requestAnimationFrame(updateNavigation); }
+  window.addEventListener('scroll', scheduleNavigation, { passive: true });
+  window.addEventListener('resize', scheduleNavigation, { passive: true });
+  updateNavigation();
+  // Local search; no request, no stored queries, no modifications to CMS markup.
+  const search = document.querySelector('.pp-search');
+  if (search) {
+    const input = search.querySelector('input'), clear = search.querySelector('button');
+    const panel = search.querySelector('.pp-search-results'), status = search.querySelector('[role="status"]'), list = panel.querySelector('ul');
+    const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    const entries = new Map();
+    document.querySelectorAll('.pp-cms a.group.block,.pp-cms details a[href],.pp-latest a.group.block').forEach(a => {
+      const href = a.getAttribute('href');
+      if (!href || !/^(https?:\/\/|\/(?!\/))/.test(href)) return;
+      const title = (a.querySelector('h3') || a).textContent.trim();
+      if (!title) return;
+      const key = href.replace(/^https?:\/\/souzabarrosaraujo\.adv\.br(?=\/)/i, '').replace(/\/$/, '');
+      const searchable = normalize(a.textContent);
+      if (entries.has(key)) entries.get(key).searchable += ' ' + searchable;
+      else entries.set(key, { href, title, searchable });
+    });
+    const render = () => {
+      const query = normalize(input.value), terms = query.split(/ +/).filter(Boolean);
+      clear.hidden = !input.value;
+      list.replaceChildren();
+      if (query.length < 2) { panel.hidden = true; status.textContent = ''; return; }
+      panel.hidden = false;
+      const matches = Array.from(entries.values()).filter(item => terms.every(term => item.searchable.includes(term)));
+      const limit = 12;
+      status.textContent = matches.length ? (matches.length > limit ? `Exibindo ${limit} de ${matches.length} resultados. Refine a busca para encontrar outros.` : `${matches.length} ${matches.length === 1 ? 'resultado encontrado' : 'resultados encontrados'}.`) : 'Nenhum resultado neste portal. Experimente outro termo ou consulte a lista de publicações abaixo.';
+      for (const item of matches.slice(0, limit)) {
+        const li = document.createElement('li'), link = document.createElement('a');
+        link.href = item.href; link.textContent = item.title; li.appendChild(link); list.appendChild(li);
+      }
+    };
+    input.addEventListener('input', render);
+    clear.addEventListener('click', () => { input.value = ''; render(); input.focus(); });
+    input.addEventListener('keydown', event => { if (event.key === 'Escape') { input.value = ''; render(); } });
+    search.hidden = entries.size === 0;
+  }
+  // No content is hidden before the animation starts; all links remain native.
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const nativeMotion = window.CSS && CSS.supports('animation-timeline', 'view()');
+  if (!nativeMotion && !reduced.matches && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('pp-entered'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.05 });
+    document.querySelectorAll('.pp-section-heading,.pp-cms > section > h3,.pp-cms a.group.block,.pp-latest a.group.block,.pp-person,.pp-service,.pp-norm,.pp-faq details,.pp-cms details,.pp-prose').forEach(element => observer.observe(element));
+    const stop = event => { if (event.matches) { observer.disconnect(); document.querySelectorAll('.pp-entered').forEach(el => el.classList.remove('pp-entered')); } };
+    if (reduced.addEventListener) reduced.addEventListener('change', stop);
+  }
+})();
+  </script>
 </body>
 </html>
