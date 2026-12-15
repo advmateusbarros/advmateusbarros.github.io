@@ -70,6 +70,7 @@ publicacoes/
     PRESUNÇÃO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html
     PRESUNCAO-ABSOLUTA-OU-RELATIVA-DE-INEXEQUIBILIDADE.html
   trabalhista/
+    assedio-moral-empresas-prevencao-defesa.html
     empregados-21-mil-horas-extras.html
     fim-da-escala-6x1-empresas.html
     fim-da-escala-6x1-terceirizacao.html
@@ -90,6 +91,7 @@ src/
   css/
     artigo-plus.css
     artigo.css
+    artigopremium.css
     landingdark.css
     landingpremium.css
     portalpremium.css
@@ -1143,6 +1145,160 @@ Esse aspecto deverá ser examinado previamente, considerando o histórico de atu
 </html>
 </file>
 
+<file path="publicacoes/trabalhista/assedio-moral-empresas-prevencao-defesa.html">
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Assédio moral nas empresas: como prevenir condenações e fortalecer a defesa trabalhista | SBA Advogados</title>
+<link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/assedio-moral-empresas-prevencao-defesa.html"><meta name="description" content="Entenda o ônus da prova em ações de assédio moral, a decisão do TST sobre prova dividida e as medidas de prevenção, apuração e documentação para empresas."><meta name="author" content="Souza Barros Araújo Advogados Associados"><meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large"><meta property="article:published_time" content="2026-12-15"><meta property="article:modified_time" content="2026-12-15"><meta property="article:section" content="Direito do Trabalho"><meta property="og:type" content="article"><meta property="og:url" content="https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/assedio-moral-empresas-prevencao-defesa.html"><meta property="og:title" content="Assédio moral nas empresas: como prevenir condenações e fortalecer a defesa trabalhista"><meta property="og:description" content="Entenda o ônus da prova em ações de assédio moral, a decisão do TST sobre prova dividida e as medidas de prevenção, apuração e documentação para empresas."><meta property="og:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png"><meta property="og:locale" content="pt_BR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Assédio moral nas empresas: como prevenir condenações e fortalecer a defesa trabalhista"><meta name="twitter:description" content="Entenda o ônus da prova em ações de assédio moral, a decisão do TST sobre prova dividida e as medidas de prevenção, apuração e documentação para empresas."><meta name="twitter:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png"><link rel="icon" href="/faviconn.ico"><link rel="stylesheet" href="/src/css/artigopremium.css?v=1.0"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<!-- Página manual: não atribuir sba-cms-id de outra publicação. Revisar autoria e datas antes do deploy. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16995797158"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-16995797158');</script><script src="/src/js/sba-medicao.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/assedio-moral-empresas-prevencao-defesa.html"
+  },
+  "headline": "Assédio moral nas empresas: como prevenir condenações e fortalecer a defesa trabalhista",
+  "description": "Entenda o ônus da prova em ações de assédio moral, a decisão do TST sobre prova dividida e as medidas de prevenção, apuração e documentação para empresas.",
+  "inLanguage": "pt-BR",
+  "articleSection": "Direito do Trabalho",
+  "image": "https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Souza Barros Araújo Advogados Associados",
+    "url": "https://souzabarrosaraujo.adv.br/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Souza Barros Araújo Advogados Associados",
+    "url": "https://souzabarrosaraujo.adv.br/"
+  },
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "citation": [
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14457.htm",
+    "https://juslaboris.tst.jus.br/handle/20.500.12178/268786",
+    "https://www.migalhas.com.br/depeso/468849/prova-dividida-em-acoes-de-assedio-moral-e-riscos-trabalhistas"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Início",
+      "item": "https://souzabarrosaraujo.adv.br/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Publicações",
+      "item": "https://souzabarrosaraujo.adv.br/publicacoes/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Direito do Trabalho",
+      "item": "https://souzabarrosaraujo.adv.br/publicacoes/#direito-do-trabalho"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Assédio moral nas empresas: como prevenir condenações e fortalecer a defesa trabalhista",
+      "item": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/assedio-moral-empresas-prevencao-defesa.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "A empresa ganha automaticamente se houver testemunhas contraditórias?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O juiz avalia o conjunto das provas. A regra do ônus probatório resolve a dúvida somente quando ela persiste após essa análise, respeitada eventual redistribuição válida do encargo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O trabalhador precisa apresentar prova documental?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não necessariamente. Depoimentos e outros meios de prova admitidos podem demonstrar a conduta. A falta de um documento, isoladamente, não afasta a pretensão."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cobrar metas caracteriza assédio moral?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A cobrança respeitosa, objetiva e proporcional pode integrar a gestão regular. Humilhações, ameaças, exposição vexatória e outras práticas abusivas exigem avaliação das circunstâncias."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Um canal de denúncias evita condenações?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O canal é uma medida preventiva e deve funcionar na prática, com apuração adequada, proteção contra retaliação e providências compatíveis com os fatos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que a empresa deve preservar ao receber uma denúncia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Registros legítimos relacionados aos fatos, como comunicações, políticas, treinamentos e documentos de apuração. O acesso deve ser restrito e a preservação deve observar a proteção de dados."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A empresa pode receber orientação antes de existir uma ação judicial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. A assessoria preventiva pode apoiar a revisão das rotinas, dos procedimentos de apuração e das políticas internas, de acordo com a realidade da organização."
+      }
+    }
+  ]
+}
+</script></head>
+<body class="sba-article-page" id="topo"><a class="ap-skip" href="#conteudo">Ir para o conteúdo</a><header class="ap-header"><div class="ap-progress" aria-hidden="true"><span id="scrollProgress"></span></div><div class="ap-shell ap-header-bar"><a class="ap-logo" href="/" aria-label="SBA Advogados — início"><img src="/src/images/novaslogos/svg/sba-horizontal-dourado.svg" alt="Souza Barros Araújo Advogados Associados" width="190" height="46"></a><button class="ap-menu-toggle" type="button" aria-controls="ap-menu" aria-expanded="false" hidden><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Menu</button><nav class="ap-nav" id="ap-menu" aria-label="Menu principal"><a href="/">Início</a><a href="/#areas">Áreas de atuação</a><a href="/publicacoes/">Publicações</a><a href="/publicacoes/#direito-do-trabalho">Trabalhista</a><a class="ap-btn" href="https://wa.me/5591986344794?text=Ol%C3%A1%21%20Li%20o%20artigo%20sobre%20ass%C3%A9dio%20moral%20nas%20empresas%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20assessoria%20trabalhista%20empresarial." data-sba-pos="cabecalho">Contato <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11a9 9 0 0 1-9 9 9 9 0 0 1-4-.9L3 21l1.9-5A9 9 0 1 1 21 11z"/></svg></a></nav></div></header>
+<main id="conteudo"><article aria-labelledby="article-title"><header class="ap-hero"><div class="ap-shell"><nav class="ap-breadcrumb" aria-label="breadcrumb"><a href="/">Início</a><span aria-hidden="true">›</span><a href="/publicacoes/">Publicações</a><span aria-hidden="true">›</span><a href="/publicacoes/#direito-do-trabalho">Direito do Trabalho</a><span aria-hidden="true">›</span><span aria-current="page">Assédio moral nas empresas</span></nav><div class="ap-hero-grid"><div><p class="ap-kicker">SBA · Biblioteca Jurídica / Direito do Trabalho Empresarial</p><h1 id="article-title">Assédio moral nas empresas: <span>como prevenir condenações</span> e fortalecer a defesa trabalhista</h1><p class="ap-deck">O que a prova dividida significa para empregadores? Entenda o ônus probatório, o entendimento do TST e as medidas de prevenção e apuração que fazem diferença na gestão trabalhista.</p><div class="ap-byline"><span><strong>Redação SBA</strong></span><span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg> <time datetime="2026-12-15">15/12/2026</time></span><span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 9 min de leitura</span></div></div><aside class="ap-hero-panel"><span class="ap-emblem"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 21 7v5c0 5-5 8-9 10-4-2-9-5-9-10V7zM8 12l3 3 5-6"/></svg></span><p class="ap-kicker">Para empresas e RH</p><h2>Da prevenção à defesa</h2><p>Sete pontos para revisar as rotinas internas e organizar a documentação trabalhista.</p><a class="ap-btn" href="#checklist">Abrir checklist <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></a></aside></div></div></header>
+<div class="ap-shell ap-layout"><div class="ap-main"><div class="ap-tools" data-ap-enhanced hidden><button type="button" class="ap-tool" data-ap-copy><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/></svg> Copiar link</button><button type="button" class="ap-tool" data-ap-print><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8V3h10v5M7 17H3V8h18v9h-4M7 14h10v7H7z"/></svg> Imprimir</button><span class="ap-tools-output" role="status" aria-live="polite"></span></div><details class="ap-details ap-mobile-toc"><summary>Neste artigo · 10 tópicos</summary><nav class="ap-toc" aria-label="Sumário do artigo"><ol><li><a href="#resposta-rapida">Em resumo</a></li><li><a href="#prova-dividida">O que é prova dividida?</a></li><li><a href="#onus-da-prova">Quem precisa provar o assédio?</a></li><li><a href="#decisao-tst">O que decidiu o TST?</a></li><li><a href="#limites-da-gestao">Gestão firme ou conduta abusiva?</a></li><li><a href="#prevencao">Como prevenir riscos trabalhistas</a></li><li><a href="#checklist">Checklist de prevenção</a></li><li><a href="#defesa">Como agir diante de uma denúncia</a></li><li><a href="#faq">Perguntas frequentes</a></li><li><a href="#referencias">Referências jurídicas</a></li></ol></nav></details><section id="resposta-rapida" class="ap-summary" aria-labelledby="h-resposta-rapida"><p class="ap-kicker">Resposta rápida · Leitura essencial</p><h2 id="h-resposta-rapida">A dúvida processual não elimina o dever de prevenção.</h2><p>Quando as provas de uma alegação de assédio moral se equivalem e não permitem uma conclusão segura, a decisão deve observar a distribuição do ônus da prova. Para a empresa, a melhor preparação começa antes do processo: prevenir condutas abusivas, apurar relatos e manter registros legítimos.</p><ul><li>Testemunhas divergentes não significam automaticamente prova dividida.</li><li>A prevenção e a resposta a denúncias continuam essenciais.</li><li>Documentação consistente não garante resultado judicial, mas ajuda a esclarecer os fatos.</li></ul></section>
+<section class="ap-section " id="prova-dividida" aria-labelledby="h-prova-dividida"><p class="ap-kicker">01 / PROVA TESTEMUNHAL</p><h2 id="h-prova-dividida">O que é prova dividida no processo trabalhista?</h2><div class="ap-prose"><p>Uma reclamação por assédio moral pode envolver fatos que ocorreram sem registros formais. É possível que empregado e empregador apresentem testemunhas com relatos opostos sobre a mesma reunião, cobrança ou situação de trabalho.</p><p>A prova está efetivamente dividida quando, após a avaliação dos depoimentos e dos demais elementos disponíveis, nenhuma versão apresenta força suficiente para superar a outra. Não se trata de contar testemunhas, mas de avaliar a qualidade e a coerência das provas.</p></div><div class="ap-grid"><div class="ap-card"><span class="ap-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11a9 9 0 0 1-9 9 9 9 0 0 1-4-.9L3 21l1.9-5A9 9 0 1 1 21 11z"/></svg></span><p class="ap-kicker">VERSÃO A</p><h3>Relato do empregado</h3><p>Uma testemunha afirma ter presenciado uma cobrança humilhante.</p></div><div class="ap-card"><span class="ap-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M4 21h16M5 7l-3 7h6L5 7zm14 0-3 7h6l-3-7z"/></svg></span><p class="ap-kicker">VERSÃO B</p><h3>Relato da empresa</h3><p>Outra testemunha afirma que a cobrança foi respeitosa e profissional.</p></div></div><aside class="ap-callout"><strong>Exemplo hipotético</strong><p>Se os dois relatos forem igualmente convincentes e nenhuma outra prova resolver a divergência, o encargo de provar o fato torna-se decisivo. Havendo elementos que favoreçam uma versão, não existe necessariamente prova dividida.</p></aside></section>
+<section class="ap-section " id="onus-da-prova" aria-labelledby="h-onus-da-prova"><p class="ap-kicker">02 / FUNDAMENTAÇÃO LEGAL</p><h2 id="h-onus-da-prova">Quem tem o ônus de provar o assédio moral?</h2><div class="ap-prose"><p>O <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm">art. 818 da CLT</a> e o <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm">art. 373 do CPC</a> estabelecem a distribuição ordinária dos encargos de prova. Em um pedido de indenização, o trabalhador normalmente deve demonstrar os fatos que sustentam a pretensão; a empresa deve demonstrar os fatos impeditivos, modificativos ou extintivos que alegar.</p></div><div class="ap-grid"><div class="ap-card"><span class="ap-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v6h5M8 13h8M8 17h8"/></svg></span><p class="ap-kicker">ART. 818, I, CLT</p><h3>Reclamante</h3><p>Fatos constitutivos do direito alegado.</p></div><div class="ap-card"><span class="ap-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 21 7v5c0 5-5 8-9 10-4-2-9-5-9-10V7zM8 12l3 3 5-6"/></svg></span><p class="ap-kicker">ART. 818, II, CLT</p><h3>Reclamada</h3><p>Fatos impeditivos, modificativos ou extintivos do direito.</p></div></div><details class="ap-details"><summary>O ônus da prova pode ser redistribuído?</summary><div class="ap-answer">Sim. Nas hipóteses legais, o juízo pode atribuir o encargo de forma diferente, por decisão fundamentada e assegurando oportunidade de produção da prova. A análise da prova dividida deve considerar a distribuição efetivamente aplicável ao caso.</div></details><aside class="ap-callout"><strong>Atenção para a defesa empresarial</strong><p>A regra de distribuição não substitui a avaliação do conjunto probatório. A empresa deve participar ativamente da instrução e não presumir que a dificuldade probatória da outra parte encerrará a controvérsia.</p></aside></section>
+<section class="ap-section " id="decisao-tst" aria-labelledby="h-decisao-tst"><p class="ap-kicker">03 / JURISPRUDÊNCIA</p><h2 id="h-decisao-tst">O que o TST decidiu sobre assédio moral e prova dividida?</h2><div class="ap-prose"><p>O Informativo TST nº 312 registra julgamento da Sétima Turma no qual se discutia uma indenização por assédio moral. A Corte reafirmou que, persistindo uma divisão efetiva da prova, a dúvida deve ser resolvida segundo o encargo probatório aplicável. No caso relatado, o encargo era da trabalhadora.</p></div><figure class="ap-precedent ap-dark"><p class="ap-kicker">Tribunal Superior do Trabalho · 7ª Turma</p><h3>Prova oral dividida e ônus probatório</h3><p class="ap-case">TST-RRAg-10123-82.2019.5.15.0120</p><blockquote>Em síntese: se a prova permanece equilibrada e insuficiente, a parte que tinha o encargo de demonstrar o fato suporta a consequência processual dessa insuficiência.</blockquote><figcaption>Paráfrase do entendimento reportado no Informativo TST nº 312. Relator: Ministro Alexandre de Souza Agra Belmonte. Julgamento em 29/04/2026.</figcaption><details class="ap-details"><summary>Qual o alcance dessa decisão?</summary><div class="ap-answer">O precedente não torna toda divergência entre testemunhas uma prova dividida nem retira da empresa o dever de impedir condutas abusivas. A avaliação depende dos fatos, da prova produzida e do encargo processual fixado. Não é garantia de resultado em outros processos.</div></details><p style="margin-top:16px"><a href="https://juslaboris.tst.jus.br/handle/20.500.12178/268786">Consultar o informativo do TST <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></p></figure></section>
+<section class="ap-section " id="limites-da-gestao" aria-labelledby="h-limites-da-gestao"><p class="ap-kicker">04 / GESTÃO E RISCO</p><h2 id="h-limites-da-gestao">Cobrança de metas: onde termina a gestão e começa o abuso?</h2><div class="ap-prose"><p>A organização pode estabelecer metas e acompanhar desempenho. O risco surge quando a forma de gerir deixa de ser profissional e passa a expor, intimidar ou degradar trabalhadores. O contexto, a frequência, a intensidade e as consequências da conduta importam.</p></div><div class="ap-table-wrap" role="region" aria-label="Comparativo de práticas de gestão" tabindex="0"><table><thead><tr><th scope="col">Gestão profissional</th><th scope="col">Sinais de risco que exigem avaliação</th></tr></thead><tbody><tr><td>Feedback reservado e objetivo</td><td>Ridicularização em reunião ou grupo de mensagens</td></tr><tr><td>Metas claras e proporcionais</td><td>Ameaças, pressão humilhante ou constrangimento</td></tr><tr><td>Critérios conhecidos de desempenho</td><td>Tratamento depreciativo, isolamento ou perseguição</td></tr><tr><td>Correção de problemas com respeito</td><td>Exposição vexatória ou retaliação por denúncia</td></tr></tbody></table></div><p class="ap-section-note">Exemplos ilustrativos, não uma classificação automática de assédio. A apreciação depende do caso concreto.</p></section>
+<section class="ap-section " id="prevencao" aria-labelledby="h-prevencao"><p class="ap-kicker">05 / PREVENÇÃO EMPRESARIAL</p><h2 id="h-prevencao">Como estruturar uma gestão trabalhista preventiva?</h2><div class="ap-prose"><p>A defesa mais consistente não nasce na audiência. Ela começa na rotina da empresa, com políticas efetivas, liderança preparada e mecanismos que permitam identificar e corrigir condutas inadequadas.</p></div><div class="ap-grid"><div class="ap-card"><span class="ap-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v6h5M8 13h8M8 17h8"/></svg></span><p class="ap-kicker">01 / POLÍTICA</p><h3>Regras claras</h3><p>Definir condutas esperadas, limites de gestão e procedimentos de denúncia.</p></div><div class="ap-card"><span class="ap-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v14a3 3 0 0 0-3-3H4zM20 5h-6a2 2 0 0 0-2 2v14a3 3 0 0 1 3-3h5z"/></svg></span><p class="ap-kicker">02 / LIDERANÇA</p><h3>Formação de gestores</h3><p>Treinar lideranças para feedbacks, cobranças e gestão de conflitos respeitosa.</p></div><div class="ap-card"><span class="ap-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11a9 9 0 0 1-9 9 9 9 0 0 1-4-.9L3 21l1.9-5A9 9 0 1 1 21 11z"/></svg></span><p class="ap-kicker">03 / ESCUTA</p><h3>Canal de denúncias</h3><p>Estabelecer acesso seguro, confidencialidade e proteção contra retaliação.</p></div><div class="ap-card"><span class="ap-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 21 7v5c0 5-5 8-9 10-4-2-9-5-9-10V7zM8 12l3 3 5-6"/></svg></span><p class="ap-kicker">04 / RESPOSTA</p><h3>Apuração e registro</h3><p>Investigar de modo imparcial, preservar registros e adotar providências proporcionais.</p></div></div><aside class="ap-callout"><strong>Obrigação específica para empresas com Cipa</strong><p>O art. 23 da Lei nº 14.457/2022 prevê medidas para prevenir e combater assédio sexual e outras formas de violência no trabalho, incluindo regras internas, procedimentos para denúncias e capacitação ao menos a cada 12 meses. A exigência específica deve ser verificada conforme o enquadramento da empresa.</p></aside></section>
+<section class="ap-section " id="checklist" aria-labelledby="h-checklist"><p class="ap-kicker">06 / FERRAMENTA INTERATIVA</p><h2 id="h-checklist">Checklist de prevenção ao assédio moral</h2><div class="ap-prose"><p>Use esta lista como ponto de partida para revisar as rotinas internas. Marque os itens que já foram implementados e documentados na sua organização.</p></div><div class="ap-tool-panel" data-ap-checklist><p class="ap-kicker">Autoavaliação informativa</p><h3>Organize suas próximas providências</h3><p>As escolhas são processadas apenas nesta página, sem envio ou armazenamento.</p><div class="ap-check-status"><span>Itens assinalados</span><output data-ap-count aria-live="polite">0 de 7</output></div><div class="ap-check-track" role="progressbar" aria-label="Itens assinalados" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0"><span></span></div><div class="ap-check-list"><label class="ap-check-row"><input type="checkbox" name="prevencao-1"><span>Código de conduta e política de prevenção divulgados</span></label><label class="ap-check-row"><input type="checkbox" name="prevencao-2"><span>Gestores orientados e treinamentos registrados</span></label><label class="ap-check-row"><input type="checkbox" name="prevencao-3"><span>Canal de denúncias acessível e seguro</span></label><label class="ap-check-row"><input type="checkbox" name="prevencao-4"><span>Procedimento de apuração imparcial definido</span></label><label class="ap-check-row"><input type="checkbox" name="prevencao-5"><span>Regras de confidencialidade e proteção contra retaliação</span></label><label class="ap-check-row"><input type="checkbox" name="prevencao-6"><span>Registros legítimos de providências e medidas corretivas</span></label><label class="ap-check-row"><input type="checkbox" name="prevencao-7"><span>Rotina de revisão e acompanhamento das medidas preventivas</span></label></div><p class="ap-check-result" data-ap-result>Marque os itens para acompanhar o que já foi implementado.</p><div class="ap-check-actions"><button type="button" class="ap-btn ap-btn--outline ap-btn--small" data-ap-reset hidden>Limpar seleção</button></div><p class="ap-section-note">A contagem não é um índice de conformidade, uma estimativa de risco ou uma certificação jurídica. Nenhum resultado garante ausência de responsabilidade.</p><noscript><p class="ap-section-note">Os itens podem ser assinalados, mas o contador requer JavaScript.</p></noscript></div></section>
+<aside class="ap-cta ap-dark" data-sba-pos="conteudo"><p class="ap-kicker">SBA · Direito do Trabalho Empresarial</p><h2>Prevenção, apuração e estratégia de defesa</h2><p>Conheça a atuação do escritório em assessoria trabalhista preventiva e orientação jurídica para empresas.</p><div class="ap-cta-actions"><a class="ap-btn" href="https://wa.me/5591986344794?text=Ol%C3%A1%21%20Li%20o%20artigo%20sobre%20ass%C3%A9dio%20moral%20nas%20empresas%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20assessoria%20trabalhista%20empresarial." data-sba-pos="conteudo">Informações sobre assessoria <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11a9 9 0 0 1-9 9 9 9 0 0 1-4-.9L3 21l1.9-5A9 9 0 1 1 21 11z"/></svg></a><a class="ap-btn ap-btn--outline" href="/publicacoes/#direito-do-trabalho">Mais conteúdos trabalhistas <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></aside>
+<section class="ap-section " id="defesa" aria-labelledby="h-defesa"><p class="ap-kicker">07 / RESPOSTA E DOCUMENTAÇÃO</p><h2 id="h-defesa">Como agir diante de uma denúncia ou reclamação trabalhista?</h2><div class="ap-prose"><p>Quando chega um relato de assédio, a empresa precisa proteger as pessoas envolvidas e organizar uma resposta coerente. A ausência de reclamações anteriores não comprova que os fatos não ocorreram.</p></div><ol class="ap-steps"><li><div><h3>Receber e proteger</h3><p>Tratar a comunicação com seriedade, restringir o acesso às informações e evitar retaliações.</p></div></li><li><div><h3>Preservar os registros</h3><p>Manter documentos e comunicações pertinentes, sem alterar ou criar provas artificiais.</p></div></li><li><div><h3>Apurar de forma imparcial</h3><p>Ouvir as pessoas envolvidas, avaliar os elementos disponíveis e registrar o procedimento.</p></div></li><li><div><h3>Deliberar e acompanhar</h3><p>Adotar medidas proporcionais aos fatos apurados e acompanhar a eficácia das providências.</p></div></li></ol><div class="ap-prose"><p>Em eventual processo, políticas internas, registros de capacitação, comunicações institucionais, documentos de apuração e testemunhos podem ajudar a reconstruir os acontecimentos. A preservação e o tratamento desses materiais devem respeitar a legislação e a proteção de dados pessoais.</p><p>A prova dividida é um critério processual para solucionar uma dúvida persistente, não uma política de defesa. O objetivo é construir um ambiente profissional respeitoso e uma gestão capaz de responder a irregularidades.</p></div></section>
+<section class="ap-section " id="faq" aria-labelledby="h-faq"><p class="ap-kicker">08 / PERGUNTAS FREQUENTES</p><h2 id="h-faq">Perguntas frequentes das empresas</h2><details class="ap-details"><summary>A empresa ganha automaticamente se houver testemunhas contraditórias?</summary><div class="ap-answer">Não. O juiz avalia o conjunto das provas. A regra do ônus probatório resolve a dúvida somente quando ela persiste após essa análise, respeitada eventual redistribuição válida do encargo.</div></details><details class="ap-details"><summary>O trabalhador precisa apresentar prova documental?</summary><div class="ap-answer">Não necessariamente. Depoimentos e outros meios de prova admitidos podem demonstrar a conduta. A falta de um documento, isoladamente, não afasta a pretensão.</div></details><details class="ap-details"><summary>Cobrar metas caracteriza assédio moral?</summary><div class="ap-answer">A cobrança respeitosa, objetiva e proporcional pode integrar a gestão regular. Humilhações, ameaças, exposição vexatória e outras práticas abusivas exigem avaliação das circunstâncias.</div></details><details class="ap-details"><summary>Um canal de denúncias evita condenações?</summary><div class="ap-answer">Não. O canal é uma medida preventiva e deve funcionar na prática, com apuração adequada, proteção contra retaliação e providências compatíveis com os fatos.</div></details><details class="ap-details"><summary>O que a empresa deve preservar ao receber uma denúncia?</summary><div class="ap-answer">Registros legítimos relacionados aos fatos, como comunicações, políticas, treinamentos e documentos de apuração. O acesso deve ser restrito e a preservação deve observar a proteção de dados.</div></details><details class="ap-details"><summary>A empresa pode receber orientação antes de existir uma ação judicial?</summary><div class="ap-answer">Sim. A assessoria preventiva pode apoiar a revisão das rotinas, dos procedimentos de apuração e das políticas internas, de acordo com a realidade da organização.</div></details></section>
+<section class="ap-section " id="referencias" aria-labelledby="h-referencias"><p class="ap-kicker">09 / FONTES E LEITURA</p><h2 id="h-referencias">Referências jurídicas e bibliográficas</h2><ul class="ap-source-list"><li><a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"><span><strong>CLT — art. 818</strong><small>Distribuição do ônus da prova no processo do trabalho.</small></span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li><li><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm"><span><strong>Código de Processo Civil — art. 373</strong><small>Regra geral e redistribuição fundamentada do encargo.</small></span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li><li><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14457.htm"><span><strong>Lei nº 14.457/2022 — art. 23</strong><small>Medidas preventivas para empresas com Cipa.</small></span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li><li><a href="https://juslaboris.tst.jus.br/handle/20.500.12178/268786"><span><strong>TST — Informativo nº 312</strong><small>14 a 30 de abril de 2026 · RRAg-10123-82.2019.5.15.0120.</small></span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li><li><a href="https://www.migalhas.com.br/depeso/468849/prova-dividida-em-acoes-de-assedio-moral-e-riscos-trabalhistas"><span><strong>Pedro Henrique Antonino de Assis — Migalhas</strong><small>Prova dividida em ações de assédio moral: ônus probatório, risco trabalhista e a importância da prevenção empresarial. 18/11/2026. Texto de referência para esta elaboração original.</small></span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li></ul><p class="ap-section-note">Artigo de elaboração editorial original, baseado no texto de referência identificado acima. A publicação definitiva deve passar pela revisão jurídica da SBA.</p></section>
+<section class="ap-section ap-related" aria-labelledby="h-relacionados"><p class="ap-kicker">Biblioteca jurídica</p><h2 id="h-relacionados">Continue lendo</h2><div class="ap-grid"><a class="ap-card" href="/publicacoes/trabalhista/fim-da-escala-6x1-empresas.html"><p class="ap-kicker">JORNADA DE TRABALHO</p><h3>Fim da escala 6x1: o que muda para as empresas?</h3><p>Entenda os temas de organização de jornada e adequação empresarial.</p><span class="ap-more">Ler artigo <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a><a class="ap-card" href="/publicacoes/trabalhista/empregados-21-mil-horas-extras.html"><p class="ap-kicker">CONTROLE DE JORNADA</p><h3>Quem ganha acima de R$ 21 mil perde as horas extras?</h3><p>Confira o artigo sobre remuneração, jornada e gestão de pessoal.</p><span class="ap-more">Ler artigo <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a></div><a class="ap-btn ap-btn--outline" href="/publicacoes/#direito-do-trabalho">Todas as publicações trabalhistas <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></section>
+<aside class="ap-cta ap-dark" data-sba-pos="final"><p class="ap-kicker">Atendimento institucional</p><h2>Souza Barros Araújo Advogados Associados</h2><p>Atuação em Direito Trabalhista Empresarial, consultoria preventiva e defesa técnica. Este conteúdo é informativo e não substitui a análise individualizada.</p><a class="ap-btn" href="https://wa.me/5591986344794?text=Ol%C3%A1%21%20Li%20o%20artigo%20sobre%20ass%C3%A9dio%20moral%20nas%20empresas%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20assessoria%20trabalhista%20empresarial." data-sba-pos="final">Contato com a SBA <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11a9 9 0 0 1-9 9 9 9 0 0 1-4-.9L3 21l1.9-5A9 9 0 1 1 21 11z"/></svg></a></aside></div><aside class="ap-sidebar" aria-label="Navegação complementar"><div class="ap-side-panel"><h2>Neste artigo</h2><nav class="ap-toc" aria-label="Sumário do artigo"><ol><li><a href="#resposta-rapida">Em resumo</a></li><li><a href="#prova-dividida">O que é prova dividida?</a></li><li><a href="#onus-da-prova">Quem precisa provar o assédio?</a></li><li><a href="#decisao-tst">O que decidiu o TST?</a></li><li><a href="#limites-da-gestao">Gestão firme ou conduta abusiva?</a></li><li><a href="#prevencao">Como prevenir riscos trabalhistas</a></li><li><a href="#checklist">Checklist de prevenção</a></li><li><a href="#defesa">Como agir diante de uma denúncia</a></li><li><a href="#faq">Perguntas frequentes</a></li><li><a href="#referencias">Referências jurídicas</a></li></ol></nav></div><div class="ap-side-panel"><h2>Direito do Trabalho</h2><p>Explore outras publicações jurídicas para empresas.</p><a class="ap-btn ap-btn--outline" href="/publicacoes/#direito-do-trabalho">Ver biblioteca trabalhista <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div><div class="ap-side-panel"><h2>Precisa de orientação?</h2><p>Informações sobre a atuação do escritório em relações de trabalho.</p><a class="ap-btn" href="https://wa.me/5591986344794?text=Ol%C3%A1%21%20Li%20o%20artigo%20sobre%20ass%C3%A9dio%20moral%20nas%20empresas%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20assessoria%20trabalhista%20empresarial." data-sba-pos="lateral">Contato institucional <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11a9 9 0 0 1-9 9 9 9 0 0 1-4-.9L3 21l1.9-5A9 9 0 1 1 21 11z"/></svg></a></div></aside></div></article></main>
+<footer class="ap-footer"><div class="ap-shell ap-footer-grid"><a class="ap-logo" href="/"><img src="/src/images/novaslogos/svg/sba-horizontal-dourado.svg" alt="SBA Advogados" width="175" height="44"></a><p>© Souza Barros Araújo Advogados Associados<br>Conteúdo jurídico informativo.</p><nav class="ap-footer-links" aria-label="Rodapé"><a href="/publicacoes/">Publicações</a><a href="/#areas">Áreas de atuação</a><a href="https://wa.me/5591986344794?text=Ol%C3%A1%21%20Li%20o%20artigo%20sobre%20ass%C3%A9dio%20moral%20nas%20empresas%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20assessoria%20trabalhista%20empresarial." data-sba-pos="rodape">Contato</a></nav></div></footer><a class="ap-back-top" href="#topo" aria-label="Voltar ao início do artigo" hidden><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
+<script>
+(()=>{'use strict';const root=document.body, $=(s,p=document)=>p.querySelector(s), $$=(s,p=document)=>[...p.querySelectorAll(s)];root.classList.add('ap-js');const reduced=matchMedia('(prefers-reduced-motion:reduce)');const menu=$('#ap-menu'),toggle=$('.ap-menu-toggle');toggle.hidden=false;const closeMenu=()=>{menu.classList.remove('is-open');toggle.setAttribute('aria-expanded','false')};toggle.addEventListener('click',()=>{const open=menu.classList.toggle('is-open');toggle.setAttribute('aria-expanded',String(open))});menu.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('is-open')){closeMenu();toggle.focus()}});matchMedia('(min-width:901px)').addEventListener('change',closeMenu);
+const top=$('.ap-back-top'),header=$('.ap-header'),links=$$('.ap-toc a[href^="#"]'),targets=[...new Set(links.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean))];let frame=0;function update(){frame=0;const scroll=window.scrollY,max=Math.max(1,document.documentElement.scrollHeight-innerHeight);root.style.setProperty('--ap-progress',Math.min(1,Math.max(0,scroll/max)));top.hidden=scroll<650;let current=targets[0];const threshold=header.getBoundingClientRect().bottom+65;for(const s of targets)if(s.getBoundingClientRect().top<=threshold)current=s;if(scroll>=max-3)current=targets.at(-1);links.forEach(a=>{if(current&&a.hash==='#'+current.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}function queue(){if(!frame)frame=requestAnimationFrame(update)}addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue,{passive:true});document.addEventListener('toggle',queue,true);if('ResizeObserver'in window)new ResizeObserver(queue).observe(root);update();$('.ap-mobile-toc').addEventListener('click',e=>{if(e.target.closest('a'))$('.ap-mobile-toc').open=false});
+// Re-arm only after the element is fully outside a safety margin. No pre-hiding.
+const motion=$$('.ap-section,.ap-section>h2,.ap-summary,.ap-card,.ap-precedent,.ap-steps>li,.ap-details:not(.ap-mobile-toc),.ap-callout,.ap-tool-panel,.ap-cta,.ap-source-list li,.ap-hero-panel');let enter,leave;const armed=new Set();function resetMotion(){enter?.disconnect();leave?.disconnect();armed.clear();motion.forEach(el=>el.classList.remove('ap-motion-enter'));if(reduced.matches||!('IntersectionObserver'in window))return;enter=new IntersectionObserver(entries=>{for(const entry of entries){const el=entry.target;if(!entry.isIntersecting||armed.has(el))continue;armed.add(el);el.classList.add('ap-motion-enter')}},{threshold:0,rootMargin:'0px 0px -12px 0px'});leave=new IntersectionObserver(entries=>{for(const entry of entries)if(!entry.isIntersecting){armed.delete(entry.target);entry.target.classList.remove('ap-motion-enter')}},{threshold:0,rootMargin:'55px 0px'});motion.forEach(el=>{el.classList.add(el.matches('.ap-section')?'ap-motion-section':el.matches('h2')?'ap-motion-heading':'ap-motion-card');if(el.matches('.ap-card,.ap-steps>li,.ap-source-list li'))el.style.setProperty('--ap-order',String([...el.parentElement.children].indexOf(el)%3));enter.observe(el);leave.observe(el)})}resetMotion();reduced.addEventListener?.('change',resetMotion);
+const tools=$('[data-ap-enhanced]');tools.hidden=false;$('[data-ap-print]').addEventListener('click',()=>window.print());$('[data-ap-copy]').addEventListener('click',async()=>{const out=$('.ap-tools-output');try{if(!navigator.clipboard)throw Error('Clipboard unavailable');await navigator.clipboard.writeText($('link[rel="canonical"]').href);out.textContent='Link copiado.'}catch{out.textContent='Não foi possível copiar. Use o endereço da página.'}});
+$$('[data-ap-checklist]').forEach(panel=>{const inputs=$$('input[type="checkbox"]',panel),count=$('[data-ap-count]',panel),track=$('.ap-check-track',panel),result=$('[data-ap-result]',panel),reset=$('[data-ap-reset]',panel);reset.hidden=false;function render(){const n=inputs.filter(x=>x.checked).length;count.textContent=`${n} de ${inputs.length}`;track.setAttribute('aria-valuenow',String(n));track.style.setProperty('--ap-check-progress',n/inputs.length);result.textContent=n===inputs.length?'Todos os itens foram assinalados. Revise a efetividade das medidas com a equipe responsável.':`${inputs.length-n} ${inputs.length-n===1?'item ainda não assinalado':'itens ainda não assinalados'}. Use a lista para organizar a revisão interna.`;queue()}inputs.forEach(x=>x.addEventListener('change',render));reset.addEventListener('click',()=>{inputs.forEach(x=>x.checked=false);render();inputs[0]?.focus()});render()});})();
+</script></body></html>
+</file>
+
 <file path="publicacoes/trabalhista/fim-da-escala-6x1-terceirizacao.html">
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
@@ -2072,6 +2228,41 @@ article a{transition:color .2s ease}
   *{animation:none !important}
   .apx-menu, .apx-toc, .apx-fab{transition:none}
 }
+</file>
+
+<file path="src/css/artigopremium.css">
+/* SBA Artigo Premium 1.0 — standalone, semantic article renderer contract.
+   Scope: body.sba-article-page. No dependencies on utility CSS or icon libraries.
+   Motion: CSS owns visual effects; JS only supplies observation and UI state. */
+.sba-article-page{--ap-version:1.0;--ap-black:#0b0b0b;--ap-dark:#191919;--ap-gold:#c49b57;--ap-champagne:#ead3a3;--ap-paper:#f7f4ed;--ap-white:#fffdfa;--ap-ink:#242321;--ap-muted:#625d54;--ap-accent:#795724;--ap-line:#ddd1bc;--ap-serif:'Playfair Display',Georgia,serif;--ap-sans:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;--ap-ease:cubic-bezier(.22,1,.36,1);--ap-duration:820ms;--ap-rise:30px;--ap-lateral:24px;--ap-stagger:65ms;--ap-header:72px;--ap-width:1300px;--ap-gutter:clamp(16px,4vw,56px);margin:0;color:var(--ap-ink);background:var(--ap-paper);font:400 16px/1.72 var(--ap-sans);overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+.sba-article-page *,.sba-article-page *:before,.sba-article-page *:after{box-sizing:border-box}.sba-article-page img{max-width:100%;height:auto;display:block}.sba-article-page svg{width:21px;height:21px;flex:none;vertical-align:middle}.sba-article-page a{color:var(--ap-accent);text-underline-offset:4px}.sba-article-page button,.sba-article-page input{font:inherit}.sba-article-page button{cursor:pointer}.sba-article-page :focus-visible{outline:3px solid #a87b31;outline-offset:4px}.sba-article-page [hidden]{display:none!important}.sba-article-page ::selection{background:#ead3a3;color:#171717}.sba-article-page :is(h1,h2,h3,h4,p,figure,blockquote,ul,ol){margin:0}.sba-article-page :is(h1,h2,h3){font-family:var(--ap-serif);font-weight:600;line-height:1.19;letter-spacing:-.025em}.sba-article-page [id]{scroll-margin-top:calc(var(--ap-header) + 30px)}html:has(.sba-article-page){scroll-behavior:smooth;scrollbar-color:#b38a4c #e9e2d5}.ap-shell{width:min(var(--ap-width),100% - 2 * var(--ap-gutter));margin-inline:auto}.ap-skip{position:fixed;top:12px;left:12px;z-index:200;background:#fff;color:#111;padding:12px;transform:translateY(-180%)}.ap-skip:focus{transform:none}
+/* Shared article chrome */
+.ap-header{position:sticky;top:0;z-index:60;color:#f7f4ed;background:#111;box-shadow:0 8px 25px #0003;border-bottom:1px solid #c49b5744}.ap-header-bar{min-height:var(--ap-header);display:flex;align-items:center;justify-content:space-between;gap:24px}.ap-logo{display:block;width:190px;flex:none}.ap-logo img{width:100%;max-height:46px;object-fit:contain}.ap-nav{display:flex;align-items:center;gap:clamp(12px,2vw,28px);font-size:.82rem;font-weight:600}.ap-nav a{color:#f5eee2;text-decoration:none;position:relative;white-space:nowrap}.ap-nav a:not(.ap-btn):after{content:'';position:absolute;bottom:-6px;left:0;width:100%;height:2px;background:var(--ap-gold);transform:scaleX(0);transform-origin:left;transition:transform .35s}.ap-nav a:hover:after,.ap-nav a:focus-visible:after{transform:scaleX(1)}.ap-nav a:hover{color:var(--ap-champagne)}.ap-menu-toggle{display:none;background:#242424;border:1px solid #c49b5766;border-radius:9px;color:var(--ap-champagne);padding:10px 12px;min-height:44px}.ap-progress{position:absolute;top:0;left:0;right:0;height:4px;background:#37312b;pointer-events:none}.ap-progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,#91632d,#d4af37 66%,#fff0c4);box-shadow:0 0 12px #d4af37aa;transform:scaleX(var(--ap-progress,0));transform-origin:left}.ap-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-align:center;padding:13px 20px;min-height:46px;border:1px solid #c49b57;border-radius:9px;color:#20170b!important;background:linear-gradient(115deg,#b98b46,#f4dfb0 43%,#e8c989 57%,#b98b46);background-size:230% 100%;text-decoration:none!important;font:700 .85rem/1.35 var(--ap-sans);box-shadow:inset 0 1px #fff8,0 3px #86602e,0 12px 22px -18px #a97d3d;transition:transform .35s var(--ap-ease),background-position .65s,box-shadow .35s}.ap-btn:hover,.ap-btn:focus-visible{background-position:100% 0;transform:translateY(-3px);box-shadow:inset 0 1px #fff8,0 4px #86602e,0 18px 28px -16px #c49b57}.ap-btn svg{transition:transform .35s}.ap-btn:hover svg{transform:translateX(3px)}.ap-btn--outline{background:transparent;color:var(--ap-accent)!important;box-shadow:none}.ap-dark .ap-btn--outline,.ap-hero .ap-btn--outline,.ap-footer .ap-btn--outline{color:var(--ap-champagne)!important}.ap-btn--outline:hover{background:#c49b5717;box-shadow:none}.ap-btn:active{transform:scale(.98)}.ap-btn--small{padding:10px 15px;font-size:.78rem}.ap-kicker{font-size:.7rem;font-weight:750;letter-spacing:.15em;text-transform:uppercase;color:var(--ap-accent);line-height:1.5}.ap-dark .ap-kicker,.ap-hero .ap-kicker,.ap-footer .ap-kicker{color:var(--ap-champagne)}
+/* Opening editorial spread */
+.ap-hero{background:radial-gradient(ellipse at 90% 0%,#c49b572b,transparent 55%),linear-gradient(155deg,#0b0b0b,#1d1d1d 72%,#101010);color:#f7f4ed;position:relative;overflow:hidden;border-bottom:1px solid #c49b5760}.ap-breadcrumb{padding:20px 0 14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.75rem;color:#c9c1b4}.ap-breadcrumb a{color:#ead3a3;text-decoration:none}.ap-breadcrumb a:hover{text-decoration:underline}.ap-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(245px, .34fr);gap:clamp(24px,5vw,72px);padding:clamp(24px,4vw,54px) 0 clamp(36px,5vw,68px);align-items:center}.ap-hero h1{font-size:clamp(2.2rem,4.1vw,4.25rem);max-width:970px;line-height:1.12;margin:16px 0 19px;color:#f7f4ed}.ap-hero h1 span{color:var(--ap-champagne)}.ap-hero h1:after{content:'';display:block;width:104px;height:3px;margin-top:24px;background:linear-gradient(90deg,#d4af37,#ead3a3,transparent);transition:width .55s}.ap-hero h1:hover:after{width:45%}.ap-deck{font-size:clamp(1rem,1.5vw,1.19rem);max-width:760px;color:#d6d1c8;line-height:1.75}.ap-byline{display:flex;flex-wrap:wrap;gap:10px 17px;align-items:center;margin-top:24px;color:#d1c7b6;font-size:.78rem}.ap-byline strong{color:#f5eee2}.ap-byline span{display:inline-flex;align-items:center;gap:6px}.ap-byline svg{width:16px;height:16px;color:var(--ap-gold)}.ap-hero-panel{border:1px solid #c49b5766;border-top:3px solid #c49b57;border-radius:16px;padding:26px;background:linear-gradient(150deg,#282522,#1a1a1a);box-shadow:0 24px 55px -35px #000;transition:transform .45s,border-color .3s,box-shadow .45s}.ap-hero-panel h2{font-size:1.55rem;color:#ead3a3;margin:12px 0}.ap-hero-panel p{font-size:.9rem;color:#d6d1c8}.ap-hero-panel a{display:flex;margin-top:20px}.ap-hero-panel:hover{transform:translateY(-5px);border-color:#ead3a3;box-shadow:0 24px 45px -25px #c49b5755}.ap-hero-panel .ap-emblem{width:48px;height:48px;color:var(--ap-champagne);padding:9px;border:1px solid #c49b5766;background:#c49b5715;border-radius:12px}
+/* Reading layout — readable measure and persistent navigation */
+.ap-layout{display:grid;grid-template-columns:minmax(0,790px) minmax(250px,1fr);gap:clamp(24px,4vw,60px);align-items:start;padding-block:38px 64px}.ap-main{min-width:0}.ap-sidebar{position:sticky;top:calc(var(--ap-header) + 22px);max-height:calc(100vh - var(--ap-header) - 44px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;display:grid;gap:16px;padding:3px 3px 8px}.ap-side-panel{background:var(--ap-white);border:1px solid var(--ap-line);border-radius:15px;padding:20px;box-shadow:0 10px 28px -24px #4a3626aa}.ap-side-panel h2{font-family:var(--ap-sans);font-size:.8rem;letter-spacing:.11em;text-transform:uppercase;color:var(--ap-accent);margin-bottom:13px}.ap-toc ol{list-style:none;display:grid;gap:3px;padding:0;counter-reset:ap-toc}.ap-toc li{counter-increment:ap-toc}.ap-toc a{display:flex;align-items:baseline;gap:9px;padding:8px 8px 8px 10px;border-left:2px solid transparent;border-radius:0 6px 6px 0;font-size:.79rem;font-weight:550;line-height:1.45;color:#555047;text-decoration:none;transition:background .25s,color .25s,border-color .25s}.ap-toc a:before{content:counter(ap-toc,decimal-leading-zero);font-size:.67rem;color:#8b6b37;font-variant-numeric:tabular-nums}.ap-toc a:hover,.ap-toc a[aria-current="location"]{background:#eee3cd;border-color:#ae8546;color:#50360f}.ap-side-panel p{font-size:.87rem;color:var(--ap-muted);margin:8px 0 15px}.ap-side-panel .ap-btn{width:100%}.ap-mobile-toc{display:none}.ap-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 20px}.ap-tool{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 13px;border:1px solid var(--ap-line);border-radius:8px;background:var(--ap-white);color:var(--ap-accent);font-size:.78rem;font-weight:650;transition:background .25s,transform .25s}.ap-tool:hover{background:#eee3cf;transform:translateY(-2px)}.ap-tool svg{width:17px;height:17px}.ap-tools-output{font-size:.77rem;color:var(--ap-accent)}.ap-summary{position:relative;overflow:hidden;background:linear-gradient(135deg,#fffcf5,#f0e5d1);border:1px solid #d5bd91;border-left:5px solid var(--ap-gold);border-radius:0 15px 15px 0;padding:clamp(20px,3.3vw,32px);margin:0 0 35px;box-shadow:0 15px 32px -27px #795724aa}.ap-summary h2{font-size:clamp(1.55rem,2.7vw,2rem);margin:8px 0 13px}.ap-summary p{font-size:1.03rem}.ap-summary ul{padding-left:21px;margin-top:13px}.ap-summary li+li{margin-top:5px}.ap-summary li::marker{color:var(--ap-accent)}
+.ap-section{margin:0 0 36px;padding:clamp(22px,3.6vw,39px);background:var(--ap-white);border:1px solid var(--ap-line);border-radius:18px;box-shadow:0 15px 36px -31px #4b372388;position:relative;min-width:0}.ap-section>h2{font-size:clamp(1.65rem,2.9vw,2.35rem);line-height:1.23;margin:9px 0 20px;color:#242321;transition:color .35s,scale .35s var(--ap-ease);transform-origin:left center;max-width:100%}.ap-section>h2:after{content:'';display:block;width:64px;height:3px;margin-top:15px;background:linear-gradient(90deg,#a57936,#d8b773,transparent);transition:width .55s var(--ap-ease)}.ap-section>h2:hover{color:var(--ap-accent);scale:1.025}.ap-section>h2:hover:after{width:min(220px,85%)}.ap-prose{font-size:1.045rem;line-height:1.83}.ap-prose>p+p{margin-top:15px}.ap-prose>p{max-width:73ch}.ap-prose strong{font-weight:720;color:#30261b}.ap-prose a{font-weight:600}.ap-prose ul,.ap-prose ol{padding-left:23px;margin:15px 0}.ap-prose li+li{margin-top:8px}.ap-prose li::marker{color:var(--ap-accent);font-weight:700}.ap-section>h3,.ap-prose>h3{font-size:1.42rem;margin:23px 0 12px}.ap-section-note{font-size:.8rem;line-height:1.6;color:var(--ap-muted);margin-top:15px!important}
+/* Reusable block contract: comparison, numbers, steps, checklist, precedent,
+   quote, image, table, callout, FAQ, disclosure, tool and related content. */
+.ap-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0}.ap-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}.ap-card{position:relative;isolation:isolate;overflow:hidden;min-width:0;padding:22px;border:1px solid #d9cbb2;border-top:2px solid #c49b57;background:linear-gradient(150deg,#fffdfa,#f4ecdd);border-radius:14px;box-shadow:0 12px 24px -22px #77572e;transition:transform .45s var(--ap-ease),border-color .35s,box-shadow .45s}.ap-card:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(112deg,transparent 25%,#c49b5723 48%,transparent 72%);transform:translateX(-130%);transition:transform .8s}.ap-card:after{content:'';position:absolute;bottom:0;inset-inline:17px;height:3px;background:linear-gradient(90deg,transparent,#c49b57,#d4af37,transparent);transform:scaleX(.35);transition:transform .45s}.ap-card:hover,.ap-card:focus-within{transform:translateY(-5px);border-color:#b18a4b;box-shadow:0 21px 35px -23px #79572499}.ap-card:hover:before{transform:translateX(130%)}.ap-card:hover:after,.ap-card:focus-within:after{transform:scaleX(1)}.ap-card h3{font-size:clamp(1.18rem,2vw,1.49rem);margin:10px 0 13px;transition:scale .38s var(--ap-ease),color .35s;transform-origin:left center}.ap-card h3:after{content:'';display:block;width:35px;height:2px;margin-top:10px;background:linear-gradient(90deg,#c49b57,transparent);transition:width .5s}.ap-card:hover h3{scale:1.04;color:var(--ap-accent)}.ap-card:hover h3:after{width:85%}.ap-card p{font-size:.9rem;line-height:1.65}.ap-card .ap-icon{display:grid;place-items:center;width:43px;height:43px;border:1px solid #c49b5777;border-radius:11px;background:#e9d8b8;color:var(--ap-accent);transition:rotate .4s,scale .4s,background .3s,color .3s}.ap-card:hover .ap-icon{rotate:-9deg;scale:1.1;background:#795724;color:#fffdfa}.ap-card .ap-icon svg{width:23px;height:23px}.ap-card .ap-kicker{margin:10px 0 0}.ap-metric{display:block;font:600 clamp(2rem,4vw,3.3rem)/1.1 var(--ap-serif);color:var(--ap-accent);margin:8px 0 10px;letter-spacing:-.03em}.ap-dark{color:#f5eee2;background:radial-gradient(ellipse at 100% 0%,#c49b571c,transparent 65%),linear-gradient(150deg,#242424,#131313);border-color:#c49b5760}.ap-dark .ap-card{background:linear-gradient(140deg,#303030,#1c1c1c);border-color:#c49b5760;color:#f5eee2}.ap-dark :is(h2,h3,.ap-metric),.ap-dark .ap-card:hover h3{color:var(--ap-champagne)}.ap-dark p,.ap-dark .ap-section-note{color:#d7d0c5}.ap-dark a:not(.ap-btn){color:#ead3a3}.ap-callout{margin:22px 0;padding:18px 21px;border:1px solid #d6c39c;border-left:4px solid var(--ap-gold);background:#f3ead8;border-radius:0 12px 12px 0}.ap-callout strong{display:block;color:#674819;margin-bottom:5px}.ap-callout p{font-size:.93rem;line-height:1.7}.ap-precedent{margin:22px 0;border:1px solid #c49b5780;border-radius:15px;padding:25px;box-shadow:0 18px 30px -25px #0008}.ap-precedent .ap-case{font-size:.82rem;color:#ead3a3;overflow-wrap:anywhere;margin:8px 0}.ap-precedent h3{font-size:1.65rem;margin:9px 0 13px}.ap-precedent blockquote{border-left:2px solid #c49b57;padding-left:16px;margin:15px 0;color:#f3eee4;font:500 1.17rem/1.6 var(--ap-serif)}.ap-precedent figcaption{font-size:.78rem;color:#c9bda9;margin-top:15px}.ap-precedent details{margin-top:16px}.ap-precedent details summary{color:#ead3a3}.ap-precedent details[open]{border-color:#c49b57}.ap-precedent details p{padding:0 15px 15px}.ap-steps{list-style:none;padding:0!important;margin:22px 0!important;display:grid;gap:12px;counter-reset:ap-step}.ap-steps>li{counter-increment:ap-step;display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;align-items:start;padding:18px;background:linear-gradient(135deg,#fffdfa,#f3eadb);border:1px solid var(--ap-line);border-radius:13px;transition:transform .35s,border-color .3s}.ap-steps>li:before{content:counter(ap-step,decimal-leading-zero);display:grid;place-items:center;background:#e9d8b8;color:var(--ap-accent);border:1px solid #c49b5760;border-radius:11px;width:43px;height:43px;font:700 1rem var(--ap-sans);transition:background .35s,color .35s}.ap-steps>li:hover{transform:translateX(4px);border-color:#b18a4b}.ap-steps>li:hover:before{background:#795724;color:#fff}.ap-steps h3{font-size:1.22rem;margin:2px 0 6px}.ap-steps p{font-size:.91rem;line-height:1.65}.ap-table-wrap{overflow-x:auto;max-width:100%;border:1px solid var(--ap-line);border-radius:12px;margin:20px 0}.ap-table-wrap table{width:100%;border-collapse:collapse;font-size:.88rem;text-align:left;min-width:460px}.ap-table-wrap th{background:#232323;color:#ead3a3;padding:14px}.ap-table-wrap td{padding:14px;vertical-align:top;border-bottom:1px solid var(--ap-line)}.ap-table-wrap tr:nth-child(even){background:#f4eddf}.ap-table-wrap tr:hover td{background:#ede1cb}.ap-table-wrap tr:last-child td{border-bottom:0}.ap-quote{margin:24px 0;padding:24px;border-block:1px solid #c49b5780;text-align:center;font:500 1.3rem/1.6 var(--ap-serif);color:#795724}.ap-image{margin:24px 0;border-radius:13px;overflow:hidden;border:1px solid var(--ap-line)}.ap-image img{width:100%}.ap-image figcaption{padding:10px 15px;font-size:.8rem;color:var(--ap-muted)}.ap-divider{margin:28px 0;border:0;height:1px;background:linear-gradient(90deg,transparent,#c49b57,transparent)}
+/* Native disclosures work without JavaScript. */
+.ap-details{border:1px solid var(--ap-line);border-radius:11px;background:#fffdfa;margin:10px 0;overflow:hidden;transition:border-color .3s,background .3s,box-shadow .3s}.ap-details summary{cursor:pointer;list-style:none;padding:16px 17px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.91rem;font-weight:650;color:#332b20;line-height:1.5}.ap-details summary::-webkit-details-marker{display:none}.ap-details summary:after{content:'+';display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border-radius:50%;border:1px solid #c49b5780;color:var(--ap-accent);background:#c49b5714;font-size:1.25rem;transition:rotate .35s,background .3s,color .3s}.ap-details[open] summary:after{rotate:45deg;color:#fff;background:#795724}.ap-details:hover,.ap-details[open]{border-color:#b18a4b;box-shadow:0 14px 28px -25px #795724aa}.ap-details[open]{background:#f7efdf}.ap-details .ap-answer{padding:0 18px 18px;font-size:.94rem;line-height:1.7}.ap-details[open] .ap-answer{animation:ap-answer-in .4s var(--ap-ease) both}.ap-dark .ap-details{background:#242424;border-color:#c49b5750;color:#f5eee2}.ap-dark .ap-details summary{color:#ead3a3}.ap-dark .ap-details summary:after{color:#ead3a3}.ap-dark .ap-details[open]{background:#302a21}@keyframes ap-answer-in{from{opacity:.4;translate:0 -6px}to{opacity:1;translate:0 0}}
+/* Client-side self-assessment: no storage, collection or eligibility score. */
+.ap-tool-panel{padding:25px;border:1px solid #d9cbb2;background:#f5eddd;border-radius:14px;margin:24px 0}.ap-tool-panel h3{font-size:1.65rem;margin:8px 0 10px}.ap-tool-panel>p{font-size:.91rem}.ap-check-status{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:19px 0 8px;font-size:.83rem;font-weight:650;color:#674819}.ap-check-track{height:7px;border-radius:20px;background:#ded1b9;overflow:hidden}.ap-check-track span{height:100%;width:100%;display:block;transform-origin:left;transform:scaleX(var(--ap-check-progress,0));background:linear-gradient(90deg,#a57936,#d4af37);transition:transform .4s var(--ap-ease)}.ap-check-list{display:grid;gap:9px;margin:16px 0}.ap-check-row{display:flex;align-items:flex-start;gap:12px;padding:13px 14px;background:#fffdfa;border:1px solid #ded1b9;border-radius:10px;cursor:pointer;transition:background .3s,border-color .3s,transform .3s;font-size:.9rem;line-height:1.55}.ap-check-row:hover{border-color:#b18a4b;transform:translateX(3px)}.ap-check-row:has(input:checked){background:#eee0c4;border-color:#b18a4b}.ap-check-row input{accent-color:#795724;width:20px;height:20px;flex:none;margin:2px 0 0}.ap-check-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.ap-check-result{font-size:.82rem;color:var(--ap-muted);margin:12px 0!important}.ap-cta{padding:clamp(23px,4vw,34px);border:1px solid #c49b5777;border-radius:17px;margin:0 0 32px;box-shadow:0 20px 42px -32px #0009}.ap-cta h2{font-size:clamp(1.6rem,3vw,2.25rem);margin:10px 0 12px}.ap-cta p{font-size:.94rem;line-height:1.72;margin:0 0 19px}.ap-cta-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.ap-source-list{list-style:none;padding:0!important;display:grid;gap:11px;margin:18px 0!important}.ap-source-list a{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;border:1px solid var(--ap-line);border-radius:10px;background:#faf6ee;padding:14px;text-decoration:none;font-size:.88rem;line-height:1.55;transition:background .3s,border-color .3s,transform .35s}.ap-source-list a:hover{background:#eee3ce;border-color:#b18a4b;transform:translateX(3px)}.ap-source-list small{display:block;color:var(--ap-muted);font-size:.75rem;margin-top:4px}.ap-related .ap-card{display:flex;flex-direction:column;text-decoration:none;color:var(--ap-ink)}.ap-related .ap-card .ap-more{font-size:.8rem;font-weight:700;color:var(--ap-accent);margin-top:auto;padding-top:15px}.ap-related .ap-card:hover .ap-more{color:#49320f}.ap-footer{color:#d3c9ba;background:#111;border-top:1px solid #c49b5766;padding:30px 0;font-size:.84rem}.ap-footer-grid{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}.ap-footer a{color:#ead3a3}.ap-footer .ap-logo{width:175px}.ap-footer-links{display:flex;gap:14px;flex-wrap:wrap}.ap-footer p{font-size:.77rem;line-height:1.6}.ap-back-top{position:fixed;right:18px;bottom:20px;z-index:50;width:44px;height:44px;border-radius:12px;border:1px solid #c49b57;background:#1b1b1b;color:#ead3a3!important;display:grid;place-items:center;box-shadow:0 6px 18px #0003;transition:translate .3s,opacity .3s}.ap-back-top:hover{translate:0 -4px}.ap-back-top[hidden]{display:none}
+/* Repeated motion; no content is hidden before JS or on failure. Independent
+   translate/scale properties avoid overriding transform-based hover. */
+.ap-motion-enter{animation:ap-enter var(--ap-duration) var(--ap-ease) backwards;animation-delay:calc(var(--ap-order,0) * var(--ap-stagger))}.ap-motion-card{--ap-motion-x:calc(-1 * var(--ap-lateral));--ap-motion-scale:.96}.ap-motion-card:nth-child(even){--ap-motion-x:var(--ap-lateral)}.ap-motion-section{--ap-motion-scale:.99}.ap-motion-heading{--ap-motion-scale:.98}.ap-motion-enter:focus-within{animation:none!important}.ap-motion-enter.ap-motion-section:after{content:'';pointer-events:none;position:absolute;top:0;left:20px;right:20px;height:2px;background:linear-gradient(90deg,transparent,#c49b57,transparent);animation:ap-line-in .9s var(--ap-ease) both}@keyframes ap-enter{from{opacity:.42;translate:var(--ap-motion-x,0) var(--ap-rise);scale:var(--ap-motion-scale,.985)}to{opacity:1;translate:0 0;scale:1}}@keyframes ap-line-in{from{scale:0 1;opacity:.2}to{scale:1 1;opacity:1}}.ap-motion-enter:has(:focus-visible){animation:none!important}.ap-motion-enter:focus-visible{animation:none!important}
+/* Adaptive layouts and accessibility. */
+@media(max-width:1080px){.ap-nav{gap:13px}.ap-logo{width:160px}.ap-layout{grid-template-columns:minmax(0,1fr) minmax(220px,.36fr);gap:24px}.ap-sidebar{padding-inline:1px}.ap-side-panel{padding:16px}.ap-grid--3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.sba-article-page{--ap-header:65px}.ap-header-bar{flex-wrap:wrap;gap:0;padding-block:10px}.ap-menu-toggle{display:inline-flex;align-items:center;gap:8px}.ap-nav{flex:0 0 100%;display:flex;flex-wrap:wrap;padding:15px 0 6px;gap:12px 18px}.ap-js .ap-nav:not(.is-open){display:none}.ap-hero-grid{grid-template-columns:1fr;gap:25px}.ap-hero-panel{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px 22px;padding:21px}.ap-hero-panel .ap-emblem{display:none}.ap-hero-panel .ap-btn{grid-column:2;grid-row:1/4;margin:0}.ap-hero-panel h2{margin:0}.ap-hero-panel p{grid-column:1}.ap-layout{display:block;padding-top:25px}.ap-sidebar{display:none}.ap-mobile-toc{display:block;margin-bottom:22px}.ap-mobile-toc .ap-toc{padding:0 12px 12px}.ap-hero h1{font-size:clamp(2.1rem,5.5vw,3.5rem)}.ap-section>h2{font-size:clamp(1.6rem,4vw,2.1rem)}}
+@media(max-width:560px){.sba-article-page{--ap-gutter:16px;--ap-rise:22px;--ap-lateral:0px;--ap-duration:680ms;--ap-stagger:40ms}.ap-header-bar{min-height:65px}.ap-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ap-nav .ap-btn{grid-column:1/-1}.ap-logo{width:150px}.ap-breadcrumb{font-size:.7rem;padding-top:17px}.ap-hero-grid{padding-top:16px}.ap-hero h1{font-size:clamp(1.95rem,8vw,2.7rem);margin:12px 0 17px}.ap-hero h1:after{margin-top:18px}.ap-hero-panel{display:block;padding:18px}.ap-hero-panel h2{margin:8px 0}.ap-hero-panel .ap-btn{margin-top:15px;width:100%}.ap-byline{font-size:.74rem;gap:8px 12px}.ap-layout{padding-bottom:38px}.ap-section{padding:19px 16px;margin-bottom:24px;border-radius:13px}.ap-section>h2{font-size:1.68rem}.ap-prose{font-size:1rem;line-height:1.78}.ap-grid,.ap-grid--3{grid-template-columns:1fr;gap:11px}.ap-card{padding:18px}.ap-card:after{transform:scaleX(.8)}.ap-tool-panel,.ap-precedent{padding:18px 14px}.ap-steps>li{grid-template-columns:36px minmax(0,1fr);gap:11px;padding:14px}.ap-steps>li:before{width:36px;height:36px}.ap-cta-actions .ap-btn{width:100%}.ap-back-top{right:12px;bottom:12px}.ap-footer-grid{display:grid;gap:15px}.ap-tools{gap:6px}.ap-tool{font-size:.74rem;padding:9px 10px}}
+@media(hover:none){.ap-card:hover,.ap-steps>li:hover,.ap-btn:hover,.ap-hero-panel:hover,.ap-tool:hover,.ap-source-list a:hover{transform:none}.ap-card:hover h3,.ap-section>h2:hover{scale:1}.ap-card:active,.ap-btn:active,.ap-tool:active{transform:scale(.985)}.ap-card:after{transform:scaleX(.8)}}
+@media(prefers-reduced-motion:reduce){html:has(.sba-article-page){scroll-behavior:auto}.sba-article-page *,.sba-article-page *:before,.sba-article-page *:after{animation:none!important;transition:none!important;translate:none!important;scale:none!important;rotate:none!important}.ap-motion-enter{opacity:1!important}.ap-card:hover,.ap-btn:hover{transform:none}}
+@media print{.sba-article-page{background:white;color:#000;font-size:11pt}.ap-header,.ap-sidebar,.ap-mobile-toc,.ap-tools,.ap-hero-panel,.ap-cta,.ap-back-top,.ap-footer-links,.ap-check-actions{display:none!important}.ap-shell{width:100%}.ap-hero,.ap-dark,.ap-dark .ap-card{background:white!important;color:#000!important;border-color:#aaa!important}.ap-hero h1,.ap-hero h1 span,.ap-dark :is(h2,h3,p,blockquote,figcaption,.ap-kicker,.ap-case,.ap-metric){color:#000!important}.ap-deck,.ap-byline,.ap-breadcrumb{color:#333!important}.ap-layout{display:block;padding:12px 0}.ap-section,.ap-card,.ap-summary{box-shadow:none;border-color:#aaa;break-inside:auto}.ap-card,.ap-precedent,.ap-details,.ap-steps>li{break-inside:avoid}.ap-motion-enter{animation:none!important;opacity:1!important;translate:none!important;scale:none!important}.ap-details:not([open])>.ap-answer{display:block}.ap-hero-grid{display:block;padding:10px 0}.ap-section{padding:15px 0}.ap-section>h2{font-size:18pt}.ap-hero h1{font-size:25pt}.ap-tool-panel{background:#fff}}
+/* Do not animate an entire long section: reveal its heading and children individually. */
+.ap-motion-section.ap-motion-enter{animation:none}.ap-motion-section.ap-motion-enter:after{animation:ap-line-in .9s var(--ap-ease) both}.ap-emblem{display:grid;place-items:center}.ap-emblem svg{width:28px;height:28px}
+@media (prefers-reduced-motion:reduce){.ap-motion-section.ap-motion-enter:after{animation:none}}
 </file>
 
 <file path="src/images/novaslogos/ATUAL/favicon/favicon.svg">
@@ -12796,535 +12987,6 @@ const perguntas = [
 </html>
 </file>
 
-<file path="direitomedico/bonificacao_para_prova_de_residencia_medica/index.html">
-<!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Título estratégico com palavra-chave exata e semântica -->
-    <title>Bônus de 10% na Residência Médica: Mais Médicos, Direito Adquirido e MFC | SBA Advogados</title>
-    <link rel="canonical" href="https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/" />
-    <!-- Meta Description otimizada para CTR com call-to-action -->
-    <meta name="description" content="Entenda o bônus de 10% na residência médica após a Lei 15.233/2025: direito adquirido no Mais Médicos, regras da MFC e Portaria MEC 446/2026." />
-    <meta name="keywords" content="bônus residência médica, Mais Médicos, direito ao bônus, prova de residência, SBA Advogados, pontuação adicional, advogado para médicos, residência médica 10%, direito médico, suporte jurídico para médicos" />
-    <meta name="author" content="Souza Barros Araújo Advogados Associados" />
-    <meta name="theme-color" content="#000000" />
-    <meta name="robots" content="index, follow" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <!-- Open Graph para Facebook e WhatsApp -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Bônus de 10% na Residência Médica: Mais Médicos, Direito Adquirido e MFC" />
-    <meta property="og:description" content="Entenda o bônus de 10% na residência médica após a Lei 15.233/2025: direito adquirido no Mais Médicos, regras da MFC e Portaria MEC 446/2026." />
-    <meta property="og:url" content="https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/" />
-    <meta property="og:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" />
-    <meta property="og:site_name" content="SBA Advogados Associados" />
-    <!-- Twitter Card otimizado -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Bônus de 10% na Residência Médica: Mais Médicos, Direito Adquirido e MFC" />
-    <meta name="twitter:description" content="Entenda o bônus de 10% na residência médica após a Lei 15.233/2025: direito adquirido no Mais Médicos, regras da MFC e Portaria MEC 446/2026." />
-    <meta name="twitter:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" />
-    <!-- Ícone e identidade visual -->
-    <link rel="icon" href="https://souzabarrosaraujo.adv.br/src/images/favicon/favicon-32x32.png" type="image/png" sizes="32x32" />
-    <!-- Preload das fontes e estilos críticos para performance -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet" />
-    <!-- Estilos e bibliotecas -->
-    <link rel="stylesheet" href="https://souzabarrosaraujo.adv.br/src/css/style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    
-    <!-- Scripts deferidos para não bloquear carregamento -->
-    <script src="https://souzabarrosaraujo.adv.br/src/js/head.js" defer></script>
-    <script src="https://souzabarrosaraujo.adv.br/src/js/script.js" defer></script>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16995797158">
-</script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'AW-16995797158');
-</script>
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    document.querySelectorAll('a[href*="wa.me"], a[href*="web.whatsapp.com"], a[href*="api.whatsapp.com"]').forEach(function (el) {
-      el.addEventListener('click', function () {
-        gtag('event', 'conversion', {
-          'send_to': 'AW-16995797158/w-4NCO3QpM8aEKaRnag_',
-          'value': 1.0,
-          'currency': 'BRL'
-        });
-      });
-    });
-  });
-</script>
-
-  <script src="/src/js/sba-medicao.js" defer></script>
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Bônus de 10% na Residência Médica: Mais Médicos, Direito Adquirido e MFC",
-  "description": "Entenda o bônus de 10% na residência médica após a Lei 15.233/2025: direito adquirido no Mais Médicos, regras da MFC e Portaria MEC 446/2026.",
-  "url": "https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/",
-  "inLanguage": "pt-BR",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "SBA Advogados",
-    "url": "https://souzabarrosaraujo.adv.br/"
-  },
-  "about": {
-    "@type": "Thing",
-    "name": "Bônus de 10% na residência médica"
-  },
-  "dateModified": "2026-12-14"
-}
-    </script>
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Bônus de 10% na residência médica",
-  "serviceType": "Direito Médico",
-  "provider": {
-    "@type": "LegalService",
-    "name": "Souza Barros Araújo Advogados Associados",
-    "url": "https://souzabarrosaraujo.adv.br/"
-  },
-  "areaServed": {
-    "@type": "Country",
-    "name": "Brasil"
-  },
-  "url": "https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/"
-}
-    </script>
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Início",
-      "item": "https://souzabarrosaraujo.adv.br/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Direito Médico",
-      "item": "https://souzabarrosaraujo.adv.br/direitomedico/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Bônus de 10% na residência médica",
-      "item": "https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/"
-    }
-  ]
-}
-    </script>
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "O Mais Médicos ainda dá direito ao bônus de 10%?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A partir de 08/10/2025, a participação no PMMB não é fundamento autônomo pela regra atual. Quem preenchia integralmente os requisitos anteriores pode discutir direito adquirido, mas o resultado depende das circunstâncias e do entendimento judicial."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Completei um ano antes de 8 de outubro de 2025. Tenho direito adquirido?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Há fundamento para discutir a tese se todos os requisitos materiais estavam cumpridos, não apenas o tempo de participação. A data do edital, o enquadramento no antigo art. 22 e eventual uso anterior são relevantes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Entrei antes da nova lei, mas completei um ano depois. E agora?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O ingresso anterior, isoladamente, não assegura direito adquirido. Se requisitos ainda faltavam quando a lei entrou em vigor, em regra havia expectativa de direito."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "O edital foi publicado antes da Portaria MEC nº 446/2026. O que muda?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O art. 8º preserva as regras dos processos já iniciados na publicação da Portaria, observados os direitos definitivamente constituídos. Isso não restabelece automaticamente a regra legal revogada em outubro de 2025."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Quem concluiu residência em MFC pode usar o bônus?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sim, pela regra atual, se concluído integralmente PRMFC credenciado pela CNRM e atendidas as condições e a comprovação exigidas no edital."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Posso usar o bônus mais de uma vez?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pela Portaria MEC nº 446/2026, o usufruto é único e se caracteriza pela matrícula após concluir MFC, ressalvado o ingresso em ano adicional de MFC. Situações do regime anterior precisam de análise própria."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "O bônus incide sobre todas as fases?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O art. 22-E prevê 10% em cada fase ou fase única. A Portaria determina incidência na nota final de cada fase, sem ultrapassar a nota máxima prevista no edital."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "O PROVAB e O Brasil Conta Comigo ainda valem?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "As regras históricas tinham prazos de utilização. Na regulamentação atual, a participação nesses programas não gera, por si só, direito ao bônus em futuras seleções. Direitos já reconhecidos ou situações litigiosas exigem exame individual."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Meu nome não está na lista do MEC. O que fazer?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Confira os documentos exigidos pelo edital e o motivo da negativa. A ausência de nome não comprova, por si só, o direito nem impede a análise de eventual recurso."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Como calcular a bonificação?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Uma nota de 80, multiplicada por 1,10, chega a 88. O exemplo pressupõe nota máxima de 100 e elegibilidade. O cálculo concreto segue o edital."
-      }
-    }
-  ]
-}
-    </script>
-    <link rel="stylesheet" href="/src/css/landingpremium.css?v=1.5" />
-  </head>
-
-  <body class="bg-black text-white font-inter sba-landing sba-premium">
-<div id="scrollProgress" aria-hidden="true"></div>
-<nav aria-label="breadcrumb" class="max-w-screen-xl mx-auto px-4 pt-4 text-sm text-gray-400"><ol class="flex flex-wrap items-center gap-2"><li><a href="/" class="hover:text-yellow-400">Início</a></li><li aria-hidden="true">›</li><li><a href="/direitomedico/" class="hover:text-yellow-400">Direito Médico</a></li><li aria-hidden="true">›</li><li aria-current="page" class="text-gray-200">Bônus 10% Mais Médicos</li></ol></nav>
-
-    <!-- BARRA NAV INICIAL RESPONSIVA -->
-    <header class="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-black/60 border-b border-[#C7A248]/20 shadow-lg transition-all duration-500">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-4 flex items-center justify-between">
-          
-          <!-- LOGO -->
-          <a href="/" class="flex items-center gap-2">
-          <img src="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" 
-              alt="Logo SBA Advogados" 
-              class="h-10 w-auto drop-shadow-xl">
-          </a>
-
-          <!-- BOTÃO MOBILE -->
-          <button id="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="mobile-menu" aria-expanded="false"
-                  class="md:hidden text-[#C7A248] text-3xl focus:outline-none focus:ring-2 focus:ring-[#C7A248]">
-          <i class="fas fa-bars"></i>
-          </button>
-
-          <!-- MENU DESKTOP -->
-          <nav class="hidden md:flex items-center gap-6 text-sm font-medium tracking-wide">
-          <a href="#home" class="text-gray-300 hover:text-[#C7A248] transition">Início</a>
-          <a href="#sobre" class="text-gray-300 hover:text-[#C7A248] transition">Sobre</a>
-          <a href="#advogado" class="text-gray-300 hover:text-[#C7A248] transition">Equipe</a>
-          <a href="#cta" class="text-gray-300 hover:text-[#C7A248] transition">Contato</a>
-          <a href="#perguntas-frequentes" class="text-gray-300 hover:text-[#C7A248] transition">Perguntas Frequentes</a>
-          <a href="https://souzabarrosaraujo.adv.br/" class="text-gray-300 hover:text-[#C7A248] transition">Escritório SBA</a>
-          </nav>
-
-          <!-- BOTÃO WHATSAPP DESKTOP -->
-          <a href="https://wa.me/5591986344794?text=Olá,%20gostaria%20de%20informações%20sobre%20o%20bônus%20de%2010%25%20na%20residência%20médica."
-          class="hidden sm:inline-flex items-center gap-2 bg-[#C7A248] text-black font-semibold px-4 py-2 rounded-full text-sm shadow-md hover:bg-yellow-500 transition">
-          <i class="fab fa-whatsapp"></i> Atendimento
-          </a>
-      </div>
-      <!-- MENU MOBILE (EXPANDÍVEL) -->
-      <div id="mobile-menu" class="md:hidden hidden px-6 pb-6 space-y-4 bg-neutral-900 border-t border-[#C7A248]/20">
-          <a href="#home" class="block text-gray-300 hover:text-[#C7A248]">Início</a>
-          <a href="#sobre" class="block text-gray-300 hover:text-[#C7A248]">Sobre</a>
-          <a href="#advogado" class="block text-gray-300 hover:text-[#C7A248]">Equipe</a>
-          <a href="#cta" class="block text-gray-300 hover:text-[#C7A248]">Contato</a>
-          <a href="#perguntas-frequentes" class="block text-gray-300 hover:text-[#C7A248]">Perguntas Frequentes</a>
-          <a href="https://souzabarrosaraujo.adv.br/" class="block text-gray-300 hover:text-[#C7A248]">Escritório SBA</a>
-          
-          <!-- BOTÃO WHATSAPP MOBILE -->
-          <div class="pt-4">
-          <a href="https://wa.me/5591986344794?text=Olá,%20gostaria%20de%20informações%20sobre%20o%20bônus%20de%2010%25%20na%20residência%20médica."
-              class="w-full inline-flex justify-center items-center gap-2 bg-[#C7A248] text-black font-semibold px-4 py-2 rounded-full text-sm shadow-md hover:bg-yellow-500 transition">
-              <i class="fab fa-whatsapp"></i> Atendimento
-          </a>
-          </div>
-      </div>
-    </header>
-
-<section id="home" class="sba-section--dark relative bg-black overflow-hidden"><div style="background-image: url('https://souzabarrosaraujo.adv.br/src/images/office/imagem_mesa_estante.webp');" class="absolute inset-0" aria-hidden="true"></div><div class="absolute inset-0" aria-hidden="true"></div><div class="relative z-10 max-w-4xl mx-auto text-center"><img src="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" alt="Logo SBA Advogados" class="w-52 mx-auto mb-6"><p class="sba-kicker tracking-[0.2em]">Direito Médico · Guia atualizado em 14/12/2026</p><h1>Bônus de 10% na residência médica: <span>o que mudou para o Mais Médicos?</span></h1><p class="sba-hero-lead">A Lei nº 15.233/2025 revogou a regra anterior. Entenda quando é possível discutir o direito adquirido e quem pode utilizar a bonificação pela regra atual de Medicina de Família e Comunidade.</p><div class="sba-hero-actions"><a href="#marco-legal" class="sba-button--primary bg-[#C7A248]"><i class="fas fa-calendar-check" aria-hidden="true"></i> Entender as novas regras</a><a class="sba-button--primary bg-[#C7A248]" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20esclarecer%20d%C3%BAvidas%20sobre%20a%20bonifica%C3%A7%C3%A3o%20de%2010%25%20na%20resid%C3%AAncia%20m%C3%A9dica."><i class="fab fa-whatsapp" aria-hidden="true"></i> Falar com um advogado</a></div><p class="sba-hero-note">Atuação nacional · Atendimento digital · Conteúdo informativo</p></div></section><nav aria-label="Neste guia"><div class="sba-inner"><p class="sba-kicker">Neste guia</p><ol><li><a href="#sobre">Em resumo</a></li><li><a href="#marco-legal">Marco legal</a></li><li><a href="#direito-adquirido">Direito adquirido</a></li><li><a href="#mfc">Residência em MFC</a></li><li><a href="#outros-programas">PROVAB e outros programas</a></li><li><a href="#jurisprudencia">Jurisprudência</a></li><li><a href="#negativa">Negativa e recursos</a></li><li><a href="#documentos">Documentos</a></li><li><a href="#perguntas-frequentes">FAQ</a></li></ol></div></nav>
-<section id="sobre" class="sba-editorial-section sba-section--light"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">O bônus de 10% ainda existe?</h2><p>Sim, mas a origem jurídica do benefício mudou. A data em que os requisitos foram preenchidos e a data do edital são essenciais.</p></div><div class="sba-editorial-grid sba-cols-3"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-landmark"></i></span><p class="sba-kicker">Regime anterior</p><h3>Mais Médicos e PROVAB</h3><p>O antigo art. 22, § 2º, disciplinava ações de aperfeiçoamento na atenção básica. Sua extensão ao PMMB foi objeto de decisões divergentes.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-scale-balanced"></i></span><p class="sba-kicker">Transição</p><h3>Direito adquirido</h3><p>Quem completou os requisitos até 07/10/2025 pode discutir a preservação de uma situação já constituída. A análise não se limita ao tempo de participação.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span><p class="sba-kicker">Regra atual</p><h3>Residência em MFC</h3><p>O art. 22-E prevê 10% para a conclusão integral de residência em Medicina de Família e Comunidade credenciada pela CNRM.</p></article></div></div></section>
-
-<section id="marco-legal" class="sba-editorial-section sba-section--dark"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">A mudança da legislação</h2><p>Três atos normativos definem a transição entre as regras.</p></div><div class="sba-timeline"><div class="sba-editorial-grid sba-cols-3"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-file-contract"></i></span><p class="sba-kicker">08/10/2025 · Vigência</p><h3>Lei nº 15.233/2025</h3><p>Publicada em 8 de outubro, revogou os §§ 2º a 4º do art. 22 e inseriu os arts. 22-D, 22-E e 22-F na Lei nº 12.871/2013.</p><a class="sba-source-link" href="https://www2.camara.leg.br/legin/fed/lei/2025/lei-15233-7-outubro-2025-798103-publicacaooriginal-176649-pl.html" target="_blank" rel="noopener noreferrer">Ler arts. 21, 26 e 27 <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-scroll"></i></span><p class="sba-kicker">20/05/2026 · Vigência</p><h3>Portaria MEC nº 446</h3><p>Regulamentou o bônus da MFC, a comprovação, o uso e os limites administrativos. Preserva processos já iniciados nos termos do art. 8º.</p><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/11313" target="_blank" rel="noopener noreferrer">Consultar a Portaria <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-calendar-check"></i></span><p class="sba-kicker">29/09/2026 · Publicação</p><h3>Resolução CNRM nº 6</h3><p>Atualizou o art. 21 da Resolução CNRM nº 17/2022, vinculando a bonificação à previsão legal e à regulamentação do MEC.</p><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/2263" target="_blank" rel="noopener noreferrer">Consultar norma consolidada <span aria-hidden="true">↗</span></a></article></div></div><div class="sba-compare-marker"><span>Marco da revogação</span><strong>08 de outubro de 2025</strong></div><div class="sba-editorial-grid sba-cols-2"><article class="sba-card sba-period-card"><span class="sba-icon" aria-hidden="true"><i class="fas fa-history"></i></span><p class="sba-kicker">Até 07/10/2025</p><h3>Regime anterior</h3><div class="sba-metric">+10%</div><ul class="sba-checklist"><li>Art. 22, § 2º, da Lei nº 12.871/2013.</li><li>Cumprimento integral das ações elegíveis, realizadas em um ano.</li><li>Extensão ao PMMB discutida na Justiça.</li></ul><a class="sba-source-link" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12871.htm" target="_blank" rel="noopener noreferrer">Consultar a lei anterior <span aria-hidden="true">↗</span></a></article><article class="sba-card sba-period-card"><span class="sba-icon" aria-hidden="true"><i class="fas fa-file-contract"></i></span><p class="sba-kicker">Desde 08/10/2025</p><h3>Novo regime</h3><div class="sba-metric">+10%</div><ul class="sba-checklist"><li>Art. 22-E: conclusão da residência em MFC.</li><li>Participação no PMMB, isoladamente, não é fundamento autônomo para o bônus.</li><li>Regras operacionais definidas pelo MEC em 2026.</li></ul><a class="sba-source-link" href="https://www2.camara.leg.br/legin/fed/lei/2025/lei-15233-7-outubro-2025-798103-publicacaooriginal-176649-pl.html" target="_blank" rel="noopener noreferrer">Consultar a nova lei <span aria-hidden="true">↗</span></a></article></div><div class="sba-disclosure-list"><details class="sba-disclosure"><summary>O que tratam os arts. 22-D, 22-E e 22-F?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><div><p><strong>22-D:</strong> institui o Projeto Mais Médicos Especialistas para reduzir a espera na atenção especializada do SUS. A participação no projeto não equivale à conclusão de residência em MFC.</p><p><strong>22-E:</strong> prevê a pontuação adicional de 10% em todas as fases ou na fase única para quem concluiu residência em MFC credenciada, observada a matriz de competência.</p><p><strong>22-F:</strong> atribui ao MEC a regulamentação do uso das bonificações de programas e ações governamentais.</p></div></details><details class="sba-disclosure"><summary>Qual é a posição administrativa do MEC e do MS?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><div><p>Em resposta publicada pelo Estratégia MED em 2025, as pastas indicaram que os programas anteriores não fundamentariam a bonificação pela nova lei. A Portaria MEC nº 446/2026 formalizou critérios restritivos, inclusive quanto à participação pretérita em programas de provimento.</p><a class="sba-source-link" href="https://med.estrategia.com/portal/noticias/mais-medicos-bonificacao-na-residencia-medica/" target="_blank" rel="noopener noreferrer">Consultar a reportagem <span aria-hidden="true">↗</span></a><p>A reportagem também relata resposta da Coordenação-Geral de Residências em Saúde (SESu/MEC) via LAI, reforçando a conclusão integral do PRMFC como condição do benefício atual. Não foi consultada a íntegra do expediente; a referência normativa é a Portaria do MEC.</p></div></details></div></div></section>
-
-<section id="direito-adquirido" class="sba-editorial-section sba-section--light"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">Direito adquirido: qual é o seu cenário?</h2><p>A revogação não elimina direitos efetivamente constituídos. O ponto controvertido é saber se a bonificação já havia sido incorporada ao patrimônio jurídico do candidato.</p></div><div class="sba-editorial-grid sba-cols-3"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-calendar-check"></i></span><p class="sba-kicker">Cenário 01</p><h3>Requisitos completos antes da lei</h3><p>Se as ações exigidas já haviam sido cumpridas até <strong>07/10/2025</strong>, há fundamento para discutir direito adquirido. Edital anterior à revogação, reconhecimento administrativo ou decisão judicial podem alterar a análise.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-file-lines"></i></span><p class="sba-kicker">Cenário 02</p><h3>Edital posterior à revogação</h3><p>Mesmo com atuação anterior, a administração tende a aplicar a lei vigente no edital. A Portaria nº 446, art. 4º, § 2º, rejeita a participação passada, por si só, como direito adquirido a seleções futuras.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-hourglass-half"></i></span><p class="sba-kicker">Cenário 03</p><h3>Requisitos completados depois</h3><p>Se faltavam requisitos materiais em 08/10/2025, a mera adesão anterior tende a configurar expectativa de direito. A regra revogada não se aplica automaticamente.</p></article></div><div class="sba-legal-note"><h3>Proteção constitucional × aplicação aos certames futuros</h3><p>O art. 5º, XXXVI, da Constituição e o art. 6º da LINDB protegem o direito adquirido, o ato jurídico perfeito e a coisa julgada. Isso não significa que todo participante tenha adquirido a bonificação. Devem ser avaliados o enquadramento nas ações do antigo art. 22, a conclusão, o edital, eventual utilização anterior e as decisões aplicáveis.</p><a class="sba-source-link" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm" target="_blank" rel="noopener noreferrer">Consultar o art. 6º da LINDB <span aria-hidden="true">↗</span></a></div><aside class="sba-inline-cta"><div><h3>Completou os requisitos antes de outubro de 2025?</h3><p>A análise das datas, dos documentos e do edital permite identificar os fundamentos e os riscos de eventual pedido.</p></div><a class="sba-button--primary bg-[#C7A248]" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20participei%20do%20Mais%20M%C3%A9dicos%20e%20gostaria%20de%20analisar%20o%20direito%20adquirido%20%C3%A0%20bonifica%C3%A7%C3%A3o%20ap%C3%B3s%20a%20Lei%2015.233/2025."><i class="fab fa-whatsapp" aria-hidden="true"></i> Conversar com um advogado</a></aside></div></section>
-
-<section id="mfc" class="sba-editorial-section sba-section--dark"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">A regra atual: residência em Medicina de Família e Comunidade</h2><p>O art. 22-E e a Portaria MEC nº 446/2026 estabelecem o novo regime de bonificação.</p></div><div class="sba-editorial-grid sba-cols-3"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span><p class="sba-kicker">Elegibilidade</p><h3>Conclusão integral</h3><div class="sba-metric">10%</div><p>Programa de Residência Médica em MFC, normalmente de dois anos, credenciado pela CNRM. Especialização em atenção básica não equivale automaticamente à residência.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-file-certificate"></i></span><p class="sba-kicker">Comprovação</p><h3>Certificado ou declaração</h3><p>Documento oficial que comprove a conclusão integral até a data exigida no edital. Confira a homologação dos requisitos e os prazos de recurso.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-check-double"></i></span><p class="sba-kicker">Utilização</p><h3>Uma única vez</h3><p>Pela Portaria, a matrícula em outro PRM após concluir MFC caracteriza o usufruto, ressalvado o ingresso em ano adicional de MFC (art. 3º, § 3º). O bônus não se renova a cada matrícula.</p></article></div><div class="sba-editorial-grid sba-cols-2 sba-equal-grid"><article class="sba-card sba-score-card"><p class="sba-kicker">Exemplo ilustrativo · Escala de 0 a 100</p><h3>Como os 10% entram na nota?</h3><div class="sba-score-row"><span>Nota original</span><strong>80</strong></div><div class="sba-score-track" aria-hidden="true"><span style="--score:80%"></span></div><div class="sba-score-row"><span>Nota com bônus</span><strong>88</strong></div><div class="sba-score-track sba-score-gold" aria-hidden="true"><span style="--score:88%"></span></div><p>80 × 1,10 = 88. O resultado não pode superar a nota máxima do edital. A Portaria prevê incidência sobre a nota final de cada fase ou da fase única.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-list-check"></i></span><p class="sba-kicker">Art. 2º, § 4º</p><h3>Onde pode ser utilizado?</h3><ul class="sba-checklist"><li>Especialidades de acesso direto</li><li>Especialidades com pré-requisito</li><li>Áreas de atuação</li><li>Anos adicionais</li></ul><p>Respeitadas as condições do edital e as regras de utilização.</p><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/11313" target="_blank" rel="noopener noreferrer">Ler arts. 2º a 6º <span aria-hidden="true">↗</span></a></article></div></div></section>
-
-<section id="outros-programas" class="sba-editorial-section sba-section--light"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">E os programas anteriores?</h2><p>A mudança não afeta todos os programas da mesma forma. É preciso distinguir o fundamento e a validade de cada benefício.</p></div><div class="sba-editorial-grid sba-cols-3"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-calendar-days"></i></span><p class="sba-kicker">PROVAB · Regra histórica</p><h3>Prazo de utilização</h3><p>A Resolução CNRM nº 35/2018 previa requerimento em até cinco anos da conclusão do PROVAB ou até março de 2023, o que ocorresse primeiro. A regra ordinária se encerrou; situações litigiosas ou já reconhecidas exigem análise.</p><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/6554" target="_blank" rel="noopener noreferrer">Consultar Resolução nº 2/2015 consolidada <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-notes-medical"></i></span><p class="sba-kicker">O Brasil Conta Comigo · 2020</p><h3>Certificados por dois anos</h3><p>A ação de enfrentamento à COVID-19 previa bônus temporário, por dois anos da emissão do certificado, para participantes elegíveis, nos limites do edital. A Portaria GM/MS nº 1.142/2022 revogou atos da ação. Não é benefício geral vigente.</p><a class="sba-source-link" href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2022/prt1142_26_05_2022.html" target="_blank" rel="noopener noreferrer">Consultar a revogação <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-stethoscope"></i></span><p class="sba-kicker">Mais Médicos Especialistas</p><h3>Novo projeto, finalidade distinta</h3><p>O art. 22-D trata do provimento de especialistas na atenção especializada. Não institui bônus autônomo de residência para seus participantes.</p><a class="sba-source-link" href="https://www2.camara.leg.br/legin/fed/lei/2025/lei-15233-7-outubro-2025-798103-publicacaooriginal-176649-pl.html" target="_blank" rel="noopener noreferrer">Consultar art. 22-D <span aria-hidden="true">↗</span></a></article></div></div></section>
-
-<section id="jurisprudencia" class="sba-editorial-section sba-section--dark"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">O que a Justiça tem decidido</h2><p>Precedentes devem ser lidos à luz da data do edital, dos fatos e da legislação aplicável. Não são resultados do escritório nem garantia de êxito.</p></div><div class="sba-editorial-grid sba-cols-2"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-landmark"></i></span><p class="sba-kicker">TRF4 · 04/01/2023</p><h3>Liminar favorável no regime anterior</h3><p>O tribunal noticiou decisão provisória em favor de candidata vinculada ao Mais Médicos, considerando a probabilidade do direito sob a legislação então vigente.</p><a class="sba-source-link" href="https://www.trf4.jus.br/trf4/controlador.php?acao=noticia_visualizar&id_noticia=26606" target="_blank" rel="noopener noreferrer">Notícia oficial do tribunal <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-scale-balanced"></i></span><p class="sba-kicker">TRF5 · 01/07/2026</p><h3>Edital anterior à revogação</h3><p>Na Apelação/Remessa Necessária nº 0003403-41.2025.4.05.8304, o entendimento reproduzido em decisão posterior reconheceu a proteção de requisitos já implementados em seleção anterior à revogação.</p><a class="sba-source-link" href="https://sisjud.com.br/explora/acordao-trf5-poder-judiciario-tribunal-regional-federal-da-5-regiao-2-3049932" target="_blank" rel="noopener noreferrer">Consultar reprodução do julgado <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-gavel"></i></span><p class="sba-kicker">TRF4 · 18/03/2026</p><h3>Entendimento restritivo</h3><p>No AI nº 5003068-10.2026.4.04.0000, a 3ª Turma afastou a extensão automática do antigo bônus ao PMMB e a equiparação da especialização em atenção básica à residência em MFC.</p><a class="sba-source-link" href="https://www.trf4.jus.br/trf4/boletimjuridico/arquivos/bol270.pdf#page=14" target="_blank" rel="noopener noreferrer">Boletim Jurídico nº 270 <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-file-lines"></i></span><p class="sba-kicker">Controvérsia atual</p><h3>Editais posteriores à lei</h3><p>Há decisões que adotam a data de publicação do edital como marco e rejeitam o direito adquirido a certames futuros. A tese baseada no cumprimento prévio dos requisitos não é pacífica.</p><a class="sba-source-link" href="https://www.legjur.com/jurisprudencia/847.6331.0502.8698/trf4-direito-administrativo-apelacao-em-mandado-de" target="_blank" rel="noopener noreferrer">Consultar ementa em base secundária <span aria-hidden="true">↗</span></a></article></div></div></section>
-
-<section id="negativa" class="sba-editorial-section sba-section--light"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">Recebeu uma negativa?</h2><p>Antes de escolher a medida jurídica, é preciso identificar o fundamento do indeferimento e o prazo disponível.</p></div><div class="sba-editorial-grid sba-cols-3"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-file-lines"></i></span><p class="sba-kicker">01</p><h3>Conferir o edital</h3><p>Data de publicação, regras de transição, prazo de comprovação, cálculo e recurso.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-folder-open"></i></span><p class="sba-kicker">02</p><h3>Reunir a prova</h3><p>Documentos de ingresso, conclusão, atividades e eventual reconhecimento anterior do benefício.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-scale-balanced"></i></span><p class="sba-kicker">03</p><h3>Avaliar a medida</h3><p>Recurso administrativo e, se cabível, ação judicial ou mandado de segurança, observados seus requisitos e prazos.</p></article></div><aside class="sba-inline-cta"><div><h3>A regra aplicável depende do seu histórico</h3><p>O atendimento pode esclarecer o enquadramento jurídico sem promessa de resultado.</p></div><a class="sba-button--primary bg-[#C7A248]" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20tive%20d%C3%BAvidas%20ou%20negativa%20na%20bonifica%C3%A7%C3%A3o%20de%20resid%C3%AAncia%20e%20gostaria%20de%20avaliar%20o%20edital."><i class="fab fa-whatsapp" aria-hidden="true"></i> Conversar com um advogado</a></aside></div></section>
-<section id="documentos" class="sba-section--dark relative py-32 px-6 md:px-12 lg:px-32 bg-gradient-to-br from-neutral-950 via-black to-gray-900 text-white overflow-hidden">
-      <div class="absolute -top-28 -left-28 w-[400px] h-[400px] bg-[#C7A248]/10 rounded-full blur-3xl animate-pulse pointer-events-none"></div>
-      <div class="absolute bottom-0 right-0 w-80 h-80 bg-[#C7A248]/5 rounded-full blur-2xl animate-fade-in pointer-events-none"></div>
-
-      <div class="text-center mb-20">
-        <h2 class="text-4xl md:text-5xl font-playfair font-semibold text-transparent bg-clip-text bg-gradient-to-br from-[#E6C372] via-[#C7A248] to-[#9D8230] gradient-text-glow uppercase tracking-wider mb-6 drop-shadow-xl">
-          Documentos Necessários
-        </h2>
-        <p class="text-lg text-gray-400 max-w-2xl mx-auto leading-relaxed">
-          Documentos para examinar a regra aplicável, o cumprimento dos requisitos e o edital.
-        </p>
-      </div>
-
-      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8 max-w-6xl mx-auto text-base md:text-lg">
-        <div class="flex flex-col items-center text-center bg-gradient-to-br from-[#1a1a1a] to-[#111111] border border-[#C7A248]/20 rounded-2xl p-6 shadow-lg hover:shadow-yellow-500/20 transition-transform duration-500 hover:scale-[1.04]">
-          <i class="fas fa-id-card text-[#C7A248] text-3xl mb-4"></i>
-          <p class="text-gray-200">Documento de Identidade com CPF</p>
-        </div>
-        <div class="flex flex-col items-center text-center bg-gradient-to-br from-[#1a1a1a] to-[#111111] border border-[#C7A248]/20 rounded-2xl p-6 shadow-lg hover:shadow-yellow-500/20 transition-transform duration-500 hover:scale-[1.04]">
-          <i class="fas fa-home text-[#C7A248] text-3xl mb-4"></i>
-          <p class="text-gray-200">Edital e eventuais retificações</p>
-        </div>
-        <div class="flex flex-col items-center text-center bg-gradient-to-br from-[#1a1a1a] to-[#111111] border border-[#C7A248]/20 rounded-2xl p-6 shadow-lg hover:shadow-yellow-500/20 transition-transform duration-500 hover:scale-[1.04]">
-          <i class="fas fa-stethoscope text-[#C7A248] text-3xl mb-4"></i>
-          <p class="text-gray-200">Certificado ou declaração do programa (PMMB, PROVAB ou MFC)</p>
-        </div>
-        <div class="flex flex-col items-center text-center bg-gradient-to-br from-[#1a1a1a] to-[#111111] border border-[#C7A248]/20 rounded-2xl p-6 shadow-lg hover:shadow-yellow-500/20 transition-transform duration-500 hover:scale-[1.04]">
-          <i class="fas fa-calendar-check text-[#C7A248] text-3xl mb-4"></i>
-          <p class="text-gray-200">Declaração de datas e cumprimento integral das atividades</p>
-        </div>
-        <div class="flex flex-col items-center text-center bg-gradient-to-br from-[#1a1a1a] to-[#111111] border border-[#C7A248]/20 rounded-2xl p-6 shadow-lg hover:shadow-yellow-500/20 transition-transform duration-500 hover:scale-[1.04]">
-          <i class="fas fa-file-alt text-[#C7A248] text-3xl mb-4"></i>
-          <p class="text-gray-200">Ficha do Programa ou Termo de Adesão</p>
-        </div>
-        <div class="flex flex-col items-center text-center bg-gradient-to-br from-[#1a1a1a] to-[#111111] border border-[#C7A248]/20 rounded-2xl p-6 shadow-lg hover:shadow-yellow-500/20 transition-transform duration-500 hover:scale-[1.04]">
-          <i class="fas fa-file-signature text-[#C7A248] text-3xl mb-4"></i>
-          <p class="text-gray-200">Pedido de bônus, negativa ou decisão anterior</p>
-        </div>
-      </div>
-      <!-- CTA FINAL DA SEÇÃO: Documentos Necessários -->
-      <div class="mt-12 text-center">
-        <p class="text-lg text-gray-400 mb-6 max-w-2xl mx-auto leading-relaxed italic">
-          Não envie documentos pessoais antes de receber orientação sobre o canal adequado de atendimento.
-        </p>
-        <a href="https://wa.me/5591986344794?text=Olá,%20estou%20com%20os%20documentos%20do%20Mais%20Médicos%20e%20quero%20avaliar%20meu%20direito%20à%20bonificação"
-          class="inline-flex items-center gap-3 bg-[#C7A248] hover:bg-yellow-400 text-black font-semibold py-4 px-10 rounded-full shadow-xl hover:scale-105 transition-transform duration-300 text-lg">
-          <i class="fab fa-whatsapp text-xl"></i> Orientações sobre documentos
-        </a>
-      </div>
-      <!-- DIV FINAL COM FRASE -->
-      <div class="mt-16 text-center">
-        <p class="text-sm text-gray-500 italic">
-          “Sua documentação será analisada com total sigilo. Atendimento seguro, ético e digital.”
-        </p>
-      </div>
-    </section><section id="advogado" class="sba-section--dark py-28 px-6 md:px-12 lg:px-32 bg-gradient-to-br from-black via-neutral-900 to-gray-950 text-white overflow-hidden">
-        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-start">
-
-            <!-- COLUNA DA IMAGEM + CTA -->
-            <div class="relative flex flex-col items-center md:items-end justify-start space-y-8">
-                <!-- Glow Background -->
-                <div class="absolute -inset-1 bg-gradient-to-br from-[#C7A248]/10 via-transparent to-transparent rounded-full blur-3xl opacity-50 pointer-events-none">
-                </div>
-                <!-- Imagem do especialista -->
-                <div class="relative w-full max-w-[420px] h-full max-h-[600px] rounded-3xl overflow-hidden shadow-2xl border border-[#C7A248]/30">
-                    <img src="https://souzabarrosaraujo.adv.br/src/images/team/perfil_mateus.jpeg" alt="Dr. Mateus Cerqueira Barros"
-                    class="w-full h-full object-cover object-top transition-transform duration-700 ease-in-out hover:scale-105 hover:rotate-[0.5deg] hover:brightness-110 hover:shadow-[#C7A248]/20"/>        
-                </div>
-
-                <!-- BOTÃO CTA -->
-                <a href="https://wa.me/5591986344794?text=Olá,%20quero%20falar%20sobre%20o%20bônus%20de%2010%25%20na%20prova%20de%20residência"
-                    class="inline-flex items-center gap-3 bg-[#C7A248] hover:bg-yellow-500 text-black font-semibold text-sm md:text-base py-3 px-6 md:px-8 rounded-full shadow-xl hover:scale-105 transition-transform duration-300">
-                    <i class="fas fa-user-md text-lg"></i> Falar com o escritório
-                </a>
-            </div>
-            <!-- COLUNA DO TEXTO -->
-            <div class="text-left">
-                <h2 class="text-4xl font-playfair font-semibold text-transparent bg-clip-text bg-gradient-to-br from-[#E6C372] via-[#C7A248] to-[#9D8230] gradient-text-glow uppercase tracking-wider mb-4 drop-shadow-md">
-                Quem conduz o atendimento
-                </h2>
-
-            <p class="text-gray-300 text-base leading-relaxed mb-4">
-                <span class="text-white font-semibold">Dr. Mateus Barros</span> é Sócio Fundador do <span class="text-white">Souza Barros Araújo Advogados</span> e atua na área do <span class="text-[#C7A248] font-semibold">Direito Médico</span>.
-            </p>
-
-            <!-- FOCO NO AUXÍLIO-MORADIA -->
-            <div class="mt-8 bg-[#111111] border-l-4 border-[#C7A248] pl-5 py-4 pr-4 rounded-lg shadow-inner">
-                <p class="text-sm text-gray-300 italic leading-relaxed">
-                <strong class="text-[#C7A248]">Atuação em Direito Médico</strong> — análise de editais, programas de provimento, requisitos de bonificação e relações com instituições formadoras.
-                </p>
-            </div>
-
-            <ul class="mt-8 space-y-2 text-sm text-gray-300 leading-relaxed list-disc pl-6">
-                <li><strong class="text-white">Representação estratégica</strong> de médicos e residentes em processos éticos, administrativos e judiciais</li>
-                <li><strong class="text-white">Apoio jurídico completo ao residente médico</strong> — contratos, instituições formadoras e relações com hospitais públicos e privados</li>
-                <li><strong class="text-white">Assessoria jurídica personalizada</strong> para clínicas, hospitais e profissionais da saúde — com foco em prevenção de riscos e segurança patrimonial</li>
-            </ul>
-
-            <p class="text-gray-400 text-sm italic mt-6">
-                Atendimento em todo o Brasil, com documentos e assinaturas por meio eletrônico.
-            </p>
-            </div>
-        </div>
-    </section>
-<section id="perguntas-frequentes" class="sba-editorial-section sba-section--light"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">Perguntas frequentes</h2><p>Respostas sobre a legislação vigente e a transição dos benefícios.</p></div><div class="sba-faq"><details><summary>O Mais Médicos ainda dá direito ao bônus de 10%?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>A partir de 08/10/2025, a participação no PMMB não é fundamento autônomo pela regra atual. Quem preenchia integralmente os requisitos anteriores pode discutir direito adquirido, mas o resultado depende das circunstâncias e do entendimento judicial.</p></details><details><summary>Completei um ano antes de 8 de outubro de 2025. Tenho direito adquirido?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>Há fundamento para discutir a tese se todos os requisitos materiais estavam cumpridos, não apenas o tempo de participação. A data do edital, o enquadramento no antigo art. 22 e eventual uso anterior são relevantes.</p></details><details><summary>Entrei antes da nova lei, mas completei um ano depois. E agora?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>O ingresso anterior, isoladamente, não assegura direito adquirido. Se requisitos ainda faltavam quando a lei entrou em vigor, em regra havia expectativa de direito.</p></details><details><summary>O edital foi publicado antes da Portaria MEC nº 446/2026. O que muda?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>O art. 8º preserva as regras dos processos já iniciados na publicação da Portaria, observados os direitos definitivamente constituídos. Isso não restabelece automaticamente a regra legal revogada em outubro de 2025.</p></details><details><summary>Quem concluiu residência em MFC pode usar o bônus?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>Sim, pela regra atual, se concluído integralmente PRMFC credenciado pela CNRM e atendidas as condições e a comprovação exigidas no edital.</p></details><details><summary>Posso usar o bônus mais de uma vez?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>Pela Portaria MEC nº 446/2026, o usufruto é único e se caracteriza pela matrícula após concluir MFC, ressalvado o ingresso em ano adicional de MFC. Situações do regime anterior precisam de análise própria.</p></details><details><summary>O bônus incide sobre todas as fases?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>O art. 22-E prevê 10% em cada fase ou fase única. A Portaria determina incidência na nota final de cada fase, sem ultrapassar a nota máxima prevista no edital.</p></details><details><summary>O PROVAB e O Brasil Conta Comigo ainda valem?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>As regras históricas tinham prazos de utilização. Na regulamentação atual, a participação nesses programas não gera, por si só, direito ao bônus em futuras seleções. Direitos já reconhecidos ou situações litigiosas exigem exame individual.</p></details><details><summary>Meu nome não está na lista do MEC. O que fazer?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>Confira os documentos exigidos pelo edital e o motivo da negativa. A ausência de nome não comprova, por si só, o direito nem impede a análise de eventual recurso.</p></details><details><summary>Como calcular a bonificação?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>Uma nota de 80, multiplicada por 1,10, chega a 88. O exemplo pressupõe nota máxima de 100 e elegibilidade. O cálculo concreto segue o edital.</p></details></div></div></section>
-<section id="leia-tambem" class="sba-section--dark py-24 px-6 md:px-12 lg:px-32 bg-gradient-to-br from-black via-neutral-950 to-black text-white">
-          <div class="max-w-6xl mx-auto">
-            <h2 class="text-3xl md:text-4xl font-playfair font-semibold text-transparent bg-clip-text bg-gradient-to-br from-[#E6C372] via-[#C7A248] to-[#9D8230] uppercase tracking-wider mb-4 text-center">Aprofunde o tema</h2>
-            <p class="text-gray-400 text-center max-w-2xl mx-auto mb-10">Publicações relacionadas. Confira a data de atualização e a legislação vigente ao consultar os conteúdos.</p>
-            <!-- sba-lista:direitomedico tese=bonificacao-residencia-medica estilo=escuro limite=4 -->
-            <div class="grid md:grid-cols-2 gap-6">
-              <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html" class="group block rounded-2xl p-6 border border-[#C7A248]/30 bg-white/5 hover:border-[#C7A248] hover:bg-white/10 transition">
-                <span class="text-xs uppercase tracking-widest text-[#C7A248]">Direito Médico</span>
-                <h3 class="text-lg font-semibold mt-2 mb-2 text-white">Bônus de 10% na Residência Médica: quem tem direito e como garantir (PROVAB e Mais Médicos)</h3>
-                <p class="text-sm text-gray-400">Bônus de 10% na prova de residência médica para quem fez PROVAB ou Mais Médicos: base legal, direito adquirido, requisitos, como recorrer no edital e quando entrar com mandado de segurança.</p>
-                <span class="inline-block mt-3 text-sm font-semibold text-[#C7A248] group-hover:underline">Ler o artigo →</span>
-              </a>
-            </div>
-            <!-- /sba-lista -->
-          </div>
-        </section>
-<section id="referencias" class="sba-editorial-section sba-section--light"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">Fontes e referências</h2><p>Legislação, regulamentação e decisões consultadas para esta atualização.</p></div><ul class="sba-reference-list"><li><a class="sba-source-link" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12871.htm" target="_blank" rel="noopener noreferrer">Lei nº 12.871/2013 — art. 22 e arts. 22-D a 22-F <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://www2.camara.leg.br/legin/fed/lei/2025/lei-15233-7-outubro-2025-798103-publicacaooriginal-176649-pl.html" target="_blank" rel="noopener noreferrer">Lei nº 15.233/2025 — arts. 21, 26 e 27 <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/11313" target="_blank" rel="noopener noreferrer">Portaria MEC nº 446/2026 <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/2263" target="_blank" rel="noopener noreferrer">Resolução CNRM nº 17/2022 — redação atual do art. 21 <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm" target="_blank" rel="noopener noreferrer">LINDB — art. 6º <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/6554" target="_blank" rel="noopener noreferrer">Resolução CNRM nº 2/2015 — redação histórica do PROVAB <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2022/prt1142_26_05_2022.html" target="_blank" rel="noopener noreferrer">Portaria GM/MS nº 1.142/2022 <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://med.estrategia.com/portal/noticias/mais-medicos-bonificacao-na-residencia-medica/" target="_blank" rel="noopener noreferrer">Estratégia MED — manifestação do MEC e MS em 2025 <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://www.trf4.jus.br/trf4/boletimjuridico/arquivos/bol270.pdf#page=14" target="_blank" rel="noopener noreferrer">TRF4 — Boletim Jurídico nº 270 <span aria-hidden="true">↗</span></a></li></ul><p class="sba-small">Atualizado em 14/12/2026. Conteúdo informativo. Não substitui avaliação jurídica individual.</p></div></section>
-
-<section id="cta" class="sba-editorial-section sba-section--dark"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">Quer entender qual regra se aplica ao seu caso?</h2><p>Informe o programa, as datas de conclusão e o edital da seleção. A avaliação jurídica considera os documentos e a legislação vigente.</p></div><div class="sba-final-action"><a class="sba-button--primary bg-[#C7A248]" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20entender%20as%20regras%20de%20bonifica%C3%A7%C3%A3o%20de%2010%25%20na%20resid%C3%AAncia%20m%C3%A9dica."><i class="fab fa-whatsapp" aria-hidden="true"></i> Falar com um advogado</a><p>Atendimento em todo o Brasil · Sigilo profissional</p><p><a class="sba-source-link" href="/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html">Leia também o artigo sobre o tema</a></p></div></div></section>
-    <!-- RODAPÉ -->
-    <footer class="bg-neutral-950 text-white pt-16 pb-10 px-6 md:px-12 lg:px-32">
-    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12">        
-        <!-- Logo e nome -->
-        <div class="flex flex-col items-center text-center gap-4">
-            <img src="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" 
-            alt="Logo do Escritório Souza Barros Araújo Advogados Associados" 
-            class="w-64 h-auto drop-shadow-xl">
-            <p class="text-gray-400 text-sm leading-relaxed">
-            Advocacia de Excelência em Direito Médico, Administrativo e Consultivo. <br>
-            Atuação nacional com atendimento digital personalizado.
-            </p>
-        </div>
-        <!-- Links rápidos -->
-        <div class="grid grid-cols-2 sm:grid-cols-3 items-center gap-8 text-sm tracking-wide">
-        <div>
-            <h3 class="text-[#C7A248] font-semibold uppercase mb-4">Institucional</h3>
-            <ul class="space-y-3 text-gray-400">
-            <li><a href="https://souzabarrosaraujo.adv.br/" class="hover:text-white transition-all duration-300">Escritório</a></li>
-            <li><a href="https://souzabarrosaraujo.adv.br/#team" class="hover:text-white transition-all duration-300">Equipe</a></li>
-            <li><a href="#cta" class="hover:text-white transition-all duration-300">Contato</a></li>
-            </ul>
-        </div>
-        <div>
-            <h3 class="text-[#C7A248] font-semibold uppercase mb-4">Especialidades</h3>
-            <ul class="space-y-3 text-gray-400">
-            <li><a href="/direitomedico/" class="hover:text-white transition-all duration-300">Direito Médico</a></li>
-            </ul>
-        </div>
-        <div>
-            <h3 class="text-[#C7A248] font-semibold uppercase mb-4">Conecte-se</h3>
-            <ul class="space-y-3 text-gray-400">
-            <li><a href="https://wa.me/5591986344794" class="hover:text-white transition-all duration-300">WhatsApp</a></li>
-            </ul>
-        </div>
-        </div>
-    </div>
-
-    <!-- Divider -->
-    <div class="border-t border-[#C7A248]/30 my-12"></div>
-
-    <!-- Rodapé inferior -->
-    <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-gray-500 text-sm">
-        <span>© 2025 Souza Barros Araújo Advogados. Todos os direitos reservados.</span>
-        <div class="flex gap-5">
-        <a href="https://wa.me/5591986344794" class="hover:text-[#C7A248] transition-all duration-300"><i class="fab fa-whatsapp text-lg"></i></a>
-        </div>
-    </div>
-    </footer>
-
-
-  <script>
-/* SBA Premium 1.5: aprimoramento local, sem alterar scripts compartilhados. */
-(() => {
-  const body = document.body;
-  const toggle = document.getElementById('menu-toggle');
-  const menu = document.getElementById('mobile-menu');
-  if (toggle && menu) {
-    const setMenu = (open, focus = false) => {
-      menu.classList.toggle('hidden', !open);
-      toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
-      if (focus) toggle.focus();
-    };
-    setMenu(false);
-    // O script.js comum também escuta este botão. Um único controlador por clique.
-    toggle.addEventListener('click', event => {
-      event.stopImmediatePropagation();
-      setMenu(toggle.getAttribute('aria-expanded') !== 'true');
-    }, true);
-    menu.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
-    document.addEventListener('keydown', event => {
-      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') setMenu(false, true);
-    });
-    const desktop = matchMedia('(min-width: 1100px)');
-    if (desktop.addEventListener) desktop.addEventListener('change', () => setMenu(false));
-    body.classList.add('sba-menu-ready');
-  }
-  const bar = document.getElementById('scrollProgress');
-  let queued = false;
-  const update = () => {
-    queued = false;
-    const d = document.scrollingElement || document.documentElement;
-    const max = d.scrollHeight - d.clientHeight;
-    const fraction = max > 0 ? Math.min(1, Math.max(0, d.scrollTop / max)) : 0;
-    if (bar) bar.style.setProperty('--sba-progress', String(fraction));
-  };
-  const queue = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
-  body.classList.add('sba-progress-ready');
-  window.addEventListener('scroll', queue, {passive:true});
-  ['resize','load','pageshow'].forEach(name => window.addEventListener(name, queue));
-  if ('ResizeObserver' in window) new ResizeObserver(queue).observe(body);
-  queue();
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  if (reduced.matches || !('IntersectionObserver' in window)) return;
-  // Somente anima elementos quando entram na viewport. Nunca oculta conteúdo antes da entrada.
-  const observer = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      if (entry.isIntersecting) {
-        if (!reduced.matches) entry.target.classList.add('sba-entered');
-        observer.unobserve(entry.target);
-      }
-    }
-  }, {threshold:0.08, rootMargin:'0px 0px -3% 0px'});
-  const targets = document.querySelectorAll('body > section:not(#home) h2, .sba-section-intro > p, .sba-card, .sba-inline-cta, .sba-legal-note, .sba-disclosure, .sba-faq details, #documentos > .grid > div, #leia-tambem a.group.block, #referencias li, #advogado > .grid > div:first-child > div.relative, #advogado > .grid > div:last-child > p, .sba-compare-marker, .sba-final-action');
-  targets.forEach(element => observer.observe(element));
-})();
-</script>
-</body>
-
-</html>
-</file>
-
 <file path="index.html">
 <!DOCTYPE html>
 
@@ -14295,6 +13957,535 @@ const perguntas = [
     </body>
 </file>
 
+<file path="direitomedico/bonificacao_para_prova_de_residencia_medica/index.html">
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Título estratégico com palavra-chave exata e semântica -->
+    <title>Bônus de 10% na Residência Médica: Mais Médicos, Direito Adquirido e MFC | SBA Advogados</title>
+    <link rel="canonical" href="https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/" />
+    <!-- Meta Description otimizada para CTR com call-to-action -->
+    <meta name="description" content="Entenda o bônus de 10% na residência médica após a Lei 15.233/2025: direito adquirido no Mais Médicos, regras da MFC e Portaria MEC 446/2026." />
+    <meta name="keywords" content="bônus residência médica, Mais Médicos, direito ao bônus, prova de residência, SBA Advogados, pontuação adicional, advogado para médicos, residência médica 10%, direito médico, suporte jurídico para médicos" />
+    <meta name="author" content="Souza Barros Araújo Advogados Associados" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="robots" content="index, follow" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Open Graph para Facebook e WhatsApp -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Bônus de 10% na Residência Médica: Mais Médicos, Direito Adquirido e MFC" />
+    <meta property="og:description" content="Entenda o bônus de 10% na residência médica após a Lei 15.233/2025: direito adquirido no Mais Médicos, regras da MFC e Portaria MEC 446/2026." />
+    <meta property="og:url" content="https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/" />
+    <meta property="og:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" />
+    <meta property="og:site_name" content="SBA Advogados Associados" />
+    <!-- Twitter Card otimizado -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bônus de 10% na Residência Médica: Mais Médicos, Direito Adquirido e MFC" />
+    <meta name="twitter:description" content="Entenda o bônus de 10% na residência médica após a Lei 15.233/2025: direito adquirido no Mais Médicos, regras da MFC e Portaria MEC 446/2026." />
+    <meta name="twitter:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" />
+    <!-- Ícone e identidade visual -->
+    <link rel="icon" href="https://souzabarrosaraujo.adv.br/src/images/favicon/favicon-32x32.png" type="image/png" sizes="32x32" />
+    <!-- Preload das fontes e estilos críticos para performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet" />
+    <!-- Estilos e bibliotecas -->
+    <link rel="stylesheet" href="https://souzabarrosaraujo.adv.br/src/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    
+    <!-- Scripts deferidos para não bloquear carregamento -->
+    <script src="https://souzabarrosaraujo.adv.br/src/js/head.js" defer></script>
+    <script src="https://souzabarrosaraujo.adv.br/src/js/script.js" defer></script>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16995797158">
+</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-16995797158');
+</script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href*="wa.me"], a[href*="web.whatsapp.com"], a[href*="api.whatsapp.com"]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        gtag('event', 'conversion', {
+          'send_to': 'AW-16995797158/w-4NCO3QpM8aEKaRnag_',
+          'value': 1.0,
+          'currency': 'BRL'
+        });
+      });
+    });
+  });
+</script>
+
+  <script src="/src/js/sba-medicao.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Bônus de 10% na Residência Médica: Mais Médicos, Direito Adquirido e MFC",
+  "description": "Entenda o bônus de 10% na residência médica após a Lei 15.233/2025: direito adquirido no Mais Médicos, regras da MFC e Portaria MEC 446/2026.",
+  "url": "https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/",
+  "inLanguage": "pt-BR",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "SBA Advogados",
+    "url": "https://souzabarrosaraujo.adv.br/"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "Bônus de 10% na residência médica"
+  },
+  "dateModified": "2026-12-14"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Bônus de 10% na residência médica",
+  "serviceType": "Direito Médico",
+  "provider": {
+    "@type": "LegalService",
+    "name": "Souza Barros Araújo Advogados Associados",
+    "url": "https://souzabarrosaraujo.adv.br/"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Brasil"
+  },
+  "url": "https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Início",
+      "item": "https://souzabarrosaraujo.adv.br/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Direito Médico",
+      "item": "https://souzabarrosaraujo.adv.br/direitomedico/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Bônus de 10% na residência médica",
+      "item": "https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O Mais Médicos ainda dá direito ao bônus de 10%?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A partir de 08/10/2025, a participação no PMMB não é fundamento autônomo pela regra atual. Quem preenchia integralmente os requisitos anteriores pode discutir direito adquirido, mas o resultado depende das circunstâncias e do entendimento judicial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Completei um ano antes de 8 de outubro de 2025. Tenho direito adquirido?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Há fundamento para discutir a tese se todos os requisitos materiais estavam cumpridos, não apenas o tempo de participação. A data do edital, o enquadramento no antigo art. 22 e eventual uso anterior são relevantes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Entrei antes da nova lei, mas completei um ano depois. E agora?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O ingresso anterior, isoladamente, não assegura direito adquirido. Se requisitos ainda faltavam quando a lei entrou em vigor, em regra havia expectativa de direito."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O edital foi publicado antes da Portaria MEC nº 446/2026. O que muda?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O art. 8º preserva as regras dos processos já iniciados na publicação da Portaria, observados os direitos definitivamente constituídos. Isso não restabelece automaticamente a regra legal revogada em outubro de 2025."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quem concluiu residência em MFC pode usar o bônus?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, pela regra atual, se concluído integralmente PRMFC credenciado pela CNRM e atendidas as condições e a comprovação exigidas no edital."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso usar o bônus mais de uma vez?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pela Portaria MEC nº 446/2026, o usufruto é único e se caracteriza pela matrícula após concluir MFC, ressalvado o ingresso em ano adicional de MFC. Situações do regime anterior precisam de análise própria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O bônus incide sobre todas as fases?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O art. 22-E prevê 10% em cada fase ou fase única. A Portaria determina incidência na nota final de cada fase, sem ultrapassar a nota máxima prevista no edital."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O PROVAB e O Brasil Conta Comigo ainda valem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As regras históricas tinham prazos de utilização. Na regulamentação atual, a participação nesses programas não gera, por si só, direito ao bônus em futuras seleções. Direitos já reconhecidos ou situações litigiosas exigem exame individual."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Meu nome não está na lista do MEC. O que fazer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Confira os documentos exigidos pelo edital e o motivo da negativa. A ausência de nome não comprova, por si só, o direito nem impede a análise de eventual recurso."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como calcular a bonificação?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uma nota de 80, multiplicada por 1,10, chega a 88. O exemplo pressupõe nota máxima de 100 e elegibilidade. O cálculo concreto segue o edital."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="/src/css/landingpremium.css?v=1.5" />
+  </head>
+
+  <body class="bg-black text-white font-inter sba-landing sba-premium">
+<div id="scrollProgress" aria-hidden="true"></div>
+<nav aria-label="breadcrumb" class="max-w-screen-xl mx-auto px-4 pt-4 text-sm text-gray-400"><ol class="flex flex-wrap items-center gap-2"><li><a href="/" class="hover:text-yellow-400">Início</a></li><li aria-hidden="true">›</li><li><a href="/direitomedico/" class="hover:text-yellow-400">Direito Médico</a></li><li aria-hidden="true">›</li><li aria-current="page" class="text-gray-200">Bônus 10% Mais Médicos</li></ol></nav>
+
+    <!-- BARRA NAV INICIAL RESPONSIVA -->
+    <header class="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-black/60 border-b border-[#C7A248]/20 shadow-lg transition-all duration-500">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-4 flex items-center justify-between">
+          
+          <!-- LOGO -->
+          <a href="/" class="flex items-center gap-2">
+          <img src="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" 
+              alt="Logo SBA Advogados" 
+              class="h-10 w-auto drop-shadow-xl">
+          </a>
+
+          <!-- BOTÃO MOBILE -->
+          <button id="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="mobile-menu" aria-expanded="false"
+                  class="md:hidden text-[#C7A248] text-3xl focus:outline-none focus:ring-2 focus:ring-[#C7A248]">
+          <i class="fas fa-bars"></i>
+          </button>
+
+          <!-- MENU DESKTOP -->
+          <nav class="hidden md:flex items-center gap-6 text-sm font-medium tracking-wide">
+          <a href="#home" class="text-gray-300 hover:text-[#C7A248] transition">Início</a>
+          <a href="#sobre" class="text-gray-300 hover:text-[#C7A248] transition">Sobre</a>
+          <a href="#advogado" class="text-gray-300 hover:text-[#C7A248] transition">Equipe</a>
+          <a href="#cta" class="text-gray-300 hover:text-[#C7A248] transition">Contato</a>
+          <a href="#perguntas-frequentes" class="text-gray-300 hover:text-[#C7A248] transition">Perguntas Frequentes</a>
+          <a href="https://souzabarrosaraujo.adv.br/" class="text-gray-300 hover:text-[#C7A248] transition">Escritório SBA</a>
+          </nav>
+
+          <!-- BOTÃO WHATSAPP DESKTOP -->
+          <a href="https://wa.me/5591986344794?text=Olá,%20gostaria%20de%20informações%20sobre%20o%20bônus%20de%2010%25%20na%20residência%20médica."
+          class="hidden sm:inline-flex items-center gap-2 bg-[#C7A248] text-black font-semibold px-4 py-2 rounded-full text-sm shadow-md hover:bg-yellow-500 transition">
+          <i class="fab fa-whatsapp"></i> Atendimento
+          </a>
+      </div>
+      <!-- MENU MOBILE (EXPANDÍVEL) -->
+      <div id="mobile-menu" class="md:hidden hidden px-6 pb-6 space-y-4 bg-neutral-900 border-t border-[#C7A248]/20">
+          <a href="#home" class="block text-gray-300 hover:text-[#C7A248]">Início</a>
+          <a href="#sobre" class="block text-gray-300 hover:text-[#C7A248]">Sobre</a>
+          <a href="#advogado" class="block text-gray-300 hover:text-[#C7A248]">Equipe</a>
+          <a href="#cta" class="block text-gray-300 hover:text-[#C7A248]">Contato</a>
+          <a href="#perguntas-frequentes" class="block text-gray-300 hover:text-[#C7A248]">Perguntas Frequentes</a>
+          <a href="https://souzabarrosaraujo.adv.br/" class="block text-gray-300 hover:text-[#C7A248]">Escritório SBA</a>
+          
+          <!-- BOTÃO WHATSAPP MOBILE -->
+          <div class="pt-4">
+          <a href="https://wa.me/5591986344794?text=Olá,%20gostaria%20de%20informações%20sobre%20o%20bônus%20de%2010%25%20na%20residência%20médica."
+              class="w-full inline-flex justify-center items-center gap-2 bg-[#C7A248] text-black font-semibold px-4 py-2 rounded-full text-sm shadow-md hover:bg-yellow-500 transition">
+              <i class="fab fa-whatsapp"></i> Atendimento
+          </a>
+          </div>
+      </div>
+    </header>
+
+<section id="home" class="sba-section--dark relative bg-black overflow-hidden"><div style="background-image: url('https://souzabarrosaraujo.adv.br/src/images/office/imagem_mesa_estante.webp');" class="absolute inset-0" aria-hidden="true"></div><div class="absolute inset-0" aria-hidden="true"></div><div class="relative z-10 max-w-4xl mx-auto text-center"><img src="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" alt="Logo SBA Advogados" class="w-52 mx-auto mb-6"><p class="sba-kicker tracking-[0.2em]">Direito Médico · Guia atualizado em 14/12/2026</p><h1>Bônus de 10% na residência médica: <span>o que mudou para o Mais Médicos?</span></h1><p class="sba-hero-lead">A Lei nº 15.233/2025 revogou a regra anterior. Entenda quando é possível discutir o direito adquirido e quem pode utilizar a bonificação pela regra atual de Medicina de Família e Comunidade.</p><div class="sba-hero-actions"><a href="#marco-legal" class="sba-button--primary bg-[#C7A248]"><i class="fas fa-calendar-check" aria-hidden="true"></i> Entender as novas regras</a><a class="sba-button--primary bg-[#C7A248]" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20esclarecer%20d%C3%BAvidas%20sobre%20a%20bonifica%C3%A7%C3%A3o%20de%2010%25%20na%20resid%C3%AAncia%20m%C3%A9dica."><i class="fab fa-whatsapp" aria-hidden="true"></i> Falar com um advogado</a></div><p class="sba-hero-note">Atuação nacional · Atendimento digital · Conteúdo informativo</p></div></section><nav aria-label="Neste guia"><div class="sba-inner"><p class="sba-kicker">Neste guia</p><ol><li><a href="#sobre">Em resumo</a></li><li><a href="#marco-legal">Marco legal</a></li><li><a href="#direito-adquirido">Direito adquirido</a></li><li><a href="#mfc">Residência em MFC</a></li><li><a href="#outros-programas">PROVAB e outros programas</a></li><li><a href="#jurisprudencia">Jurisprudência</a></li><li><a href="#negativa">Negativa e recursos</a></li><li><a href="#documentos">Documentos</a></li><li><a href="#perguntas-frequentes">FAQ</a></li></ol></div></nav>
+<section id="sobre" class="sba-editorial-section sba-section--light"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">O bônus de 10% ainda existe?</h2><p>Sim, mas a origem jurídica do benefício mudou. A data em que os requisitos foram preenchidos e a data do edital são essenciais.</p></div><div class="sba-editorial-grid sba-cols-3"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-landmark"></i></span><p class="sba-kicker">Regime anterior</p><h3>Mais Médicos e PROVAB</h3><p>O antigo art. 22, § 2º, disciplinava ações de aperfeiçoamento na atenção básica. Sua extensão ao PMMB foi objeto de decisões divergentes.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-scale-balanced"></i></span><p class="sba-kicker">Transição</p><h3>Direito adquirido</h3><p>Quem completou os requisitos até 07/10/2025 pode discutir a preservação de uma situação já constituída. A análise não se limita ao tempo de participação.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span><p class="sba-kicker">Regra atual</p><h3>Residência em MFC</h3><p>O art. 22-E prevê 10% para a conclusão integral de residência em Medicina de Família e Comunidade credenciada pela CNRM.</p></article></div></div></section>
+
+<section id="marco-legal" class="sba-editorial-section sba-section--dark"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">A mudança da legislação</h2><p>Três atos normativos definem a transição entre as regras.</p></div><div class="sba-timeline"><div class="sba-editorial-grid sba-cols-3"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-file-contract"></i></span><p class="sba-kicker">08/10/2025 · Vigência</p><h3>Lei nº 15.233/2025</h3><p>Publicada em 8 de outubro, revogou os §§ 2º a 4º do art. 22 e inseriu os arts. 22-D, 22-E e 22-F na Lei nº 12.871/2013.</p><a class="sba-source-link" href="https://www2.camara.leg.br/legin/fed/lei/2025/lei-15233-7-outubro-2025-798103-publicacaooriginal-176649-pl.html" target="_blank" rel="noopener noreferrer">Ler arts. 21, 26 e 27 <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-scroll"></i></span><p class="sba-kicker">20/05/2026 · Vigência</p><h3>Portaria MEC nº 446</h3><p>Regulamentou o bônus da MFC, a comprovação, o uso e os limites administrativos. Preserva processos já iniciados nos termos do art. 8º.</p><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/11313" target="_blank" rel="noopener noreferrer">Consultar a Portaria <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-calendar-check"></i></span><p class="sba-kicker">29/09/2026 · Publicação</p><h3>Resolução CNRM nº 6</h3><p>Atualizou o art. 21 da Resolução CNRM nº 17/2022, vinculando a bonificação à previsão legal e à regulamentação do MEC.</p><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/2263" target="_blank" rel="noopener noreferrer">Consultar norma consolidada <span aria-hidden="true">↗</span></a></article></div></div><div class="sba-compare-marker"><span>Marco da revogação</span><strong>08 de outubro de 2025</strong></div><div class="sba-editorial-grid sba-cols-2"><article class="sba-card sba-period-card"><span class="sba-icon" aria-hidden="true"><i class="fas fa-history"></i></span><p class="sba-kicker">Até 07/10/2025</p><h3>Regime anterior</h3><div class="sba-metric">+10%</div><ul class="sba-checklist"><li>Art. 22, § 2º, da Lei nº 12.871/2013.</li><li>Cumprimento integral das ações elegíveis, realizadas em um ano.</li><li>Extensão ao PMMB discutida na Justiça.</li></ul><a class="sba-source-link" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12871.htm" target="_blank" rel="noopener noreferrer">Consultar a lei anterior <span aria-hidden="true">↗</span></a></article><article class="sba-card sba-period-card"><span class="sba-icon" aria-hidden="true"><i class="fas fa-file-contract"></i></span><p class="sba-kicker">Desde 08/10/2025</p><h3>Novo regime</h3><div class="sba-metric">+10%</div><ul class="sba-checklist"><li>Art. 22-E: conclusão da residência em MFC.</li><li>Participação no PMMB, isoladamente, não é fundamento autônomo para o bônus.</li><li>Regras operacionais definidas pelo MEC em 2026.</li></ul><a class="sba-source-link" href="https://www2.camara.leg.br/legin/fed/lei/2025/lei-15233-7-outubro-2025-798103-publicacaooriginal-176649-pl.html" target="_blank" rel="noopener noreferrer">Consultar a nova lei <span aria-hidden="true">↗</span></a></article></div><div class="sba-disclosure-list"><details class="sba-disclosure"><summary>O que tratam os arts. 22-D, 22-E e 22-F?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><div><p><strong>22-D:</strong> institui o Projeto Mais Médicos Especialistas para reduzir a espera na atenção especializada do SUS. A participação no projeto não equivale à conclusão de residência em MFC.</p><p><strong>22-E:</strong> prevê a pontuação adicional de 10% em todas as fases ou na fase única para quem concluiu residência em MFC credenciada, observada a matriz de competência.</p><p><strong>22-F:</strong> atribui ao MEC a regulamentação do uso das bonificações de programas e ações governamentais.</p></div></details><details class="sba-disclosure"><summary>Qual é a posição administrativa do MEC e do MS?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><div><p>Em resposta publicada pelo Estratégia MED em 2025, as pastas indicaram que os programas anteriores não fundamentariam a bonificação pela nova lei. A Portaria MEC nº 446/2026 formalizou critérios restritivos, inclusive quanto à participação pretérita em programas de provimento.</p><a class="sba-source-link" href="https://med.estrategia.com/portal/noticias/mais-medicos-bonificacao-na-residencia-medica/" target="_blank" rel="noopener noreferrer">Consultar a reportagem <span aria-hidden="true">↗</span></a><p>A reportagem também relata resposta da Coordenação-Geral de Residências em Saúde (SESu/MEC) via LAI, reforçando a conclusão integral do PRMFC como condição do benefício atual. Não foi consultada a íntegra do expediente; a referência normativa é a Portaria do MEC.</p></div></details></div></div></section>
+
+<section id="direito-adquirido" class="sba-editorial-section sba-section--light"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">Direito adquirido: qual é o seu cenário?</h2><p>A revogação não elimina direitos efetivamente constituídos. O ponto controvertido é saber se a bonificação já havia sido incorporada ao patrimônio jurídico do candidato.</p></div><div class="sba-editorial-grid sba-cols-3"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-calendar-check"></i></span><p class="sba-kicker">Cenário 01</p><h3>Requisitos completos antes da lei</h3><p>Se as ações exigidas já haviam sido cumpridas até <strong>07/10/2025</strong>, há fundamento para discutir direito adquirido. Edital anterior à revogação, reconhecimento administrativo ou decisão judicial podem alterar a análise.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-file-lines"></i></span><p class="sba-kicker">Cenário 02</p><h3>Edital posterior à revogação</h3><p>Mesmo com atuação anterior, a administração tende a aplicar a lei vigente no edital. A Portaria nº 446, art. 4º, § 2º, rejeita a participação passada, por si só, como direito adquirido a seleções futuras.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-hourglass-half"></i></span><p class="sba-kicker">Cenário 03</p><h3>Requisitos completados depois</h3><p>Se faltavam requisitos materiais em 08/10/2025, a mera adesão anterior tende a configurar expectativa de direito. A regra revogada não se aplica automaticamente.</p></article></div><div class="sba-legal-note"><h3>Proteção constitucional × aplicação aos certames futuros</h3><p>O art. 5º, XXXVI, da Constituição e o art. 6º da LINDB protegem o direito adquirido, o ato jurídico perfeito e a coisa julgada. Isso não significa que todo participante tenha adquirido a bonificação. Devem ser avaliados o enquadramento nas ações do antigo art. 22, a conclusão, o edital, eventual utilização anterior e as decisões aplicáveis.</p><a class="sba-source-link" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm" target="_blank" rel="noopener noreferrer">Consultar o art. 6º da LINDB <span aria-hidden="true">↗</span></a></div><aside class="sba-inline-cta"><div><h3>Completou os requisitos antes de outubro de 2025?</h3><p>A análise das datas, dos documentos e do edital permite identificar os fundamentos e os riscos de eventual pedido.</p></div><a class="sba-button--primary bg-[#C7A248]" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20participei%20do%20Mais%20M%C3%A9dicos%20e%20gostaria%20de%20analisar%20o%20direito%20adquirido%20%C3%A0%20bonifica%C3%A7%C3%A3o%20ap%C3%B3s%20a%20Lei%2015.233/2025."><i class="fab fa-whatsapp" aria-hidden="true"></i> Conversar com um advogado</a></aside></div></section>
+
+<section id="mfc" class="sba-editorial-section sba-section--dark"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">A regra atual: residência em Medicina de Família e Comunidade</h2><p>O art. 22-E e a Portaria MEC nº 446/2026 estabelecem o novo regime de bonificação.</p></div><div class="sba-editorial-grid sba-cols-3"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span><p class="sba-kicker">Elegibilidade</p><h3>Conclusão integral</h3><div class="sba-metric">10%</div><p>Programa de Residência Médica em MFC, normalmente de dois anos, credenciado pela CNRM. Especialização em atenção básica não equivale automaticamente à residência.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-file-certificate"></i></span><p class="sba-kicker">Comprovação</p><h3>Certificado ou declaração</h3><p>Documento oficial que comprove a conclusão integral até a data exigida no edital. Confira a homologação dos requisitos e os prazos de recurso.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-check-double"></i></span><p class="sba-kicker">Utilização</p><h3>Uma única vez</h3><p>Pela Portaria, a matrícula em outro PRM após concluir MFC caracteriza o usufruto, ressalvado o ingresso em ano adicional de MFC (art. 3º, § 3º). O bônus não se renova a cada matrícula.</p></article></div><div class="sba-editorial-grid sba-cols-2 sba-equal-grid"><article class="sba-card sba-score-card"><p class="sba-kicker">Exemplo ilustrativo · Escala de 0 a 100</p><h3>Como os 10% entram na nota?</h3><div class="sba-score-row"><span>Nota original</span><strong>80</strong></div><div class="sba-score-track" aria-hidden="true"><span style="--score:80%"></span></div><div class="sba-score-row"><span>Nota com bônus</span><strong>88</strong></div><div class="sba-score-track sba-score-gold" aria-hidden="true"><span style="--score:88%"></span></div><p>80 × 1,10 = 88. O resultado não pode superar a nota máxima do edital. A Portaria prevê incidência sobre a nota final de cada fase ou da fase única.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-list-check"></i></span><p class="sba-kicker">Art. 2º, § 4º</p><h3>Onde pode ser utilizado?</h3><ul class="sba-checklist"><li>Especialidades de acesso direto</li><li>Especialidades com pré-requisito</li><li>Áreas de atuação</li><li>Anos adicionais</li></ul><p>Respeitadas as condições do edital e as regras de utilização.</p><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/11313" target="_blank" rel="noopener noreferrer">Ler arts. 2º a 6º <span aria-hidden="true">↗</span></a></article></div></div></section>
+
+<section id="outros-programas" class="sba-editorial-section sba-section--light"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">E os programas anteriores?</h2><p>A mudança não afeta todos os programas da mesma forma. É preciso distinguir o fundamento e a validade de cada benefício.</p></div><div class="sba-editorial-grid sba-cols-3"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-calendar-days"></i></span><p class="sba-kicker">PROVAB · Regra histórica</p><h3>Prazo de utilização</h3><p>A Resolução CNRM nº 35/2018 previa requerimento em até cinco anos da conclusão do PROVAB ou até março de 2023, o que ocorresse primeiro. A regra ordinária se encerrou; situações litigiosas ou já reconhecidas exigem análise.</p><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/6554" target="_blank" rel="noopener noreferrer">Consultar Resolução nº 2/2015 consolidada <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-notes-medical"></i></span><p class="sba-kicker">O Brasil Conta Comigo · 2020</p><h3>Certificados por dois anos</h3><p>A ação de enfrentamento à COVID-19 previa bônus temporário, por dois anos da emissão do certificado, para participantes elegíveis, nos limites do edital. A Portaria GM/MS nº 1.142/2022 revogou atos da ação. Não é benefício geral vigente.</p><a class="sba-source-link" href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2022/prt1142_26_05_2022.html" target="_blank" rel="noopener noreferrer">Consultar a revogação <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-stethoscope"></i></span><p class="sba-kicker">Mais Médicos Especialistas</p><h3>Novo projeto, finalidade distinta</h3><p>O art. 22-D trata do provimento de especialistas na atenção especializada. Não institui bônus autônomo de residência para seus participantes.</p><a class="sba-source-link" href="https://www2.camara.leg.br/legin/fed/lei/2025/lei-15233-7-outubro-2025-798103-publicacaooriginal-176649-pl.html" target="_blank" rel="noopener noreferrer">Consultar art. 22-D <span aria-hidden="true">↗</span></a></article></div></div></section>
+
+<section id="jurisprudencia" class="sba-editorial-section sba-section--dark"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">O que a Justiça tem decidido</h2><p>Precedentes devem ser lidos à luz da data do edital, dos fatos e da legislação aplicável. Não são resultados do escritório nem garantia de êxito.</p></div><div class="sba-editorial-grid sba-cols-2"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-landmark"></i></span><p class="sba-kicker">TRF4 · 04/01/2023</p><h3>Liminar favorável no regime anterior</h3><p>O tribunal noticiou decisão provisória em favor de candidata vinculada ao Mais Médicos, considerando a probabilidade do direito sob a legislação então vigente.</p><a class="sba-source-link" href="https://www.trf4.jus.br/trf4/controlador.php?acao=noticia_visualizar&id_noticia=26606" target="_blank" rel="noopener noreferrer">Notícia oficial do tribunal <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-scale-balanced"></i></span><p class="sba-kicker">TRF5 · 01/07/2026</p><h3>Edital anterior à revogação</h3><p>Na Apelação/Remessa Necessária nº 0003403-41.2025.4.05.8304, o entendimento reproduzido em decisão posterior reconheceu a proteção de requisitos já implementados em seleção anterior à revogação.</p><a class="sba-source-link" href="https://sisjud.com.br/explora/acordao-trf5-poder-judiciario-tribunal-regional-federal-da-5-regiao-2-3049932" target="_blank" rel="noopener noreferrer">Consultar reprodução do julgado <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-gavel"></i></span><p class="sba-kicker">TRF4 · 18/03/2026</p><h3>Entendimento restritivo</h3><p>No AI nº 5003068-10.2026.4.04.0000, a 3ª Turma afastou a extensão automática do antigo bônus ao PMMB e a equiparação da especialização em atenção básica à residência em MFC.</p><a class="sba-source-link" href="https://www.trf4.jus.br/trf4/boletimjuridico/arquivos/bol270.pdf#page=14" target="_blank" rel="noopener noreferrer">Boletim Jurídico nº 270 <span aria-hidden="true">↗</span></a></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-file-lines"></i></span><p class="sba-kicker">Controvérsia atual</p><h3>Editais posteriores à lei</h3><p>Há decisões que adotam a data de publicação do edital como marco e rejeitam o direito adquirido a certames futuros. A tese baseada no cumprimento prévio dos requisitos não é pacífica.</p><a class="sba-source-link" href="https://www.legjur.com/jurisprudencia/847.6331.0502.8698/trf4-direito-administrativo-apelacao-em-mandado-de" target="_blank" rel="noopener noreferrer">Consultar ementa em base secundária <span aria-hidden="true">↗</span></a></article></div></div></section>
+
+<section id="negativa" class="sba-editorial-section sba-section--light"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">Recebeu uma negativa?</h2><p>Antes de escolher a medida jurídica, é preciso identificar o fundamento do indeferimento e o prazo disponível.</p></div><div class="sba-editorial-grid sba-cols-3"><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-file-lines"></i></span><p class="sba-kicker">01</p><h3>Conferir o edital</h3><p>Data de publicação, regras de transição, prazo de comprovação, cálculo e recurso.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-folder-open"></i></span><p class="sba-kicker">02</p><h3>Reunir a prova</h3><p>Documentos de ingresso, conclusão, atividades e eventual reconhecimento anterior do benefício.</p></article><article class="sba-card "><span class="sba-icon" aria-hidden="true"><i class="fas fa-scale-balanced"></i></span><p class="sba-kicker">03</p><h3>Avaliar a medida</h3><p>Recurso administrativo e, se cabível, ação judicial ou mandado de segurança, observados seus requisitos e prazos.</p></article></div><aside class="sba-inline-cta"><div><h3>A regra aplicável depende do seu histórico</h3><p>O atendimento pode esclarecer o enquadramento jurídico sem promessa de resultado.</p></div><a class="sba-button--primary bg-[#C7A248]" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20tive%20d%C3%BAvidas%20ou%20negativa%20na%20bonifica%C3%A7%C3%A3o%20de%20resid%C3%AAncia%20e%20gostaria%20de%20avaliar%20o%20edital."><i class="fab fa-whatsapp" aria-hidden="true"></i> Conversar com um advogado</a></aside></div></section>
+<section id="documentos" class="sba-section--dark relative py-32 px-6 md:px-12 lg:px-32 bg-gradient-to-br from-neutral-950 via-black to-gray-900 text-white overflow-hidden">
+      <div class="absolute -top-28 -left-28 w-[400px] h-[400px] bg-[#C7A248]/10 rounded-full blur-3xl animate-pulse pointer-events-none"></div>
+      <div class="absolute bottom-0 right-0 w-80 h-80 bg-[#C7A248]/5 rounded-full blur-2xl animate-fade-in pointer-events-none"></div>
+
+      <div class="text-center mb-20">
+        <h2 class="text-4xl md:text-5xl font-playfair font-semibold text-transparent bg-clip-text bg-gradient-to-br from-[#E6C372] via-[#C7A248] to-[#9D8230] gradient-text-glow uppercase tracking-wider mb-6 drop-shadow-xl">
+          Documentos Necessários
+        </h2>
+        <p class="text-lg text-gray-400 max-w-2xl mx-auto leading-relaxed">
+          Documentos para examinar a regra aplicável, o cumprimento dos requisitos e o edital.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8 max-w-6xl mx-auto text-base md:text-lg">
+        <div class="flex flex-col items-center text-center bg-gradient-to-br from-[#1a1a1a] to-[#111111] border border-[#C7A248]/20 rounded-2xl p-6 shadow-lg hover:shadow-yellow-500/20 transition-transform duration-500 hover:scale-[1.04]">
+          <i class="fas fa-id-card text-[#C7A248] text-3xl mb-4"></i>
+          <p class="text-gray-200">Documento de Identidade com CPF</p>
+        </div>
+        <div class="flex flex-col items-center text-center bg-gradient-to-br from-[#1a1a1a] to-[#111111] border border-[#C7A248]/20 rounded-2xl p-6 shadow-lg hover:shadow-yellow-500/20 transition-transform duration-500 hover:scale-[1.04]">
+          <i class="fas fa-home text-[#C7A248] text-3xl mb-4"></i>
+          <p class="text-gray-200">Edital e eventuais retificações</p>
+        </div>
+        <div class="flex flex-col items-center text-center bg-gradient-to-br from-[#1a1a1a] to-[#111111] border border-[#C7A248]/20 rounded-2xl p-6 shadow-lg hover:shadow-yellow-500/20 transition-transform duration-500 hover:scale-[1.04]">
+          <i class="fas fa-stethoscope text-[#C7A248] text-3xl mb-4"></i>
+          <p class="text-gray-200">Certificado ou declaração do programa (PMMB, PROVAB ou MFC)</p>
+        </div>
+        <div class="flex flex-col items-center text-center bg-gradient-to-br from-[#1a1a1a] to-[#111111] border border-[#C7A248]/20 rounded-2xl p-6 shadow-lg hover:shadow-yellow-500/20 transition-transform duration-500 hover:scale-[1.04]">
+          <i class="fas fa-calendar-check text-[#C7A248] text-3xl mb-4"></i>
+          <p class="text-gray-200">Declaração de datas e cumprimento integral das atividades</p>
+        </div>
+        <div class="flex flex-col items-center text-center bg-gradient-to-br from-[#1a1a1a] to-[#111111] border border-[#C7A248]/20 rounded-2xl p-6 shadow-lg hover:shadow-yellow-500/20 transition-transform duration-500 hover:scale-[1.04]">
+          <i class="fas fa-file-alt text-[#C7A248] text-3xl mb-4"></i>
+          <p class="text-gray-200">Ficha do Programa ou Termo de Adesão</p>
+        </div>
+        <div class="flex flex-col items-center text-center bg-gradient-to-br from-[#1a1a1a] to-[#111111] border border-[#C7A248]/20 rounded-2xl p-6 shadow-lg hover:shadow-yellow-500/20 transition-transform duration-500 hover:scale-[1.04]">
+          <i class="fas fa-file-signature text-[#C7A248] text-3xl mb-4"></i>
+          <p class="text-gray-200">Pedido de bônus, negativa ou decisão anterior</p>
+        </div>
+      </div>
+      <!-- CTA FINAL DA SEÇÃO: Documentos Necessários -->
+      <div class="mt-12 text-center">
+        <p class="text-lg text-gray-400 mb-6 max-w-2xl mx-auto leading-relaxed italic">
+          Não envie documentos pessoais antes de receber orientação sobre o canal adequado de atendimento.
+        </p>
+        <a href="https://wa.me/5591986344794?text=Olá,%20estou%20com%20os%20documentos%20do%20Mais%20Médicos%20e%20quero%20avaliar%20meu%20direito%20à%20bonificação"
+          class="inline-flex items-center gap-3 bg-[#C7A248] hover:bg-yellow-400 text-black font-semibold py-4 px-10 rounded-full shadow-xl hover:scale-105 transition-transform duration-300 text-lg">
+          <i class="fab fa-whatsapp text-xl"></i> Orientações sobre documentos
+        </a>
+      </div>
+      <!-- DIV FINAL COM FRASE -->
+      <div class="mt-16 text-center">
+        <p class="text-sm text-gray-500 italic">
+          “Sua documentação será analisada com total sigilo. Atendimento seguro, ético e digital.”
+        </p>
+      </div>
+    </section><section id="advogado" class="sba-section--dark py-28 px-6 md:px-12 lg:px-32 bg-gradient-to-br from-black via-neutral-900 to-gray-950 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-start">
+
+            <!-- COLUNA DA IMAGEM + CTA -->
+            <div class="relative flex flex-col items-center md:items-end justify-start space-y-8">
+                <!-- Glow Background -->
+                <div class="absolute -inset-1 bg-gradient-to-br from-[#C7A248]/10 via-transparent to-transparent rounded-full blur-3xl opacity-50 pointer-events-none">
+                </div>
+                <!-- Imagem do especialista -->
+                <div class="relative w-full max-w-[420px] h-full max-h-[600px] rounded-3xl overflow-hidden shadow-2xl border border-[#C7A248]/30">
+                    <img src="https://souzabarrosaraujo.adv.br/src/images/team/perfil_mateus.jpeg" alt="Dr. Mateus Cerqueira Barros"
+                    class="w-full h-full object-cover object-top transition-transform duration-700 ease-in-out hover:scale-105 hover:rotate-[0.5deg] hover:brightness-110 hover:shadow-[#C7A248]/20"/>        
+                </div>
+
+                <!-- BOTÃO CTA -->
+                <a href="https://wa.me/5591986344794?text=Olá,%20quero%20falar%20sobre%20o%20bônus%20de%2010%25%20na%20prova%20de%20residência"
+                    class="inline-flex items-center gap-3 bg-[#C7A248] hover:bg-yellow-500 text-black font-semibold text-sm md:text-base py-3 px-6 md:px-8 rounded-full shadow-xl hover:scale-105 transition-transform duration-300">
+                    <i class="fas fa-user-md text-lg"></i> Falar com o escritório
+                </a>
+            </div>
+            <!-- COLUNA DO TEXTO -->
+            <div class="text-left">
+                <h2 class="text-4xl font-playfair font-semibold text-transparent bg-clip-text bg-gradient-to-br from-[#E6C372] via-[#C7A248] to-[#9D8230] gradient-text-glow uppercase tracking-wider mb-4 drop-shadow-md">
+                Quem conduz o atendimento
+                </h2>
+
+            <p class="text-gray-300 text-base leading-relaxed mb-4">
+                <span class="text-white font-semibold">Dr. Mateus Barros</span> é Sócio Fundador do <span class="text-white">Souza Barros Araújo Advogados</span> e atua na área do <span class="text-[#C7A248] font-semibold">Direito Médico</span>.
+            </p>
+
+            <!-- FOCO NO AUXÍLIO-MORADIA -->
+            <div class="mt-8 bg-[#111111] border-l-4 border-[#C7A248] pl-5 py-4 pr-4 rounded-lg shadow-inner">
+                <p class="text-sm text-gray-300 italic leading-relaxed">
+                <strong class="text-[#C7A248]">Atuação em Direito Médico</strong> — análise de editais, programas de provimento, requisitos de bonificação e relações com instituições formadoras.
+                </p>
+            </div>
+
+            <ul class="mt-8 space-y-2 text-sm text-gray-300 leading-relaxed list-disc pl-6">
+                <li><strong class="text-white">Representação estratégica</strong> de médicos e residentes em processos éticos, administrativos e judiciais</li>
+                <li><strong class="text-white">Apoio jurídico completo ao residente médico</strong> — contratos, instituições formadoras e relações com hospitais públicos e privados</li>
+                <li><strong class="text-white">Assessoria jurídica personalizada</strong> para clínicas, hospitais e profissionais da saúde — com foco em prevenção de riscos e segurança patrimonial</li>
+            </ul>
+
+            <p class="text-gray-400 text-sm italic mt-6">
+                Atendimento em todo o Brasil, com documentos e assinaturas por meio eletrônico.
+            </p>
+            </div>
+        </div>
+    </section>
+<section id="perguntas-frequentes" class="sba-editorial-section sba-section--light"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">Perguntas frequentes</h2><p>Respostas sobre a legislação vigente e a transição dos benefícios.</p></div><div class="sba-faq"><details><summary>O Mais Médicos ainda dá direito ao bônus de 10%?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>A partir de 08/10/2025, a participação no PMMB não é fundamento autônomo pela regra atual. Quem preenchia integralmente os requisitos anteriores pode discutir direito adquirido, mas o resultado depende das circunstâncias e do entendimento judicial.</p></details><details><summary>Completei um ano antes de 8 de outubro de 2025. Tenho direito adquirido?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>Há fundamento para discutir a tese se todos os requisitos materiais estavam cumpridos, não apenas o tempo de participação. A data do edital, o enquadramento no antigo art. 22 e eventual uso anterior são relevantes.</p></details><details><summary>Entrei antes da nova lei, mas completei um ano depois. E agora?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>O ingresso anterior, isoladamente, não assegura direito adquirido. Se requisitos ainda faltavam quando a lei entrou em vigor, em regra havia expectativa de direito.</p></details><details><summary>O edital foi publicado antes da Portaria MEC nº 446/2026. O que muda?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>O art. 8º preserva as regras dos processos já iniciados na publicação da Portaria, observados os direitos definitivamente constituídos. Isso não restabelece automaticamente a regra legal revogada em outubro de 2025.</p></details><details><summary>Quem concluiu residência em MFC pode usar o bônus?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>Sim, pela regra atual, se concluído integralmente PRMFC credenciado pela CNRM e atendidas as condições e a comprovação exigidas no edital.</p></details><details><summary>Posso usar o bônus mais de uma vez?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>Pela Portaria MEC nº 446/2026, o usufruto é único e se caracteriza pela matrícula após concluir MFC, ressalvado o ingresso em ano adicional de MFC. Situações do regime anterior precisam de análise própria.</p></details><details><summary>O bônus incide sobre todas as fases?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>O art. 22-E prevê 10% em cada fase ou fase única. A Portaria determina incidência na nota final de cada fase, sem ultrapassar a nota máxima prevista no edital.</p></details><details><summary>O PROVAB e O Brasil Conta Comigo ainda valem?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>As regras históricas tinham prazos de utilização. Na regulamentação atual, a participação nesses programas não gera, por si só, direito ao bônus em futuras seleções. Direitos já reconhecidos ou situações litigiosas exigem exame individual.</p></details><details><summary>Meu nome não está na lista do MEC. O que fazer?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>Confira os documentos exigidos pelo edital e o motivo da negativa. A ausência de nome não comprova, por si só, o direito nem impede a análise de eventual recurso.</p></details><details><summary>Como calcular a bonificação?<i class="fas fa-chevron-down" aria-hidden="true"></i></summary><p>Uma nota de 80, multiplicada por 1,10, chega a 88. O exemplo pressupõe nota máxima de 100 e elegibilidade. O cálculo concreto segue o edital.</p></details></div></div></section>
+<section id="leia-tambem" class="sba-section--dark py-24 px-6 md:px-12 lg:px-32 bg-gradient-to-br from-black via-neutral-950 to-black text-white">
+          <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-playfair font-semibold text-transparent bg-clip-text bg-gradient-to-br from-[#E6C372] via-[#C7A248] to-[#9D8230] uppercase tracking-wider mb-4 text-center">Aprofunde o tema</h2>
+            <p class="text-gray-400 text-center max-w-2xl mx-auto mb-10">Publicações relacionadas. Confira a data de atualização e a legislação vigente ao consultar os conteúdos.</p>
+            <!-- sba-lista:direitomedico tese=bonificacao-residencia-medica estilo=escuro limite=4 -->
+            <div class="grid md:grid-cols-2 gap-6">
+              <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html" class="group block rounded-2xl p-6 border border-[#C7A248]/30 bg-white/5 hover:border-[#C7A248] hover:bg-white/10 transition">
+                <span class="text-xs uppercase tracking-widest text-[#C7A248]">Direito Médico</span>
+                <h3 class="text-lg font-semibold mt-2 mb-2 text-white">Bônus de 10% na Residência Médica: quem tem direito e como garantir (PROVAB e Mais Médicos)</h3>
+                <p class="text-sm text-gray-400">Bônus de 10% na prova de residência médica para quem fez PROVAB ou Mais Médicos: base legal, direito adquirido, requisitos, como recorrer no edital e quando entrar com mandado de segurança.</p>
+                <span class="inline-block mt-3 text-sm font-semibold text-[#C7A248] group-hover:underline">Ler o artigo →</span>
+              </a>
+            </div>
+            <!-- /sba-lista -->
+          </div>
+        </section>
+<section id="referencias" class="sba-editorial-section sba-section--light"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">Fontes e referências</h2><p>Legislação, regulamentação e decisões consultadas para esta atualização.</p></div><ul class="sba-reference-list"><li><a class="sba-source-link" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12871.htm" target="_blank" rel="noopener noreferrer">Lei nº 12.871/2013 — art. 22 e arts. 22-D a 22-F <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://www2.camara.leg.br/legin/fed/lei/2025/lei-15233-7-outubro-2025-798103-publicacaooriginal-176649-pl.html" target="_blank" rel="noopener noreferrer">Lei nº 15.233/2025 — arts. 21, 26 e 27 <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/11313" target="_blank" rel="noopener noreferrer">Portaria MEC nº 446/2026 <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/2263" target="_blank" rel="noopener noreferrer">Resolução CNRM nº 17/2022 — redação atual do art. 21 <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm" target="_blank" rel="noopener noreferrer">LINDB — art. 6º <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://mecnormas.mec.gov.br/pesquisa/detalhar/6554" target="_blank" rel="noopener noreferrer">Resolução CNRM nº 2/2015 — redação histórica do PROVAB <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2022/prt1142_26_05_2022.html" target="_blank" rel="noopener noreferrer">Portaria GM/MS nº 1.142/2022 <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://med.estrategia.com/portal/noticias/mais-medicos-bonificacao-na-residencia-medica/" target="_blank" rel="noopener noreferrer">Estratégia MED — manifestação do MEC e MS em 2025 <span aria-hidden="true">↗</span></a></li><li><a class="sba-source-link" href="https://www.trf4.jus.br/trf4/boletimjuridico/arquivos/bol270.pdf#page=14" target="_blank" rel="noopener noreferrer">TRF4 — Boletim Jurídico nº 270 <span aria-hidden="true">↗</span></a></li></ul><p class="sba-small">Atualizado em 14/12/2026. Conteúdo informativo. Não substitui avaliação jurídica individual.</p></div></section>
+
+<section id="cta" class="sba-editorial-section sba-section--dark"><div class="sba-inner"><div class="sba-section-intro text-center"><h2 class="sba-section-title text-center">Quer entender qual regra se aplica ao seu caso?</h2><p>Informe o programa, as datas de conclusão e o edital da seleção. A avaliação jurídica considera os documentos e a legislação vigente.</p></div><div class="sba-final-action"><a class="sba-button--primary bg-[#C7A248]" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20entender%20as%20regras%20de%20bonifica%C3%A7%C3%A3o%20de%2010%25%20na%20resid%C3%AAncia%20m%C3%A9dica."><i class="fab fa-whatsapp" aria-hidden="true"></i> Falar com um advogado</a><p>Atendimento em todo o Brasil · Sigilo profissional</p><p><a class="sba-source-link" href="/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html">Leia também o artigo sobre o tema</a></p></div></div></section>
+    <!-- RODAPÉ -->
+    <footer class="bg-neutral-950 text-white pt-16 pb-10 px-6 md:px-12 lg:px-32">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12">        
+        <!-- Logo e nome -->
+        <div class="flex flex-col items-center text-center gap-4">
+            <img src="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" 
+            alt="Logo do Escritório Souza Barros Araújo Advogados Associados" 
+            class="w-64 h-auto drop-shadow-xl">
+            <p class="text-gray-400 text-sm leading-relaxed">
+            Advocacia de Excelência em Direito Médico, Administrativo e Consultivo. <br>
+            Atuação nacional com atendimento digital personalizado.
+            </p>
+        </div>
+        <!-- Links rápidos -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 items-center gap-8 text-sm tracking-wide">
+        <div>
+            <h3 class="text-[#C7A248] font-semibold uppercase mb-4">Institucional</h3>
+            <ul class="space-y-3 text-gray-400">
+            <li><a href="https://souzabarrosaraujo.adv.br/" class="hover:text-white transition-all duration-300">Escritório</a></li>
+            <li><a href="https://souzabarrosaraujo.adv.br/#team" class="hover:text-white transition-all duration-300">Equipe</a></li>
+            <li><a href="#cta" class="hover:text-white transition-all duration-300">Contato</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3 class="text-[#C7A248] font-semibold uppercase mb-4">Especialidades</h3>
+            <ul class="space-y-3 text-gray-400">
+            <li><a href="/direitomedico/" class="hover:text-white transition-all duration-300">Direito Médico</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3 class="text-[#C7A248] font-semibold uppercase mb-4">Conecte-se</h3>
+            <ul class="space-y-3 text-gray-400">
+            <li><a href="https://wa.me/5591986344794" class="hover:text-white transition-all duration-300">WhatsApp</a></li>
+            </ul>
+        </div>
+        </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="border-t border-[#C7A248]/30 my-12"></div>
+
+    <!-- Rodapé inferior -->
+    <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-gray-500 text-sm">
+        <span>© 2025 Souza Barros Araújo Advogados. Todos os direitos reservados.</span>
+        <div class="flex gap-5">
+        <a href="https://wa.me/5591986344794" class="hover:text-[#C7A248] transition-all duration-300"><i class="fab fa-whatsapp text-lg"></i></a>
+        </div>
+    </div>
+    </footer>
+
+
+  <script>
+/* SBA Premium 1.5: aprimoramento local, sem alterar scripts compartilhados. */
+(() => {
+  const body = document.body;
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  if (toggle && menu) {
+    const setMenu = (open, focus = false) => {
+      menu.classList.toggle('hidden', !open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+      if (focus) toggle.focus();
+    };
+    setMenu(false);
+    // O script.js comum também escuta este botão. Um único controlador por clique.
+    toggle.addEventListener('click', event => {
+      event.stopImmediatePropagation();
+      setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+    }, true);
+    menu.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') setMenu(false, true);
+    });
+    const desktop = matchMedia('(min-width: 1100px)');
+    if (desktop.addEventListener) desktop.addEventListener('change', () => setMenu(false));
+    body.classList.add('sba-menu-ready');
+  }
+  const bar = document.getElementById('scrollProgress');
+  let queued = false;
+  const update = () => {
+    queued = false;
+    const d = document.scrollingElement || document.documentElement;
+    const max = d.scrollHeight - d.clientHeight;
+    const fraction = max > 0 ? Math.min(1, Math.max(0, d.scrollTop / max)) : 0;
+    if (bar) bar.style.setProperty('--sba-progress', String(fraction));
+  };
+  const queue = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+  body.classList.add('sba-progress-ready');
+  window.addEventListener('scroll', queue, {passive:true});
+  ['resize','load','pageshow'].forEach(name => window.addEventListener(name, queue));
+  if ('ResizeObserver' in window) new ResizeObserver(queue).observe(body);
+  queue();
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  if (reduced.matches || !('IntersectionObserver' in window)) return;
+  // Somente anima elementos quando entram na viewport. Nunca oculta conteúdo antes da entrada.
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        if (!reduced.matches) entry.target.classList.add('sba-entered');
+        observer.unobserve(entry.target);
+      }
+    }
+  }, {threshold:0.08, rootMargin:'0px 0px -3% 0px'});
+  const targets = document.querySelectorAll('body > section:not(#home) h2, .sba-section-intro > p, .sba-card, .sba-inline-cta, .sba-legal-note, .sba-disclosure, .sba-faq details, #documentos > .grid > div, #leia-tambem a.group.block, #referencias li, #advogado > .grid > div:first-child > div.relative, #advogado > .grid > div:last-child > p, .sba-compare-marker, .sba-final-action');
+  targets.forEach(element => observer.observe(element));
+})();
+</script>
+</body>
+
+</html>
+</file>
+
 <file path="direitomedico/auxilio_moradia_para_medicos_residentes/index.html">
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
@@ -15116,130 +15307,6 @@ const perguntas = [
 </html>
 </file>
 
-<file path="sitemap.xml">
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/</loc>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/advogadocriminalista/</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/advogadaempresarial/</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/direitomedico/</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/direitotributario/</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/direitomedico/auxilio_moradia_para_medicos_residentes/</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/socios/mateusbarros/</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/socios/nicolyaraujo/</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-de-municipio-no-mais-medicos.html</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/criminal/prisao-em-flagrante-primeiras-24-horas.html</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/tributario/como-pagar-menos-impostos-legalmente.html</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/tributario/iss-fixo-sociedades-uniprofissionais.html</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/tributario/recuperacao-de-creditos-tributarios.html</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-empresas.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/empregados-21-mil-horas-extras.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/medicos-clt-horas-extras.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-terceirizacao.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.7</priority>
-  </url>
-</urlset>
-</file>
-
 <file path="publicacoes/index.html">
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
@@ -15825,6 +15892,135 @@ const perguntas = [
 
   </body>
 </html>
+</file>
+
+<file path="sitemap.xml">
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/advogadocriminalista/</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/advogadaempresarial/</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/direitomedico/</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/direitotributario/</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/direitomedico/auxilio_moradia_para_medicos_residentes/</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/socios/mateusbarros/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/socios/nicolyaraujo/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes</loc>
+    <lastmod>2026-07-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-de-municipio-no-mais-medicos.html</loc>
+    <lastmod>2026-07-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html</loc>
+    <lastmod>2026-07-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html</loc>
+    <lastmod>2026-07-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/criminal/prisao-em-flagrante-primeiras-24-horas.html</loc>
+    <lastmod>2026-07-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/tributario/como-pagar-menos-impostos-legalmente.html</loc>
+    <lastmod>2026-07-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/tributario/iss-fixo-sociedades-uniprofissionais.html</loc>
+    <lastmod>2026-07-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/tributario/recuperacao-de-creditos-tributarios.html</loc>
+    <lastmod>2026-07-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-empresas.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/empregados-21-mil-horas-extras.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/medicos-clt-horas-extras.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-terceirizacao.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/assedio-moral-empresas-prevencao-defesa.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+</urlset>
 </file>
 
 <file path="advogadocriminalista/index.html">
