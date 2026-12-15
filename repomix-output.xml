@@ -2074,397 +2074,6 @@ article a{transition:color .2s ease}
 }
 </file>
 
-<file path="src/css/portalpremium.css">
-/* SBA | Portal Premium 1.0 — Editorial knowledge portal.
- * Standalone stylesheet: import only on body.sba-portal-page.
- * Static structure: pp-*; CMS output: .pp-cms and .pp-latest wrappers.
- * No changes inside sba-portal / sba-lista. No dependencies on Tailwind,
- * Flowbite, AOS, external icon fonts or area-specific content/URLs.
- */
-.sba-portal-page {
-  --pp-version: 1.0;
-  --pp-black: #0b0b0b; --pp-graphite: #191919; --pp-gold: #c49b57;
-  --pp-champagne: #ead3a3; --pp-metal: #d4af37;
-  --pp-paper: #f7f4ed; --pp-white: #fffdfa; --pp-ink: #202020;
-  --pp-muted: #57534e; --pp-accent: #765526; --pp-line: #ded5c5;
-  --pp-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
-  --pp-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --pp-width: 1240px; --pp-gutter: clamp(20px, 5vw, 64px);
-  --pp-space: clamp(48px, 6vw, 88px); --pp-ease: cubic-bezier(.22,1,.36,1);
-  --pp-header: 76px; --pp-radius: 16px;
-  margin: 0; background: var(--pp-paper); color: var(--pp-ink);
-  font: 400 16px/1.65 var(--pp-sans); -webkit-font-smoothing: antialiased;
-  overflow-wrap: break-word;
-}
-.sba-portal-page *, .sba-portal-page *::before, .sba-portal-page *::after { box-sizing: border-box; }
-.sba-portal-page img { display:block; max-width:100%; height:auto; }
-.sba-portal-page svg { width:24px; height:24px; flex-shrink:0; vertical-align:middle; }
-.sba-portal-page a { color:inherit; text-decoration:none; }
-.sba-portal-page :is(h1,h2,h3,p,ul,ol) { margin:0; }
-.sba-portal-page :is(h1,h2,h3) { overflow-wrap:anywhere; }
-.sba-portal-page :is(a,summary,button):focus-visible { outline: 3px solid var(--pp-focus,#87612c); outline-offset: 4px; border-radius:5px; }
-.sba-portal-page :is(section,main,[id^="sba-nucleo-"],#sba-ferramentas,#sba-publicacoes-por-tema) { scroll-margin-top:calc(var(--pp-header) + 18px); }
-.sba-portal-page .pp-shell { width:min(100% - 2 * var(--pp-gutter), var(--pp-width)); margin-inline:auto; min-width:0; }
-.sba-portal-page .pp-light { --pp-text:#202020; --pp-sub:#57534e; --pp-key:#765526; --pp-edge:#dcd1bf; --pp-surface:#fffdfa; --pp-surface-alt:#f1e8d8; --pp-glow:#c49b571c; --pp-shadow:0 18px 42px -25px #6b4d2b60; background:var(--pp-paper); color:var(--pp-text); }
-.sba-portal-page .pp-dark { --pp-text:#f7f2e8; --pp-sub:#c9c5be; --pp-key:#ead3a3; --pp-edge:#c49b574f; --pp-surface:#242424; --pp-surface-alt:#30291e; --pp-glow:#c49b571a; --pp-shadow:0 22px 48px -24px #000c; --pp-focus:#ead3a3; background:var(--pp-graphite); color:var(--pp-text); }
-.sba-portal-page .pp-section { position:relative; padding-block:var(--pp-space); border-top:1px solid var(--pp-edge); }
-.sba-portal-page .pp-section-heading { max-width:780px; margin-bottom:clamp(24px,3.5vw,42px); min-width:0; }
-.sba-portal-page .pp-kicker { color:var(--pp-key,var(--pp-accent)); font-size:.73rem; font-weight:700; text-transform:uppercase; letter-spacing:.14em; line-height:1.5; margin-bottom:14px; }
-.sba-portal-page .pp-title { font:500 clamp(2rem,3.45vw,3.15rem)/1.15 var(--pp-serif); letter-spacing:-.035em; color:var(--pp-text); text-wrap:balance; transition:color .35s,transform .45s var(--pp-ease); }
-.sba-portal-page .pp-title::after { content:""; display:block; margin-top:17px; width:64px; height:2px; background:linear-gradient(90deg,var(--pp-gold),var(--pp-key),transparent); transition:width .55s var(--pp-ease),box-shadow .4s; }
-.sba-portal-page .pp-lead { max-width:68ch; margin-top:15px; color:var(--pp-sub); font-size:1.02rem; line-height:1.75; }
-.sba-portal-page .pp-note { font-size:.85rem; color:var(--pp-sub); margin-top:20px; }
-.sba-portal-page .pp-skip { position:fixed; top:8px; left:12px; z-index:150; transform:translateY(-150%); background:#fffdfa; color:#202020; padding:10px 16px; }
-.sba-portal-page .pp-skip:focus { transform:none; }
-
-/* Reading progress: JS shared by the site is the fallback. CSS uses the root
- * scroll range when supported. A single visible bar, no second event handler. */
-.sba-portal-page .pp-progress { position:fixed; z-index:120; top:0; left:0; right:0; height:4px; background:#c49b5729; pointer-events:none; }
-.sba-portal-page #scrollProgress { height:100%; width:0; background:linear-gradient(90deg,#906632,#d4af37,#ffe6b0); box-shadow:0 0 12px #d4af3780; transform-origin:left; }
-@supports (animation-timeline: scroll(root block)) {
-  .sba-portal-page #scrollProgress { width:100%!important; animation:pp-progress linear both; animation-timeline:scroll(root block); }
-}
-@keyframes pp-progress { from {transform:scaleX(0)} to {transform:scaleX(1)} }
-
-/* Header: native disclosure for phones, no dependency on Flowbite. */
-.sba-portal-page .pp-header { position:sticky; top:0; z-index:100; color:#f5eee0; background:#111111f7; border-bottom:1px solid #c49b574d; box-shadow:0 10px 24px -18px #000b; }
-.sba-portal-page .pp-header-inner { min-height:var(--pp-header); display:flex; align-items:center; justify-content:space-between; gap:24px; }
-.sba-portal-page .pp-brand { display:inline-flex; align-items:center; flex-shrink:0; width:clamp(155px,17vw,205px); }
-.sba-portal-page .pp-brand img { width:100%; height:auto; }
-.sba-portal-page .pp-desktop-nav ul, .sba-portal-page .pp-mobile-menu ul, .sba-portal-page .pp-footer ul { list-style:none; padding:0; }
-.sba-portal-page .pp-desktop-nav ul { display:flex; align-items:center; gap:clamp(10px,1.4vw,23px); }
-.sba-portal-page .pp-nav-link { position:relative; display:block; padding:12px 2px; color:#e0ddd6; font-size:.84rem; font-weight:550; transition:color .25s; }
-.sba-portal-page .pp-nav-link::after { content:""; position:absolute; bottom:5px; left:0; width:100%; height:1px; background:#e5c17b; transform:scaleX(0); transform-origin:left; transition:transform .35s var(--pp-ease); }
-.sba-portal-page .pp-nav-link:is(:hover,:focus-visible) { color:#f3d99e; }
-.sba-portal-page .pp-nav-link:is(:hover,:focus-visible)::after { transform:scaleX(1); }
-.sba-portal-page .pp-mobile-menu { display:none; }
-.sba-portal-page .pp-mobile-menu summary { display:flex; align-items:center; gap:8px; padding:10px 13px; border:1px solid #c49b5770; border-radius:10px; color:#ead3a3; cursor:pointer; font-size:.86rem; font-weight:650; list-style:none; min-height:46px; }
-.sba-portal-page .pp-mobile-menu summary::-webkit-details-marker { display:none; }
-.sba-portal-page .pp-mobile-menu[open] summary { background:#c49b5726; }
-.sba-portal-page .pp-mobile-menu nav { position:absolute; inset:100% 0 auto; background:#181818; border-bottom:1px solid #c49b5770; padding:12px var(--pp-gutter) 24px; max-height:calc(100vh - var(--pp-header)); max-height:calc(100dvh - var(--pp-header)); overflow:auto; box-shadow:0 22px 40px #0006; }
-.sba-portal-page .pp-mobile-menu nav a.pp-nav-link { padding:12px 4px; border-bottom:1px solid #ffffff18; min-height:44px; }
-.sba-portal-page .pp-mobile-menu nav .pp-button { margin-top:16px; width:100%; }
-
-/* Buttons: metallic reflection and inset relief; normal, focus, touch. */
-.sba-portal-page .pp-button { position:relative; display:inline-flex; align-items:center; justify-content:center; gap:11px; min-height:49px; max-width:100%; padding:12px 20px; border:1px solid #c49b5788; border-radius:10px; font-weight:650; font-size:.89rem; line-height:1.4; overflow:hidden; text-align:center; transition:transform .35s var(--pp-ease),background-position .65s var(--pp-ease),background-color .3s,border-color .3s,box-shadow .35s; }
-.sba-portal-page .pp-button svg { width:20px; height:20px; transition:transform .35s var(--pp-ease); }
-.sba-portal-page .pp-button--gold { color:#19140c; background:linear-gradient(110deg,#c49b57,#ecd1a0 42%,#f9e6b9 52%,#c49b57 84%); background-size:220% 100%; background-position:0 50%; box-shadow:inset 0 1px #fff8,0 3px #8c6633,0 12px 25px -18px #d4af37; }
-.sba-portal-page .pp-button--gold::before { content:""; position:absolute; inset:0; background:linear-gradient(115deg,transparent 27%,#fff8 50%,transparent 73%); transform:translateX(-120%); transition:transform .7s var(--pp-ease); pointer-events:none; }
-.sba-portal-page .pp-button--outline { color:var(--pp-key,#ead3a3); background:#c49b570b; }
-.sba-portal-page .pp-header-action .pp-button { min-height:43px; padding:9px 16px; }
-.sba-portal-page .pp-actions { display:flex; flex-wrap:wrap; gap:13px; margin-top:28px; }
-.sba-portal-page .pp-button:active { transform:scale(.98); box-shadow:inset 0 2px 8px #0003; }
-@media(hover:hover) and (pointer:fine) {
-  .sba-portal-page .pp-button:hover { transform:translateY(-4px); border-color:#e5c17b; box-shadow:0 16px 30px -15px #b18a47aa; }
-  .sba-portal-page .pp-button--gold:hover { background-position:100% 50%; box-shadow:inset 0 1px #fff9,0 4px #8c6633,0 17px 30px -12px #c49b5780; }
-  .sba-portal-page .pp-button--gold:hover::before { transform:translateX(120%); }
-  .sba-portal-page .pp-button--outline:hover { background:#c49b5726; }
-  .sba-portal-page .pp-button:hover svg { transform:translateX(3px) rotate(-5deg); }
-}
-
-/* Hero: editorial masthead + useful navigation, no promotional metrics. */
-.sba-portal-page .pp-hero-band { background:radial-gradient(ellipse at 90% 0%,#c49b571d,transparent 58%),linear-gradient(135deg,#0b0b0b,#1c1c1c 75%,#111); }
-.sba-portal-page .pp-breadcrumb { padding-block:18px 0; }
-.sba-portal-page .pp-breadcrumb ol { list-style:none; padding:0; display:flex; align-items:center; flex-wrap:wrap; gap:6px; font-size:.76rem; }
-.sba-portal-page .pp-breadcrumb li { color:#c49b57; }
-.sba-portal-page .pp-breadcrumb :is(a,[aria-current]) { display:inline-flex; align-items:center; min-height:35px; border:1px solid #c49b5733; border-radius:8px; padding:5px 12px; color:#dedbd4; transition:background .3s,border-color .3s; }
-.sba-portal-page .pp-breadcrumb [aria-current] { color:#ead3a3; background:#c49b5715; border-color:#c49b5766; font-weight:650; }
-.sba-portal-page .pp-breadcrumb a:is(:hover,:focus-visible) { background:#c49b5720; border-color:#c49b57; }
-.sba-portal-page .pp-hero { display:grid; grid-template-columns:minmax(0,1.46fr) minmax(0,1fr); align-items:center; gap:clamp(26px,5vw,72px); padding-block:clamp(32px,5vw,68px) clamp(32px,5vw,60px); }
-.sba-portal-page .pp-hero-copy { min-width:0; }
-.sba-portal-page .pp-hero h1 { font:500 clamp(3rem,5.6vw,5.3rem)/1.03 var(--pp-serif); letter-spacing:-.055em; color:#f7f2e8; text-wrap:balance; }
-.sba-portal-page .pp-hero h1 span { display:block; color:#ead3a3; }
-.sba-portal-page .pp-hero h1::after { content:""; display:block; width:80px; height:2px; background:linear-gradient(90deg,#d4af37,#ead3a3,transparent); margin-top:22px; transition:width .65s var(--pp-ease); }
-.sba-portal-page .pp-hero-subtitle { margin-top:20px; font-size:1.02rem; color:#ead3a3; font-weight:550; }
-.sba-portal-page .pp-hero-lead { margin-top:13px; max-width:65ch; line-height:1.8; color:#d0cbc1; font-size:clamp(.97rem,1.15vw,1.07rem); }
-.sba-portal-page .pp-hero-lead strong { color:#f8f1e5; font-weight:650; }
-.sba-portal-page .pp-hero-index { min-width:0; align-self:center; padding:clamp(18px,2.5vw,30px); border:1px solid #c49b5755; border-radius:18px; background:linear-gradient(145deg,#292929,#151515 85%); box-shadow:0 24px 60px -30px #000c,inset 0 1px #ffffff0d; }
-.sba-portal-page .pp-hero-index h2 { font:500 clamp(1.65rem,2.4vw,2.2rem)/1.2 var(--pp-serif); color:#f5ead7; letter-spacing:-.025em; }
-.sba-portal-page .pp-hero-index > p:not(.pp-kicker) { color:#c9c5be; font-size:.91rem; margin:8px 0 14px; }
-.sba-portal-page .pp-hero-index > a { display:grid; grid-template-columns:42px minmax(0,1fr) 21px; align-items:center; gap:12px; padding:15px 0; border-top:1px solid #c49b5738; color:#f6f1e7; transition:background .3s,padding .35s var(--pp-ease),color .3s; }
-.sba-portal-page .pp-index-icon { display:grid; place-items:center; width:40px; height:40px; border-radius:10px; color:#ead3a3; border:1px solid #c49b5766; background:#c49b5716; transition:transform .4s var(--pp-ease),background .3s,color .3s; }
-.sba-portal-page .pp-index-icon svg { width:21px; height:21px; }
-.sba-portal-page .pp-hero-index a strong { display:block; font-size:.95rem; line-height:1.4; }
-.sba-portal-page .pp-hero-index a small { display:block; color:#c6c2b9; margin-top:4px; font-size:.79rem; line-height:1.5; }
-.sba-portal-page .pp-hero-index > a > svg { width:19px; height:19px; color:#e5c17b; transition:transform .35s var(--pp-ease); }
-.sba-portal-page .pp-hero-foot { display:flex; align-items:center; justify-content:space-between; gap:12px; border-top:1px solid #c49b5740; padding-block:15px; color:#c5bda9; font-size:.73rem; letter-spacing:.035em; }
-@media(hover:hover) and (pointer:fine) {
- .sba-portal-page .pp-hero h1:hover::after { width:min(260px,80%); }
- .sba-portal-page .pp-hero-index > a:hover { background:#c49b5710; padding-inline:6px; color:#ffe8b8; }
- .sba-portal-page .pp-hero-index > a:hover .pp-index-icon { transform:rotate(-7deg) scale(1.08); background:#ead3a3; color:#201b13; }
- .sba-portal-page .pp-hero-index > a:hover > svg { transform:translateX(4px); }
- .sba-portal-page .pp-title:hover { color:var(--pp-key); transform:translateY(-2px); }
- .sba-portal-page .pp-title:hover::after { width:min(200px,85%); box-shadow:0 0 12px #c49b5740; }
-}
-
-/* CMS CONTRACT — selectors mirror listas.ts, not a static snapshot. */
-.sba-portal-page :is(.pp-cms,.pp-latest) { min-width:0; }
-.sba-portal-page .pp-cms > nav[aria-label="Encontre o seu tema"] { margin:0 0 34px; padding:0 0 22px; border-bottom:1px solid var(--pp-edge); }
-.sba-portal-page .pp-cms > nav ul { padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:10px; }
-.sba-portal-page .pp-cms > nav a { display:inline-flex; align-items:center; gap:10px; min-height:44px; padding:9px 16px; border:1px solid #b3945d80; border-radius:99px; color:var(--pp-key); background:#fffdfa; font-size:.85rem; font-weight:650; transition:background .3s,color .3s,border-color .3s,transform .35s var(--pp-ease); }
-.sba-portal-page .pp-cms > nav a::after { content:"↓"; font-size:1.05rem; }
-.sba-portal-page .pp-cms > nav a:is(:hover,:focus-visible) { color:#fff8e8; background:#362b1b; border-color:#362b1b; }
-.sba-portal-page .pp-cms > nav a:active { transform:scale(.97); }
-/* Each nucleus: short editorial heading on the left, its actual guides on the right.
- * Works with a variable number of guides, without selecting any legal-area slug. */
-.sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2.85fr); column-gap:clamp(22px,3.4vw,46px); row-gap:10px; align-items:start; border-bottom:1px solid var(--pp-edge); padding:0 0 34px; margin:0 0 34px; }
-.sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) > h3 { grid-column:1; grid-row:1; font:500 clamp(1.52rem,2.3vw,2.15rem)/1.2 var(--pp-serif); color:var(--pp-text); letter-spacing:-.025em; }
-.sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) > h3::before { content:""; display:block; width:30px; height:2px; background:var(--pp-gold); margin-bottom:13px; }
-.sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) > p { grid-column:1; grid-row:2; align-self:start; color:var(--pp-sub); font-size:.91rem; line-height:1.65; }
-.sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) > .grid { grid-column:2; grid-row:1 / span 3; }
-.sba-portal-page .pp-cms .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; min-width:0; align-items:stretch; }
-.sba-portal-page .pp-cms .grid > a:only-child { grid-column:1/-1; }
-.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block { --pp-card-title:var(--pp-text); --pp-card-bar:.4; --pp-reflect:-125%; position:relative; isolation:isolate; display:flex; flex-direction:column; align-items:flex-start; gap:12px; min-width:0; height:100%; padding:clamp(19px,2.25vw,27px); color:var(--pp-text); background:radial-gradient(ellipse at 100% 0%,var(--pp-glow),transparent 70%),var(--pp-surface); border:1px solid var(--pp-edge); border-radius:var(--pp-radius); box-shadow:0 7px 20px -17px #0006; overflow:hidden; transition:transform .45s var(--pp-ease),border-color .3s,box-shadow .4s,background-color .3s; }
-.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block::before { content:""; position:absolute; inset:0; background:linear-gradient(112deg,transparent 26%,#c49b571d 48%,transparent 70%); z-index:-1; pointer-events:none; transform:translateX(var(--pp-reflect)); transition:transform .8s var(--pp-ease); }
-.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block::after { content:""; position:absolute; inset:auto 18px 0; height:3px; background:linear-gradient(90deg,transparent,var(--pp-gold),var(--pp-metal),transparent); transform:scaleX(var(--pp-card-bar)); transition:transform .5s var(--pp-ease); pointer-events:none; }
-.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block > span:first-child { color:var(--pp-key); font-size:.69rem; font-weight:700; letter-spacing:.11em; text-transform:uppercase; line-height:1.45; }
-.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block > h3 { font:500 clamp(1.2rem,1.65vw,1.52rem)/1.3 var(--pp-serif); color:var(--pp-card-title); letter-spacing:-.015em; transform-origin:left center; transition:color .35s,transform .45s var(--pp-ease); }
-.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block > h3::after { content:""; display:block; width:40px; height:2px; margin-top:12px; background:linear-gradient(90deg,var(--pp-gold),transparent); transition:width .55s var(--pp-ease); }
-.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block > p { color:var(--pp-sub); font-size:.91rem; line-height:1.7; }
-.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block > span:last-child { display:inline-flex; align-items:center; margin-top:auto; color:var(--pp-key); font-size:.84rem; font-weight:700; line-height:1.45; padding-top:7px; transition:transform .35s var(--pp-ease),color .3s; }
-.sba-portal-page .pp-cms > #sba-ferramentas a.group.block { border-color:#b3945d; }
-.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block:focus-visible { --pp-card-bar:1; border-color:#b3945d; }
-@media(hover:hover) and (pointer:fine) {
- .sba-portal-page :is(.pp-cms,.pp-latest) a.group.block:hover { --pp-card-bar:1; --pp-reflect:125%; --pp-card-title:var(--pp-key); transform:translateY(-5px); border-color:#b3945d; box-shadow:var(--pp-shadow); }
- .sba-portal-page :is(.pp-cms,.pp-latest) a.group.block:hover > h3 { transform:scale(1.025); }
- .sba-portal-page :is(.pp-cms,.pp-latest) a.group.block:hover > h3::after { width:min(160px,85%); }
- .sba-portal-page :is(.pp-cms,.pp-latest) a.group.block:hover > span:last-child { transform:translateX(4px); }
-}
-.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block:active { --pp-card-bar:1; border-color:var(--pp-gold); transform:scale(.99); }
-/* Publicações por tema: native details from the CMS. */
-.sba-portal-page .pp-cms > #sba-publicacoes-por-tema { padding:24px 0 0; }
-.sba-portal-page .pp-cms > #sba-publicacoes-por-tema > h3 { font:500 clamp(1.45rem,2.2vw,2rem)/1.2 var(--pp-serif); margin-bottom:19px; }
-.sba-portal-page :is(.pp-cms,.pp-faq) details { position:relative; border:1px solid var(--pp-edge); border-radius:13px; background:var(--pp-surface); margin-bottom:10px; transition:background .3s,border-color .3s,box-shadow .35s; }
-.sba-portal-page :is(.pp-cms,.pp-faq) summary { display:flex; align-items:center; justify-content:space-between; gap:14px; padding:16px 19px; min-height:65px; list-style:none; cursor:pointer; color:var(--pp-text); font-size:.97rem; font-weight:650; line-height:1.5; transition:color .3s,background .3s; }
-.sba-portal-page :is(.pp-cms,.pp-faq) summary::-webkit-details-marker { display:none; }
-.sba-portal-page .pp-cms summary::after { content:""; width:11px; height:11px; flex:0 0 11px; border-right:2px solid var(--pp-key); border-bottom:2px solid var(--pp-key); transform:rotate(45deg) translateY(-3px); transition:transform .4s var(--pp-ease); margin:0 6px; }
-.sba-portal-page .pp-cms details[open] summary::after { transform:rotate(225deg) translateY(-3px); }
-.sba-portal-page :is(.pp-cms,.pp-faq) details[open] { border-color:#b3945d; background:var(--pp-surface-alt); box-shadow:var(--pp-shadow); }
-.sba-portal-page .pp-cms details ul { list-style:none; padding:0 17px 15px; margin:0; }
-.sba-portal-page .pp-cms details li + li { border-top:1px solid var(--pp-edge); }
-.sba-portal-page .pp-cms details li a { display:block; color:var(--pp-key); padding:12px 8px; font-size:.9rem; text-decoration:underline; text-underline-offset:3px; line-height:1.6; }
-.sba-portal-page .pp-cms details li a:hover { color:var(--pp-text); }
-.sba-portal-page .pp-empty { display:none; color:var(--pp-sub); border:1px dashed var(--pp-edge); padding:22px; border-radius:12px; }
-.sba-portal-page .pp-empty a { text-decoration:underline; color:var(--pp-key); }
-@supports selector(:has(a)) {
- .sba-portal-page :is(.pp-cms,.pp-latest):not(:has(> .grid > a, > section .grid > a, > section details a)) > .pp-empty { display:block; }
-}
-
-/* Library: a compact editorial list, visually distinct from the pillar cards. */
-.sba-portal-page .pp-library { background:radial-gradient(ellipse at 12% 0%,#c49b5715,transparent 57%),linear-gradient(135deg,#171717,#111 75%); }
-.sba-portal-page .pp-latest > .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 32px; align-items:stretch; border-top:1px solid var(--pp-edge); }
-.sba-portal-page .pp-latest a.group.block { border:0; border-bottom:1px solid var(--pp-edge); border-radius:0; box-shadow:none; background:transparent; padding:23px 16px 24px 0; gap:10px; }
-.sba-portal-page .pp-latest a.group.block > h3 { font-size:clamp(1.25rem,1.9vw,1.62rem); }
-.sba-portal-page .pp-latest a.group.block > h3::after { margin-top:9px; }
-.sba-portal-page .pp-latest a.group.block::after { inset:auto 0 0; height:2px; }
-.sba-portal-page .pp-library-end { display:flex; justify-content:flex-end; margin-top:27px; }
-@media(hover:hover) and (pointer:fine) {
- .sba-portal-page .pp-latest a.group.block:hover { background:#c49b570b; transform:translateY(-2px); box-shadow:none; }
-}
-
-/* Audience / services: icon-led open rows, not a wall of repeated cards. */
-.sba-portal-page .pp-compact { padding-block:clamp(36px,4.4vw,64px); }
-.sba-portal-page .pp-audience { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; border-block:1px solid var(--pp-edge); }
-.sba-portal-page .pp-person { padding:24px 20px; min-width:0; transition:background .35s; }
-.sba-portal-page .pp-person + .pp-person { border-left:1px solid var(--pp-edge); }
-.sba-portal-page .pp-icon { display:inline-grid; place-items:center; width:48px; height:48px; flex:0 0 48px; color:#765526; border:1px solid #c49b5780; border-radius:12px; background:linear-gradient(145deg,#f3e5cb,#fffdf8); transition:transform .45s var(--pp-ease),background .35s,color .35s; }
-.sba-portal-page .pp-person h3 { margin:14px 0 7px; color:var(--pp-text); font:600 1.1rem/1.35 var(--pp-sans); }
-.sba-portal-page :is(.pp-person,.pp-service) p { color:var(--pp-sub); font-size:.91rem; line-height:1.7; }
-.sba-portal-page .pp-services-band { background:#fffdfa; }
-.sba-portal-page .pp-services { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--pp-edge); }
-.sba-portal-page .pp-service { display:flex; flex-direction:column; min-width:0; gap:11px; padding:24px 24px 26px; border-bottom:1px solid var(--pp-edge); position:relative; transition:background .4s,box-shadow .4s; }
-.sba-portal-page .pp-service:not(:nth-child(3n+1)) { border-left:1px solid var(--pp-edge); }
-.sba-portal-page .pp-service-top { display:flex; justify-content:space-between; align-items:center; gap:12px; }
-.sba-portal-page .pp-ordinal { font-size:.77rem; font-weight:650; letter-spacing:.12em; color:var(--pp-key); font-variant-numeric:tabular-nums; }
-.sba-portal-page .pp-service h3 { font:500 clamp(1.3rem,1.8vw,1.65rem)/1.26 var(--pp-serif); transition:color .35s,transform .4s var(--pp-ease); transform-origin:left; }
-.sba-portal-page .pp-service h3::after { content:""; display:block; width:35px; height:2px; background:linear-gradient(90deg,var(--pp-gold),transparent); margin-top:10px; transition:width .5s var(--pp-ease); }
-.sba-portal-page .pp-text-link { color:var(--pp-key)!important; display:inline-flex; align-items:center; align-self:flex-start; gap:8px; margin-top:auto; padding-block:8px; min-height:44px; font-size:.84rem; font-weight:650; text-decoration:underline!important; text-underline-offset:4px; }
-.sba-portal-page .pp-text-link svg { width:17px; height:17px; transition:transform .35s; }
-@media(hover:hover) and (pointer:fine) {
- .sba-portal-page :is(.pp-person,.pp-service):hover { background:linear-gradient(145deg,#f4ecdd,#fffdfa); }
- .sba-portal-page :is(.pp-person,.pp-service):hover .pp-icon { transform:rotate(-7deg) scale(1.08); background:#e5cc9a; color:#32271a; }
- .sba-portal-page .pp-service:hover h3 { color:var(--pp-key); transform:scale(1.025); }
- .sba-portal-page .pp-service:hover h3::after { width:min(150px,80%); }
- .sba-portal-page .pp-text-link:hover svg { transform:translateX(4px); }
-}
-
-/* Prose and references: readable editorial splits rather than generic cards. */
-.sba-portal-page .pp-editorial-split { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.65fr); align-items:start; gap:clamp(25px,5vw,72px); }
-.sba-portal-page .pp-editorial-split > .pp-section-heading { margin:0; }
-.sba-portal-page .pp-prose { min-width:0; color:var(--pp-sub); font-size:1rem; line-height:1.85; }
-.sba-portal-page .pp-prose p + p { margin-top:18px; }
-.sba-portal-page .pp-prose strong { color:var(--pp-text); font-weight:650; }
-.sba-portal-page .pp-checklist { list-style:none; padding:0; margin:20px 0!important; }
-.sba-portal-page .pp-checklist li { position:relative; padding:13px 0 13px 26px; border-bottom:1px solid var(--pp-edge); }
-.sba-portal-page .pp-checklist li::before { content:""; position:absolute; left:3px; top:20px; width:7px; height:12px; border:solid var(--pp-key); border-width:0 2px 2px 0; transform:rotate(45deg); }
-.sba-portal-page .pp-norms-band { background:#fffdfa; }
-.sba-portal-page .pp-norms { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); border-top:1px solid var(--pp-edge); column-gap:32px; }
-.sba-portal-page .pp-norm { display:grid; grid-template-columns:30px minmax(0,1fr); gap:12px; padding:17px 0; border-bottom:1px solid var(--pp-edge); align-items:start; transition:background .3s; }
-.sba-portal-page .pp-norm p { font-size:.91rem; line-height:1.7; color:var(--pp-sub); }
-.sba-portal-page .pp-norm strong { color:var(--pp-text); font-weight:650; }
-.sba-portal-page .pp-norm .pp-ordinal { margin-top:3px; }
-.sba-portal-page .pp-norm:hover { background:#c49b5709; }
-
-/* FAQ: native disclosure, animated arrow and separate response panel. */
-.sba-portal-page .pp-faq { min-width:0; }
-.sba-portal-page .pp-faq details::before { content:""; position:absolute; left:0; top:14px; bottom:14px; width:3px; background:linear-gradient(var(--pp-gold),var(--pp-key)); border-radius:99px; transform:scaleY(.35); opacity:.55; transition:transform .4s,opacity .3s; pointer-events:none; }
-.sba-portal-page .pp-faq details[open]::before { transform:scaleY(1); opacity:1; }
-.sba-portal-page .pp-toggle-icon { display:grid; place-items:center; width:38px; height:38px; flex:0 0 38px; color:var(--pp-key); border-radius:50%; border:1px solid #c49b5777; background:#c49b5716; transition:transform .45s var(--pp-ease),background .3s,color .3s; }
-.sba-portal-page .pp-toggle-icon svg { width:19px; height:19px; }
-.sba-portal-page .pp-faq details[open] .pp-toggle-icon { transform:rotate(180deg); background:#765526; color:#fffdfa; }
-.sba-portal-page .pp-answer { border:1px solid var(--pp-edge); border-left:3px solid var(--pp-gold); border-radius:5px 10px 10px 5px; margin:0 15px 16px; padding:16px 18px; color:var(--pp-sub); background:var(--pp-surface); font-size:.95rem; line-height:1.8; transition:background .3s,border-color .3s; }
-.sba-portal-page :is(.pp-cms,.pp-faq) details[open] > :is(ul,.pp-answer) { animation:pp-answer .4s var(--pp-ease) both; }
-@keyframes pp-answer { from{opacity:.7; transform:translateY(-5px)} to{opacity:1; transform:none} }
-@media(hover:hover) and (pointer:fine) {
- .sba-portal-page :is(.pp-cms,.pp-faq) details:hover { border-color:#b3945d; box-shadow:var(--pp-shadow); }
- .sba-portal-page :is(.pp-cms,.pp-faq) summary:hover { color:var(--pp-key); background:#c49b5710; }
- .sba-portal-page .pp-faq details:not([open]) summary:hover .pp-toggle-icon { transform:translateY(2px) scale(1.08); }
- .sba-portal-page .pp-answer:hover { border-left-color:#765526; background:#fff; }
-}
-.sba-portal-page :is(.pp-cms,.pp-faq) summary:active { background:#c49b5726; }
-@supports selector(details::details-content) and (interpolate-size:allow-keywords) and (transition-behavior:allow-discrete) {
- .sba-portal-page :is(.pp-cms,.pp-faq) details { interpolate-size:allow-keywords; }
- .sba-portal-page :is(.pp-cms,.pp-faq) details::details-content { block-size:0; opacity:0; overflow:clip; transition:block-size .48s var(--pp-ease),opacity .3s,content-visibility .48s allow-discrete; }
- .sba-portal-page :is(.pp-cms,.pp-faq) details[open]::details-content { block-size:auto; opacity:1; }
- .sba-portal-page :is(.pp-cms,.pp-faq) details[open] > :is(ul,.pp-answer) { animation:none; }
-}
-
-/* Contact and footer. */
-.sba-portal-page .pp-contact { background:radial-gradient(ellipse at 85% 0%,#c49b572d,transparent 60%),#141414; }
-.sba-portal-page .pp-contact-inner { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:30px; align-items:center; }
-.sba-portal-page .pp-contact .pp-section-heading { margin:0; }
-.sba-portal-page .pp-footer { padding-block:34px; background:#0b0b0b; border-top:1px solid #c49b574d; }
-.sba-portal-page .pp-footer-inner { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:24px; }
-.sba-portal-page .pp-footer p { color:#bfbab1; font-size:.78rem; margin-top:14px; }
-.sba-portal-page .pp-footer ul { display:flex; flex-wrap:wrap; gap:10px 20px; }
-.sba-portal-page .pp-footer a:not(.pp-brand) { font-size:.82rem; color:#d9d5cb; display:inline-block; padding:8px 0; }
-.sba-portal-page .pp-footer a:not(.pp-brand):hover { color:#ead3a3; text-decoration:underline; text-underline-offset:4px; }
-
-/* Motion — content remains visible even if motion or scripts are unavailable.
- * Scroll keyframes use scale/translate, while hover uses transform, so the
- * two mechanisms do not overwrite one another. No layout animation on grids. */
-@keyframes pp-enter { from{opacity:.72;translate:0 18px;scale:.985} to{opacity:1;translate:0 0;scale:1} }
-@keyframes pp-hero-in { from{opacity:.65;translate:0 12px} to{opacity:1;translate:0 0} }
-@keyframes pp-reveal-left { from{opacity:.78;translate:-12px 14px} to{opacity:1;translate:0 0} }
-@keyframes pp-reveal-right { from{opacity:.78;translate:12px 14px} to{opacity:1;translate:0 0} }
-@media(prefers-reduced-motion:no-preference) {
- .sba-portal-page .pp-hero-copy { animation:pp-hero-in .65s var(--pp-ease) both; }
- .sba-portal-page .pp-hero-index { animation:pp-hero-in .7s .1s var(--pp-ease) both; }
- @supports (animation-timeline:view()) {
-  .sba-portal-page :is(.pp-section-heading,.pp-cms > section > h3,.pp-cms > section > p,.pp-cms a.group.block,.pp-latest a.group.block,.pp-person,.pp-service,.pp-norm,.pp-faq details,.pp-cms details,.pp-prose,.pp-contact-inner > .pp-button) { animation:pp-enter linear both; animation-timeline:view(); animation-range:entry 0% entry 85%; }
-  @media(min-width:1000px) {
-   .sba-portal-page :is(.pp-cms,.pp-latest) .grid > a.group.block:nth-child(odd) { animation-name:pp-reveal-left; }
-   .sba-portal-page :is(.pp-cms,.pp-latest) .grid > a.group.block:nth-child(even) { animation-name:pp-reveal-right; }
-  }
- }
-}
-/* Fallback enhancement for older engines, only on elements entering the viewport. */
-.sba-portal-page .pp-entered { animation:pp-enter .56s var(--pp-ease) both; }
-@media(prefers-reduced-motion:reduce) {
- .sba-portal-page *, .sba-portal-page *::before, .sba-portal-page *::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
- .sba-portal-page #scrollProgress { transform:none; width:0; }
- @supports (animation-timeline:scroll(root block)) {
-  .sba-portal-page #scrollProgress { animation:pp-progress linear both!important; animation-timeline:scroll(root block)!important; }
- }
- .sba-portal-page :is(a,article,h2,h3):hover { transform:none; }
-}
-
-/* Layout breakpoints — responsive without any utility classes. */
-@media(max-width:1050px) {
- .sba-portal-page { --pp-header:68px; }
- .sba-portal-page .pp-desktop-nav, .sba-portal-page .pp-header-action { display:none; }
- .sba-portal-page .pp-mobile-menu { display:block; margin-left:auto; }
- .sba-portal-page .pp-hero { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:26px; }
- .sba-portal-page .pp-audience { grid-template-columns:repeat(2,minmax(0,1fr)); }
- .sba-portal-page .pp-person:nth-child(odd) { border-left:0; }
- .sba-portal-page .pp-person:nth-child(n+3) { border-top:1px solid var(--pp-edge); }
- .sba-portal-page .pp-services { grid-template-columns:repeat(2,minmax(0,1fr)); }
- .sba-portal-page .pp-service:not(:nth-child(3n+1)) { border-left:0; }
- .sba-portal-page .pp-service:nth-child(even) { border-left:1px solid var(--pp-edge); }
- .sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) { grid-template-columns:minmax(0,1fr) minmax(0,2.3fr); gap:10px 22px; }
-}
-@media(max-width:820px) {
- .sba-portal-page .pp-hero { grid-template-columns:1fr; }
- .sba-portal-page .pp-hero h1 { font-size:clamp(2.75rem,7vw,4.6rem); }
- .sba-portal-page .pp-hero-index { max-width:none; }
- .sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) { display:block; padding-bottom:28px; margin-bottom:28px; }
- .sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) > p { margin:8px 0 16px; }
- .sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) > .grid { margin-top:16px; }
- .sba-portal-page .pp-editorial-split { grid-template-columns:1fr; gap:24px; }
- .sba-portal-page .pp-contact-inner { grid-template-columns:1fr; gap:20px; }
- .sba-portal-page .pp-contact-inner > .pp-button { justify-self:start; }
-}
-@media(max-width:560px) {
- .sba-portal-page { --pp-gutter:clamp(17px,4.8vw,26px); --pp-space:48px; }
- .sba-portal-page .pp-brand { width:155px; }
- .sba-portal-page .pp-header-inner { gap:12px; }
- .sba-portal-page .pp-hero h1 { font-size:clamp(2.5rem,10vw,3.45rem); }
- .sba-portal-page .pp-actions { display:grid; grid-template-columns:1fr; gap:12px; }
- .sba-portal-page .pp-actions > a { width:100%; }
- .sba-portal-page .pp-hero-index { padding:18px; }
- .sba-portal-page .pp-hero-foot { flex-wrap:wrap; gap:3px; }
- .sba-portal-page .pp-cms .grid, .sba-portal-page .pp-latest > .grid { grid-template-columns:1fr; }
- .sba-portal-page .pp-cms > nav a { border-radius:9px; font-size:.79rem; padding-inline:12px; }
- .sba-portal-page .pp-cms > nav ul { gap:8px; }
- .sba-portal-page .pp-latest a.group.block { padding-right:8px; }
- .sba-portal-page .pp-library-end { justify-content:stretch; }
- .sba-portal-page .pp-library-end > a { width:100%; }
- .sba-portal-page .pp-audience { grid-template-columns:1fr; }
- .sba-portal-page .pp-person { display:grid; grid-template-columns:44px minmax(0,1fr); gap:3px 13px; padding:16px 0; align-items:start; }
- .sba-portal-page .pp-person .pp-icon { grid-row:1 / span 2; width:42px; height:42px; }
- .sba-portal-page .pp-person h3 { margin:0; align-self:center; }
- .sba-portal-page .pp-person + .pp-person { border-left:0; border-top:1px solid var(--pp-edge); }
- .sba-portal-page .pp-services, .sba-portal-page .pp-norms { grid-template-columns:1fr; }
- .sba-portal-page .pp-service { padding:20px 0; }
- .sba-portal-page .pp-service:nth-child(even) { border-left:0; }
- .sba-portal-page .pp-title { font-size:clamp(1.95rem,7vw,2.55rem); }
- .sba-portal-page .pp-faq summary, .sba-portal-page .pp-cms summary { padding:14px; font-size:.94rem; gap:10px; }
- .sba-portal-page .pp-answer { margin-inline:12px; padding:13px; }
- .sba-portal-page .pp-contact-inner > .pp-button { width:100%; }
- .sba-portal-page .pp-footer-inner { gap:16px; }
-}
-@media(hover:none),(pointer:coarse) {
- .sba-portal-page :is(.pp-cms,.pp-latest) a.group.block { --pp-card-bar:.8; }
- .sba-portal-page .pp-title::after { width:92px; }
- .sba-portal-page .pp-hero-index > a:active, .sba-portal-page .pp-breadcrumb a:active { background:#c49b5733; }
-}
-@media print {
- .sba-portal-page :is(.pp-header,.pp-progress,.pp-hero-index,.pp-actions,.pp-contact,.pp-library-end,.pp-skip) { display:none!important; }
- .sba-portal-page :is(.pp-dark,.pp-light) { --pp-text:#111; --pp-sub:#333; --pp-key:#664b23; --pp-surface:#fff; --pp-edge:#ccc; color:#111; background:white; }
- .sba-portal-page * { animation:none!important; transform:none!important; translate:none!important; scale:none!important; box-shadow:none!important; }
- .sba-portal-page .pp-section { padding-block:24px; }
- .sba-portal-page .pp-hero h1,.sba-portal-page .pp-hero h1 span,.sba-portal-page .pp-hero-lead,.sba-portal-page .pp-hero-subtitle,.sba-portal-page .pp-hero-lead strong { color:#111; }
- .sba-portal-page :is(article,.pp-norm,details) { break-inside:avoid; }
-}
-
-/* In-page discovery: optional enhancement built exclusively from current CMS links. */
-html.sba-portal-document { scroll-behavior:smooth; }
-.sba-portal-page .pp-nav-link[aria-current="location"] { color:#f3d99e; }
-.sba-portal-page .pp-nav-link[aria-current="location"]::after { transform:scaleX(1); }
-.sba-portal-page [hidden] { display:none!important; }
-.sba-portal-page .pp-search { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.55fr); gap:18px 28px; align-items:center; padding:17px 20px; margin-bottom:24px; background:linear-gradient(120deg,#f0e7d8,#fffdfa 75%); border:1px solid var(--pp-edge); border-radius:13px; }
-.sba-portal-page .pp-search label { display:block; font-weight:700; color:var(--pp-text); font-size:.95rem; }
-.sba-portal-page .pp-search small { display:block; margin-top:3px; color:var(--pp-sub); font-size:.79rem; line-height:1.5; }
-.sba-portal-page .pp-search-field { display:flex; align-items:center; min-width:0; gap:9px; padding:5px 6px 5px 13px; background:#fffdfa; border:1px solid #b3945d; border-radius:9px; transition:box-shadow .3s,border-color .3s; }
-.sba-portal-page .pp-search-field:focus-within { border-color:#765526; box-shadow:0 0 0 3px #c49b5730; }
-.sba-portal-page .pp-search-field > svg { width:19px; height:19px; color:#765526; }
-.sba-portal-page .pp-search-field input { flex:1; min-width:0; width:100%; border:0; background:transparent; color:#202020; min-height:41px; font:inherit; font-size:1rem; padding:6px 0; }
-.sba-portal-page .pp-search-field input:focus { outline:none; }
-.sba-portal-page .pp-search-field input::placeholder { color:#716b63; }
-.sba-portal-page .pp-search-clear { display:inline-grid; place-items:center; flex-shrink:0; width:42px; height:42px; border:0; border-radius:7px; background:#efe5d3; color:#765526; cursor:pointer; }
-.sba-portal-page .pp-search-clear:hover { background:#e5cc9a; }
-.sba-portal-page .pp-search-results { grid-column:1/-1; border-top:1px solid var(--pp-edge); padding-top:12px; }
-.sba-portal-page .pp-search-status { font-size:.84rem; color:var(--pp-sub); margin-bottom:10px; }
-.sba-portal-page .pp-search-results ul { list-style:none; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 14px; }
-.sba-portal-page .pp-search-results li { min-width:0; }
-.sba-portal-page .pp-search-results li a { display:block; position:relative; padding:13px 32px 13px 13px; border:1px solid var(--pp-edge); border-radius:9px; background:#fffdfa; font-size:.91rem; font-weight:600; color:#34291b; transition:background .3s,border-color .3s,transform .3s var(--pp-ease); }
-.sba-portal-page .pp-search-results li a::after { content:'↗'; position:absolute; right:12px; top:13px; color:#765526; }
-.sba-portal-page .pp-search-results li a:hover { background:#f1e8d8; border-color:#b3945d; transform:translateY(-2px); }
-@media(max-width:820px) { .sba-portal-page .pp-search { grid-template-columns:1fr; gap:12px; } }
-@media(max-width:560px) { .sba-portal-page .pp-search { padding:14px; } .sba-portal-page .pp-search-results ul { grid-template-columns:1fr; } }
-@media(prefers-reduced-motion:reduce) { html.sba-portal-document { scroll-behavior:auto!important; } .sba-portal-page .pp-search-results li a:hover { transform:none; } }
-</file>
-
 <file path="src/images/novaslogos/ATUAL/favicon/favicon.svg">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="SBA">
 <defs><linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="30.72" y1="90.614" x2="481.28" y2="421.386"><stop offset="0" stop-color="#EFDCA2"></stop><stop offset="0.22" stop-color="#E2CC83"></stop><stop offset="0.48" stop-color="#D6BD71"></stop><stop offset="0.72" stop-color="#C3A355"></stop><stop offset="1" stop-color="#A8842F"></stop></linearGradient></defs>
@@ -5337,6 +4946,439 @@ article h1 span.destaque-span
 }
 </file>
 
+<file path="src/css/portalpremium.css">
+/* SBA | Portal Premium 1.2 — Editorial knowledge portal.
+ * Standalone stylesheet: import only on body.sba-portal-page.
+ * Static structure: pp-*; CMS output: .pp-cms and .pp-latest wrappers.
+ * No changes inside sba-portal / sba-lista. No dependencies on Tailwind,
+ * Flowbite, AOS, external icon fonts or area-specific content/URLs.
+ */
+.sba-portal-page {
+  --pp-version: 1.2;
+  --pp-black: #0b0b0b; --pp-graphite: #191919; --pp-gold: #c49b57;
+  --pp-champagne: #ead3a3; --pp-metal: #d4af37;
+  --pp-paper: #f7f4ed; --pp-white: #fffdfa; --pp-ink: #202020;
+  --pp-muted: #57534e; --pp-accent: #765526; --pp-line: #ded5c5;
+  --pp-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --pp-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --pp-width: 1240px; --pp-gutter: clamp(20px, 5vw, 64px);
+  --pp-space: clamp(48px, 6vw, 88px); --pp-ease: cubic-bezier(.22,1,.36,1);
+  --pp-header: 76px; --pp-radius: 16px;
+  margin: 0; background: var(--pp-paper); color: var(--pp-ink);
+  font: 400 16px/1.65 var(--pp-sans); -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+.sba-portal-page *, .sba-portal-page *::before, .sba-portal-page *::after { box-sizing: border-box; }
+.sba-portal-page img { display:block; max-width:100%; height:auto; }
+.sba-portal-page svg { width:24px; height:24px; flex-shrink:0; vertical-align:middle; }
+.sba-portal-page a { color:inherit; text-decoration:none; }
+.sba-portal-page :is(h1,h2,h3,p,ul,ol) { margin:0; }
+.sba-portal-page :is(h1,h2,h3) { overflow-wrap:anywhere; }
+.sba-portal-page :is(a,summary,button):focus-visible { outline: 3px solid var(--pp-focus,#87612c); outline-offset: 4px; border-radius:5px; }
+.sba-portal-page :is(section,main,[id^="sba-nucleo-"],#sba-ferramentas,#sba-publicacoes-por-tema) { scroll-margin-top:calc(var(--pp-header) + 18px); }
+.sba-portal-page .pp-shell { width:min(100% - 2 * var(--pp-gutter), var(--pp-width)); margin-inline:auto; min-width:0; }
+.sba-portal-page .pp-light { --pp-text:#202020; --pp-sub:#57534e; --pp-key:#765526; --pp-edge:#dcd1bf; --pp-surface:#fffdfa; --pp-surface-alt:#f1e8d8; --pp-glow:#c49b571c; --pp-shadow:0 18px 42px -25px #6b4d2b60; background:var(--pp-paper); color:var(--pp-text); }
+.sba-portal-page .pp-dark { --pp-text:#f7f2e8; --pp-sub:#c9c5be; --pp-key:#ead3a3; --pp-edge:#c49b574f; --pp-surface:#242424; --pp-surface-alt:#30291e; --pp-glow:#c49b571a; --pp-shadow:0 22px 48px -24px #000c; --pp-focus:#ead3a3; background:var(--pp-graphite); color:var(--pp-text); }
+.sba-portal-page .pp-section { position:relative; padding-block:var(--pp-space); border-top:1px solid var(--pp-edge); }
+.sba-portal-page .pp-section-heading { max-width:780px; margin-bottom:clamp(24px,3.5vw,42px); min-width:0; }
+.sba-portal-page .pp-kicker { color:var(--pp-key,var(--pp-accent)); font-size:.73rem; font-weight:700; text-transform:uppercase; letter-spacing:.14em; line-height:1.5; margin-bottom:14px; }
+.sba-portal-page .pp-title { font:500 clamp(2rem,3.45vw,3.15rem)/1.15 var(--pp-serif); letter-spacing:-.035em; color:var(--pp-text); text-wrap:balance; transition:color .35s,transform .45s var(--pp-ease); }
+.sba-portal-page .pp-title::after { content:""; display:block; margin-top:17px; width:64px; height:2px; background:linear-gradient(90deg,var(--pp-gold),var(--pp-key),transparent); transition:width .55s var(--pp-ease),box-shadow .4s; }
+.sba-portal-page .pp-lead { max-width:68ch; margin-top:15px; color:var(--pp-sub); font-size:1.02rem; line-height:1.75; }
+.sba-portal-page .pp-note { font-size:.85rem; color:var(--pp-sub); margin-top:20px; }
+.sba-portal-page .pp-skip { position:fixed; top:8px; left:12px; z-index:150; transform:translateY(-150%); background:#fffdfa; color:#202020; padding:10px 16px; }
+.sba-portal-page .pp-skip:focus { transform:none; }
+
+/* Reading progress: JS shared by the site is the fallback. CSS uses the root
+ * scroll range when supported. A single visible bar, no second event handler. */
+.sba-portal-page .pp-progress { position:fixed; z-index:120; top:0; left:0; right:0; height:4px; background:#c49b5729; pointer-events:none; }
+.sba-portal-page #scrollProgress { height:100%; width:0; background:linear-gradient(90deg,#906632,#d4af37,#ffe6b0); box-shadow:0 0 12px #d4af3780; transform-origin:left; }
+@supports (animation-timeline: scroll(root block)) {
+  .sba-portal-page #scrollProgress { width:100%!important; animation:pp-progress linear both; animation-timeline:scroll(root block); }
+}
+@keyframes pp-progress { from {transform:scaleX(0)} to {transform:scaleX(1)} }
+
+/* Header: native disclosure for phones, no dependency on Flowbite. */
+.sba-portal-page .pp-header { position:sticky; top:0; z-index:100; color:#f5eee0; background:#111111f7; border-bottom:1px solid #c49b574d; box-shadow:0 10px 24px -18px #000b; }
+.sba-portal-page .pp-header-inner { min-height:var(--pp-header); display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.sba-portal-page .pp-brand { display:inline-flex; align-items:center; flex-shrink:0; width:clamp(155px,17vw,205px); }
+.sba-portal-page .pp-brand img { width:100%; height:auto; }
+.sba-portal-page .pp-desktop-nav ul, .sba-portal-page .pp-mobile-menu ul, .sba-portal-page .pp-footer ul { list-style:none; padding:0; }
+.sba-portal-page .pp-desktop-nav ul { display:flex; align-items:center; gap:clamp(10px,1.4vw,23px); }
+.sba-portal-page .pp-nav-link { position:relative; display:block; padding:12px 2px; color:#e0ddd6; font-size:.84rem; font-weight:550; transition:color .25s; }
+.sba-portal-page .pp-nav-link::after { content:""; position:absolute; bottom:5px; left:0; width:100%; height:1px; background:#e5c17b; transform:scaleX(0); transform-origin:left; transition:transform .35s var(--pp-ease); }
+.sba-portal-page .pp-nav-link:is(:hover,:focus-visible) { color:#f3d99e; }
+.sba-portal-page .pp-nav-link:is(:hover,:focus-visible)::after { transform:scaleX(1); }
+.sba-portal-page .pp-mobile-menu { display:none; }
+.sba-portal-page .pp-mobile-menu summary { display:flex; align-items:center; gap:8px; padding:10px 13px; border:1px solid #c49b5770; border-radius:10px; color:#ead3a3; cursor:pointer; font-size:.86rem; font-weight:650; list-style:none; min-height:46px; }
+.sba-portal-page .pp-mobile-menu summary::-webkit-details-marker { display:none; }
+.sba-portal-page .pp-mobile-menu[open] summary { background:#c49b5726; }
+.sba-portal-page .pp-mobile-menu nav { position:absolute; inset:100% 0 auto; background:#181818; border-bottom:1px solid #c49b5770; padding:12px var(--pp-gutter) 24px; max-height:calc(100vh - var(--pp-header)); max-height:calc(100dvh - var(--pp-header)); overflow:auto; box-shadow:0 22px 40px #0006; }
+.sba-portal-page .pp-mobile-menu nav a.pp-nav-link { padding:12px 4px; border-bottom:1px solid #ffffff18; min-height:44px; }
+.sba-portal-page .pp-mobile-menu nav .pp-button { margin-top:16px; width:100%; }
+
+/* Buttons: metallic reflection and inset relief; normal, focus, touch. */
+.sba-portal-page .pp-button { position:relative; display:inline-flex; align-items:center; justify-content:center; gap:11px; min-height:49px; max-width:100%; padding:12px 20px; border:1px solid #c49b5788; border-radius:10px; font-weight:650; font-size:.89rem; line-height:1.4; overflow:hidden; text-align:center; transition:transform .35s var(--pp-ease),background-position .65s var(--pp-ease),background-color .3s,border-color .3s,box-shadow .35s; }
+.sba-portal-page .pp-button svg { width:20px; height:20px; transition:transform .35s var(--pp-ease); }
+.sba-portal-page .pp-button--gold { color:#19140c; background:linear-gradient(110deg,#c49b57,#ecd1a0 42%,#f9e6b9 52%,#c49b57 84%); background-size:220% 100%; background-position:0 50%; box-shadow:inset 0 1px #fff8,0 3px #8c6633,0 12px 25px -18px #d4af37; }
+.sba-portal-page .pp-button--gold::before { content:""; position:absolute; inset:0; background:linear-gradient(115deg,transparent 27%,#fff8 50%,transparent 73%); transform:translateX(-120%); transition:transform .7s var(--pp-ease); pointer-events:none; }
+.sba-portal-page .pp-button--outline { color:var(--pp-key,#ead3a3); background:#c49b570b; }
+.sba-portal-page .pp-header-action .pp-button { min-height:43px; padding:9px 16px; }
+.sba-portal-page .pp-actions { display:flex; flex-wrap:wrap; gap:13px; margin-top:28px; }
+.sba-portal-page .pp-button:active { transform:scale(.98); box-shadow:inset 0 2px 8px #0003; }
+@media(hover:hover) and (pointer:fine) {
+  .sba-portal-page .pp-button:hover { transform:translateY(-4px); border-color:#e5c17b; box-shadow:0 16px 30px -15px #b18a47aa; }
+  .sba-portal-page .pp-button--gold:hover { background-position:100% 50%; box-shadow:inset 0 1px #fff9,0 4px #8c6633,0 17px 30px -12px #c49b5780; }
+  .sba-portal-page .pp-button--gold:hover::before { transform:translateX(120%); }
+  .sba-portal-page .pp-button--outline:hover { background:#c49b5726; }
+  .sba-portal-page .pp-button:hover svg { transform:translateX(3px) rotate(-5deg); }
+}
+
+/* Hero: editorial masthead + useful navigation, no promotional metrics. */
+.sba-portal-page .pp-hero-band { background:radial-gradient(ellipse at 90% 0%,#c49b571d,transparent 58%),linear-gradient(135deg,#0b0b0b,#1c1c1c 75%,#111); }
+.sba-portal-page .pp-breadcrumb { padding-block:18px 0; }
+.sba-portal-page .pp-breadcrumb ol { list-style:none; padding:0; display:flex; align-items:center; flex-wrap:wrap; gap:6px; font-size:.76rem; }
+.sba-portal-page .pp-breadcrumb li { color:#c49b57; }
+.sba-portal-page .pp-breadcrumb :is(a,[aria-current]) { display:inline-flex; align-items:center; min-height:35px; border:1px solid #c49b5733; border-radius:8px; padding:5px 12px; color:#dedbd4; transition:background .3s,border-color .3s; }
+.sba-portal-page .pp-breadcrumb [aria-current] { color:#ead3a3; background:#c49b5715; border-color:#c49b5766; font-weight:650; }
+.sba-portal-page .pp-breadcrumb a:is(:hover,:focus-visible) { background:#c49b5720; border-color:#c49b57; }
+.sba-portal-page .pp-hero { display:grid; grid-template-columns:minmax(0,1.46fr) minmax(0,1fr); align-items:center; gap:clamp(26px,5vw,72px); padding-block:clamp(32px,5vw,68px) clamp(32px,5vw,60px); }
+.sba-portal-page .pp-hero-copy { min-width:0; }
+.sba-portal-page .pp-hero h1 { font:500 clamp(3rem,5.6vw,5.3rem)/1.03 var(--pp-serif); letter-spacing:-.055em; color:#f7f2e8; text-wrap:balance; }
+.sba-portal-page .pp-hero h1 span { display:block; color:#ead3a3; }
+.sba-portal-page .pp-hero h1::after { content:""; display:block; width:80px; height:2px; background:linear-gradient(90deg,#d4af37,#ead3a3,transparent); margin-top:22px; transition:width .65s var(--pp-ease); }
+.sba-portal-page .pp-hero-subtitle { margin-top:20px; font-size:1.02rem; color:#ead3a3; font-weight:550; }
+.sba-portal-page .pp-hero-lead { margin-top:13px; max-width:65ch; line-height:1.8; color:#d0cbc1; font-size:clamp(.97rem,1.15vw,1.07rem); }
+.sba-portal-page .pp-hero-lead strong { color:#f8f1e5; font-weight:650; }
+.sba-portal-page .pp-hero-index { min-width:0; align-self:center; padding:clamp(18px,2.5vw,30px); border:1px solid #c49b5755; border-radius:18px; background:linear-gradient(145deg,#292929,#151515 85%); box-shadow:0 24px 60px -30px #000c,inset 0 1px #ffffff0d; }
+.sba-portal-page .pp-hero-index h2 { font:500 clamp(1.65rem,2.4vw,2.2rem)/1.2 var(--pp-serif); color:#f5ead7; letter-spacing:-.025em; }
+.sba-portal-page .pp-hero-index > p:not(.pp-kicker) { color:#c9c5be; font-size:.91rem; margin:8px 0 14px; }
+.sba-portal-page .pp-hero-index > a { display:grid; grid-template-columns:42px minmax(0,1fr) 21px; align-items:center; gap:12px; padding:15px 0; border-top:1px solid #c49b5738; color:#f6f1e7; transition:background .3s,padding .35s var(--pp-ease),color .3s; }
+.sba-portal-page .pp-index-icon { display:grid; place-items:center; width:40px; height:40px; border-radius:10px; color:#ead3a3; border:1px solid #c49b5766; background:#c49b5716; transition:transform .4s var(--pp-ease),background .3s,color .3s; }
+.sba-portal-page .pp-index-icon svg { width:21px; height:21px; }
+.sba-portal-page .pp-hero-index a strong { display:block; font-size:.95rem; line-height:1.4; }
+.sba-portal-page .pp-hero-index a small { display:block; color:#c6c2b9; margin-top:4px; font-size:.79rem; line-height:1.5; }
+.sba-portal-page .pp-hero-index > a > svg { width:19px; height:19px; color:#e5c17b; transition:transform .35s var(--pp-ease); }
+.sba-portal-page .pp-hero-foot { display:flex; align-items:center; justify-content:space-between; gap:12px; border-top:1px solid #c49b5740; padding-block:15px; color:#c5bda9; font-size:.73rem; letter-spacing:.035em; }
+@media(hover:hover) and (pointer:fine) {
+ .sba-portal-page .pp-hero h1:hover::after { width:min(260px,80%); }
+ .sba-portal-page .pp-hero-index > a:hover { background:#c49b5710; padding-inline:6px; color:#ffe8b8; }
+ .sba-portal-page .pp-hero-index > a:hover .pp-index-icon { transform:rotate(-7deg) scale(1.08); background:#ead3a3; color:#201b13; }
+ .sba-portal-page .pp-hero-index > a:hover > svg { transform:translateX(4px); }
+ .sba-portal-page .pp-title:hover { color:var(--pp-key); transform:translateY(-2px); }
+ .sba-portal-page .pp-title:hover::after { width:min(200px,85%); box-shadow:0 0 12px #c49b5740; }
+}
+
+/* CMS CONTRACT — selectors mirror listas.ts, not a static snapshot. */
+.sba-portal-page :is(.pp-cms,.pp-latest) { min-width:0; }
+.sba-portal-page .pp-cms > nav[aria-label="Encontre o seu tema"] { margin:0 0 34px; padding:0 0 22px; border-bottom:1px solid var(--pp-edge); }
+.sba-portal-page .pp-cms > nav ul { padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:10px; }
+.sba-portal-page .pp-cms > nav a { display:inline-flex; align-items:center; gap:10px; min-height:44px; padding:9px 16px; border:1px solid #b3945d80; border-radius:99px; color:var(--pp-key); background:#fffdfa; font-size:.85rem; font-weight:650; transition:background .3s,color .3s,border-color .3s,transform .35s var(--pp-ease); }
+.sba-portal-page .pp-cms > nav a::after { content:"↓"; font-size:1.05rem; }
+.sba-portal-page .pp-cms > nav a:is(:hover,:focus-visible) { color:#fff8e8; background:#362b1b; border-color:#362b1b; }
+.sba-portal-page .pp-cms > nav a:active { transform:scale(.97); }
+/* Each nucleus: short editorial heading on the left, its actual guides on the right.
+ * Works with a variable number of guides, without selecting any legal-area slug. */
+.sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2.85fr); column-gap:clamp(22px,3.4vw,46px); row-gap:10px; align-items:start; border-bottom:1px solid var(--pp-edge); padding:0 0 34px; margin:0 0 34px; }
+.sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) > h3 { grid-column:1; grid-row:1; font:500 clamp(1.52rem,2.3vw,2.15rem)/1.2 var(--pp-serif); color:var(--pp-text); letter-spacing:-.025em; }
+.sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) > h3::before { content:""; display:block; width:30px; height:2px; background:var(--pp-gold); margin-bottom:13px; }
+.sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) > p { grid-column:1; grid-row:2; align-self:start; color:var(--pp-sub); font-size:.91rem; line-height:1.65; }
+.sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) > .grid { grid-column:2; grid-row:1 / span 3; }
+.sba-portal-page .pp-cms .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; min-width:0; align-items:stretch; }
+.sba-portal-page .pp-cms .grid > a:only-child { grid-column:1/-1; }
+.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block { --pp-card-title:var(--pp-text); --pp-card-bar:.4; --pp-reflect:-125%; position:relative; isolation:isolate; display:flex; flex-direction:column; align-items:flex-start; gap:12px; min-width:0; height:100%; padding:clamp(19px,2.25vw,27px); color:var(--pp-text); background:radial-gradient(ellipse at 100% 0%,var(--pp-glow),transparent 70%),var(--pp-surface); border:1px solid var(--pp-edge); border-radius:var(--pp-radius); box-shadow:0 7px 20px -17px #0006; overflow:hidden; transition:transform .45s var(--pp-ease),border-color .3s,box-shadow .4s,background-color .3s; }
+.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block::before { content:""; position:absolute; inset:0; background:linear-gradient(112deg,transparent 26%,#c49b571d 48%,transparent 70%); z-index:-1; pointer-events:none; transform:translateX(var(--pp-reflect)); transition:transform .8s var(--pp-ease); }
+.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block::after { content:""; position:absolute; inset:auto 18px 0; height:3px; background:linear-gradient(90deg,transparent,var(--pp-gold),var(--pp-metal),transparent); transform:scaleX(var(--pp-card-bar)); transition:transform .5s var(--pp-ease); pointer-events:none; }
+.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block > span:first-child { color:var(--pp-key); font-size:.69rem; font-weight:700; letter-spacing:.11em; text-transform:uppercase; line-height:1.45; }
+.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block > h3 { font:500 clamp(1.2rem,1.65vw,1.52rem)/1.3 var(--pp-serif); color:var(--pp-card-title); letter-spacing:-.015em; transform-origin:left center; transition:color .35s,transform .45s var(--pp-ease); }
+.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block > h3::after { content:""; display:block; width:40px; height:2px; margin-top:12px; background:linear-gradient(90deg,var(--pp-gold),transparent); transition:width .55s var(--pp-ease); }
+.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block > p { color:var(--pp-sub); font-size:.91rem; line-height:1.7; }
+.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block > span:last-child { display:inline-flex; align-items:center; margin-top:auto; color:var(--pp-key); font-size:.84rem; font-weight:700; line-height:1.45; padding-top:7px; transition:transform .35s var(--pp-ease),color .3s; }
+.sba-portal-page .pp-cms > #sba-ferramentas a.group.block { border-color:#b3945d; }
+.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block:focus-visible { --pp-card-bar:1; border-color:#b3945d; }
+@media(hover:hover) and (pointer:fine) {
+ .sba-portal-page :is(.pp-cms,.pp-latest) a.group.block:hover { --pp-card-bar:1; --pp-reflect:125%; --pp-card-title:var(--pp-key); transform:translateY(-5px); border-color:#b3945d; box-shadow:var(--pp-shadow); }
+ .sba-portal-page :is(.pp-cms,.pp-latest) a.group.block:hover > h3 { transform:scale(1.025); }
+ .sba-portal-page :is(.pp-cms,.pp-latest) a.group.block:hover > h3::after { width:min(160px,85%); }
+ .sba-portal-page :is(.pp-cms,.pp-latest) a.group.block:hover > span:last-child { transform:translateX(4px); }
+}
+.sba-portal-page :is(.pp-cms,.pp-latest) a.group.block:active { --pp-card-bar:1; border-color:var(--pp-gold); transform:scale(.99); }
+/* Publicações por tema: native details from the CMS. */
+.sba-portal-page .pp-cms > #sba-publicacoes-por-tema { padding:24px 0 0; }
+.sba-portal-page .pp-cms > #sba-publicacoes-por-tema > h3 { font:500 clamp(1.45rem,2.2vw,2rem)/1.2 var(--pp-serif); margin-bottom:19px; }
+.sba-portal-page :is(.pp-cms,.pp-faq) details { position:relative; border:1px solid var(--pp-edge); border-radius:13px; background:var(--pp-surface); margin-bottom:10px; transition:background .3s,border-color .3s,box-shadow .35s; }
+.sba-portal-page :is(.pp-cms,.pp-faq) summary { display:flex; align-items:center; justify-content:space-between; gap:14px; padding:16px 19px; min-height:65px; list-style:none; cursor:pointer; color:var(--pp-text); font-size:.97rem; font-weight:650; line-height:1.5; transition:color .3s,background .3s; }
+.sba-portal-page :is(.pp-cms,.pp-faq) summary::-webkit-details-marker { display:none; }
+.sba-portal-page .pp-cms summary::after { content:""; width:11px; height:11px; flex:0 0 11px; border-right:2px solid var(--pp-key); border-bottom:2px solid var(--pp-key); transform:rotate(45deg) translateY(-3px); transition:transform .4s var(--pp-ease); margin:0 6px; }
+.sba-portal-page .pp-cms details[open] summary::after { transform:rotate(225deg) translateY(-3px); }
+.sba-portal-page :is(.pp-cms,.pp-faq) details[open] { border-color:#b3945d; background:var(--pp-surface-alt); box-shadow:var(--pp-shadow); }
+.sba-portal-page .pp-cms details ul { list-style:none; padding:0 17px 15px; margin:0; }
+.sba-portal-page .pp-cms details li + li { border-top:1px solid var(--pp-edge); }
+.sba-portal-page .pp-cms details li a { display:block; color:var(--pp-key); padding:12px 8px; font-size:.9rem; text-decoration:underline; text-underline-offset:3px; line-height:1.6; }
+.sba-portal-page .pp-cms details li a:hover { color:var(--pp-text); }
+.sba-portal-page .pp-empty { display:none; color:var(--pp-sub); border:1px dashed var(--pp-edge); padding:22px; border-radius:12px; }
+.sba-portal-page .pp-empty a { text-decoration:underline; color:var(--pp-key); }
+@supports selector(:has(a)) {
+ .sba-portal-page :is(.pp-cms,.pp-latest):not(:has(> .grid > a, > section .grid > a, > section details a)) > .pp-empty { display:block; }
+}
+
+/* Library: a compact editorial list, visually distinct from the pillar cards. */
+.sba-portal-page .pp-library { background:radial-gradient(ellipse at 12% 0%,#c49b5715,transparent 57%),linear-gradient(135deg,#171717,#111 75%); }
+.sba-portal-page .pp-latest > .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 32px; align-items:stretch; border-top:1px solid var(--pp-edge); }
+.sba-portal-page .pp-latest a.group.block { border:0; border-bottom:1px solid var(--pp-edge); border-radius:0; box-shadow:none; background:transparent; padding:23px 16px 24px 0; gap:10px; }
+.sba-portal-page .pp-latest a.group.block > h3 { font-size:clamp(1.25rem,1.9vw,1.62rem); }
+.sba-portal-page .pp-latest a.group.block > h3::after { margin-top:9px; }
+.sba-portal-page .pp-latest a.group.block::after { inset:auto 0 0; height:2px; }
+.sba-portal-page .pp-library-end { display:flex; justify-content:flex-end; margin-top:27px; }
+@media(hover:hover) and (pointer:fine) {
+ .sba-portal-page .pp-latest a.group.block:hover { background:#c49b570b; transform:translateY(-2px); box-shadow:none; }
+}
+
+/* Audience / services: icon-led open rows, not a wall of repeated cards. */
+.sba-portal-page .pp-compact { padding-block:clamp(36px,4.4vw,64px); }
+.sba-portal-page .pp-audience { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; border-block:1px solid var(--pp-edge); }
+.sba-portal-page .pp-person { padding:24px 20px; min-width:0; transition:background .35s; }
+.sba-portal-page .pp-person + .pp-person { border-left:1px solid var(--pp-edge); }
+.sba-portal-page .pp-icon { display:inline-grid; place-items:center; width:48px; height:48px; flex:0 0 48px; color:#765526; border:1px solid #c49b5780; border-radius:12px; background:linear-gradient(145deg,#f3e5cb,#fffdf8); transition:transform .45s var(--pp-ease),background .35s,color .35s; }
+.sba-portal-page .pp-person h3 { margin:14px 0 7px; color:var(--pp-text); font:600 1.1rem/1.35 var(--pp-sans); }
+.sba-portal-page :is(.pp-person,.pp-service) p { color:var(--pp-sub); font-size:.91rem; line-height:1.7; }
+.sba-portal-page .pp-services-band { background:#fffdfa; }
+.sba-portal-page .pp-services { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--pp-edge); }
+.sba-portal-page .pp-service { display:flex; flex-direction:column; min-width:0; gap:11px; padding:24px 24px 26px; border-bottom:1px solid var(--pp-edge); position:relative; transition:background .4s,box-shadow .4s; }
+.sba-portal-page .pp-service:not(:nth-child(3n+1)) { border-left:1px solid var(--pp-edge); }
+.sba-portal-page .pp-service-top { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.sba-portal-page .pp-ordinal { font-size:.77rem; font-weight:650; letter-spacing:.12em; color:var(--pp-key); font-variant-numeric:tabular-nums; }
+.sba-portal-page .pp-service h3 { font:500 clamp(1.3rem,1.8vw,1.65rem)/1.26 var(--pp-serif); transition:color .35s,transform .4s var(--pp-ease); transform-origin:left; }
+.sba-portal-page .pp-service h3::after { content:""; display:block; width:35px; height:2px; background:linear-gradient(90deg,var(--pp-gold),transparent); margin-top:10px; transition:width .5s var(--pp-ease); }
+.sba-portal-page .pp-text-link { color:var(--pp-key)!important; display:inline-flex; align-items:center; align-self:flex-start; gap:8px; margin-top:auto; padding-block:8px; min-height:44px; font-size:.84rem; font-weight:650; text-decoration:underline!important; text-underline-offset:4px; }
+.sba-portal-page .pp-text-link svg { width:17px; height:17px; transition:transform .35s; }
+@media(hover:hover) and (pointer:fine) {
+ .sba-portal-page :is(.pp-person,.pp-service):hover { background:linear-gradient(145deg,#f4ecdd,#fffdfa); }
+ .sba-portal-page :is(.pp-person,.pp-service):hover .pp-icon { transform:rotate(-7deg) scale(1.08); background:#e5cc9a; color:#32271a; }
+ .sba-portal-page .pp-service:hover h3 { color:var(--pp-key); transform:scale(1.025); }
+ .sba-portal-page .pp-service:hover h3::after { width:min(150px,80%); }
+ .sba-portal-page .pp-text-link:hover svg { transform:translateX(4px); }
+}
+
+/* Prose and references: readable editorial splits rather than generic cards. */
+.sba-portal-page .pp-editorial-split { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.65fr); align-items:start; gap:clamp(25px,5vw,72px); }
+.sba-portal-page .pp-editorial-split > .pp-section-heading { margin:0; }
+.sba-portal-page .pp-prose { min-width:0; color:var(--pp-sub); font-size:1rem; line-height:1.85; }
+.sba-portal-page .pp-prose p + p { margin-top:18px; }
+.sba-portal-page .pp-prose strong { color:var(--pp-text); font-weight:650; }
+.sba-portal-page .pp-checklist { list-style:none; padding:0; margin:20px 0!important; }
+.sba-portal-page .pp-checklist li { position:relative; padding:13px 0 13px 26px; border-bottom:1px solid var(--pp-edge); }
+.sba-portal-page .pp-checklist li::before { content:""; position:absolute; left:3px; top:20px; width:7px; height:12px; border:solid var(--pp-key); border-width:0 2px 2px 0; transform:rotate(45deg); }
+.sba-portal-page .pp-norms-band { background:#fffdfa; }
+.sba-portal-page .pp-norms { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); border-top:1px solid var(--pp-edge); column-gap:32px; }
+.sba-portal-page .pp-norm { display:grid; grid-template-columns:30px minmax(0,1fr); gap:12px; padding:17px 0; border-bottom:1px solid var(--pp-edge); align-items:start; transition:background .3s; }
+.sba-portal-page .pp-norm p { font-size:.91rem; line-height:1.7; color:var(--pp-sub); }
+.sba-portal-page .pp-norm strong { color:var(--pp-text); font-weight:650; }
+.sba-portal-page .pp-norm .pp-ordinal { margin-top:3px; }
+.sba-portal-page .pp-norm:hover { background:#c49b5709; }
+
+/* FAQ: native disclosure, animated arrow and separate response panel. */
+.sba-portal-page .pp-faq { min-width:0; }
+.sba-portal-page .pp-faq details::before { content:""; position:absolute; left:0; top:14px; bottom:14px; width:3px; background:linear-gradient(var(--pp-gold),var(--pp-key)); border-radius:99px; transform:scaleY(.35); opacity:.55; transition:transform .4s,opacity .3s; pointer-events:none; }
+.sba-portal-page .pp-faq details[open]::before { transform:scaleY(1); opacity:1; }
+.sba-portal-page .pp-toggle-icon { display:grid; place-items:center; width:38px; height:38px; flex:0 0 38px; color:var(--pp-key); border-radius:50%; border:1px solid #c49b5777; background:#c49b5716; transition:transform .45s var(--pp-ease),background .3s,color .3s; }
+.sba-portal-page .pp-toggle-icon svg { width:19px; height:19px; }
+.sba-portal-page .pp-faq details[open] .pp-toggle-icon { transform:rotate(180deg); background:#765526; color:#fffdfa; }
+.sba-portal-page .pp-answer { border:1px solid var(--pp-edge); border-left:3px solid var(--pp-gold); border-radius:5px 10px 10px 5px; margin:0 15px 16px; padding:16px 18px; color:var(--pp-sub); background:var(--pp-surface); font-size:.95rem; line-height:1.8; transition:background .3s,border-color .3s; }
+.sba-portal-page :is(.pp-cms,.pp-faq) details[open] > :is(ul,.pp-answer) { animation:pp-answer .4s var(--pp-ease) both; }
+@keyframes pp-answer { from{opacity:.7; transform:translateY(-5px)} to{opacity:1; transform:none} }
+@media(hover:hover) and (pointer:fine) {
+ .sba-portal-page :is(.pp-cms,.pp-faq) details:hover { border-color:#b3945d; box-shadow:var(--pp-shadow); }
+ .sba-portal-page :is(.pp-cms,.pp-faq) summary:hover { color:var(--pp-key); background:#c49b5710; }
+ .sba-portal-page .pp-faq details:not([open]) summary:hover .pp-toggle-icon { transform:translateY(2px) scale(1.08); }
+ .sba-portal-page .pp-answer:hover { border-left-color:#765526; background:#fff; }
+}
+.sba-portal-page :is(.pp-cms,.pp-faq) summary:active { background:#c49b5726; }
+@supports selector(details::details-content) and (interpolate-size:allow-keywords) and (transition-behavior:allow-discrete) {
+ .sba-portal-page :is(.pp-cms,.pp-faq) details { interpolate-size:allow-keywords; }
+ .sba-portal-page :is(.pp-cms,.pp-faq) details::details-content { block-size:0; opacity:0; overflow:clip; transition:block-size .48s var(--pp-ease),opacity .3s,content-visibility .48s allow-discrete; }
+ .sba-portal-page :is(.pp-cms,.pp-faq) details[open]::details-content { block-size:auto; opacity:1; }
+ .sba-portal-page :is(.pp-cms,.pp-faq) details[open] > :is(ul,.pp-answer) { animation:none; }
+}
+
+/* Contact and footer. */
+.sba-portal-page .pp-contact { background:radial-gradient(ellipse at 85% 0%,#c49b572d,transparent 60%),#141414; }
+.sba-portal-page .pp-contact-inner { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:30px; align-items:center; }
+.sba-portal-page .pp-contact .pp-section-heading { margin:0; }
+.sba-portal-page .pp-footer { padding-block:34px; background:#0b0b0b; border-top:1px solid #c49b574d; }
+.sba-portal-page .pp-footer-inner { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:24px; }
+.sba-portal-page .pp-footer p { color:#bfbab1; font-size:.78rem; margin-top:14px; }
+.sba-portal-page .pp-footer ul { display:flex; flex-wrap:wrap; gap:10px 20px; }
+.sba-portal-page .pp-footer a:not(.pp-brand) { font-size:.82rem; color:#d9d5cb; display:inline-block; padding:8px 0; }
+.sba-portal-page .pp-footer a:not(.pp-brand):hover { color:#ead3a3; text-decoration:underline; text-underline-offset:4px; }
+
+/* Motion 1.2 — all visual parameters belong to this stylesheet.
+ * Native scroll timeline when no observer is installed; observer only toggles
+ * state classes for one-shot entrances. Nothing is hidden while waiting.
+ * Independent translate/scale properties preserve transform-based hover. */
+.sba-portal-page {
+  --pp-motion-duration:760ms; --pp-motion-card-duration:820ms;
+  --pp-motion-rise:30px; --pp-motion-card-rise:34px;
+  --pp-motion-lateral:24px; --pp-motion-stagger:65ms;
+  --pp-motion-opacity:.30; --pp-motion-scale:.99;
+  --pp-motion-card-scale:.965;
+}
+@keyframes pp-enter {
+ from { opacity:var(--pp-motion-opacity); translate:var(--pp-enter-x,0px) var(--pp-enter-y,var(--pp-motion-rise)); scale:var(--pp-enter-scale,var(--pp-motion-scale)); }
+ to { opacity:1; translate:0 0; scale:1; }
+}
+@keyframes pp-hero-in { from{opacity:.65;translate:0 12px} to{opacity:1;translate:0 0} }
+@keyframes pp-section-sweep { from{transform:scaleX(0);opacity:.9} to{transform:scaleX(1);opacity:.25} }
+.sba-portal-page :is(.pp-cms a.group.block,.pp-latest a.group.block,.pp-person,.pp-service,.pp-norm) {
+ --pp-enter-y:var(--pp-motion-card-rise); --pp-enter-scale:var(--pp-motion-card-scale); --pp-enter-duration:var(--pp-motion-card-duration);
+ --pp-enter-x:calc(-1 * var(--pp-motion-lateral));
+}
+.sba-portal-page :is(.pp-cms a.group.block,.pp-latest a.group.block,.pp-person,.pp-service,.pp-norm):nth-child(even) { --pp-enter-x:var(--pp-motion-lateral); }
+.sba-portal-page [data-pp-reveal]:nth-child(3n+2) { --pp-enter-delay:var(--pp-motion-stagger); }
+.sba-portal-page [data-pp-reveal]:nth-child(3n+3) { --pp-enter-delay:calc(2 * var(--pp-motion-stagger)); }
+@media(max-width:820px) {
+ .sba-portal-page { --pp-motion-duration:650ms; --pp-motion-card-duration:650ms; --pp-motion-rise:25px; --pp-motion-card-rise:25px; --pp-motion-lateral:0px; }
+}
+@media(prefers-reduced-motion:no-preference) {
+ .sba-portal-page .pp-hero-copy { animation:pp-hero-in .65s var(--pp-ease) both; }
+ .sba-portal-page .pp-hero-index { animation:pp-hero-in .7s .1s var(--pp-ease) both; }
+ @supports (animation-timeline:view()) and (translate:0 1px) and (scale:1) {
+  .sba-portal-page:not(.pp-motion-enhanced) :is( .pp-section-heading, .pp-search:not([hidden]), .pp-cms > nav li,
+ .pp-cms > section > h3, .pp-cms > section > p, .pp-cms a.group.block,
+ .pp-latest a.group.block, .pp-person, .pp-service, .pp-norm, .pp-faq details,
+ .pp-cms details, .pp-prose > p, .pp-checklist > li, .pp-library-end > a,
+ .pp-note, .pp-faq-more, .pp-contact-inner > .pp-button,
+ .pp-footer-inner > div, .pp-footer-inner nav) { animation:pp-enter linear both; animation-timeline:view(); animation-range:entry 0% entry 85%; }
+  .sba-portal-page:not(.pp-motion-enhanced) main > .pp-section::before { content:""; position:absolute; top:0; left:var(--pp-gutter); right:var(--pp-gutter); height:2px; background:linear-gradient(90deg,var(--pp-gold),var(--pp-champagne),transparent); pointer-events:none; transform-origin:left; animation:pp-section-sweep linear both; animation-timeline:view(); animation-range:entry 0% entry 60%; }
+ }
+ .sba-portal-page.pp-motion-enhanced [data-pp-reveal].pp-entered { animation:pp-enter var(--pp-enter-duration,var(--pp-motion-duration)) var(--pp-ease) var(--pp-enter-delay,0ms) backwards; }
+ .sba-portal-page.pp-motion-enhanced .pp-section.pp-section-arrived::before { content:""; position:absolute; top:0; left:var(--pp-gutter); right:var(--pp-gutter); height:2px; background:linear-gradient(90deg,var(--pp-gold),var(--pp-champagne),transparent); pointer-events:none; transform-origin:left; animation:pp-section-sweep 1.15s var(--pp-ease) both; }
+ /* Keyboard focus always takes precedence over an entrance animation. */
+ .sba-portal-page :is([data-pp-reveal],.pp-section-heading,.pp-cms a.group.block,.pp-latest a.group.block,.pp-faq details,.pp-cms details,.pp-search,.pp-faq-more,.pp-service,.pp-library-end > a,.pp-contact-inner > .pp-button):focus-within { animation:none!important; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .sba-portal-page *, .sba-portal-page *::before, .sba-portal-page *::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
+ .sba-portal-page #scrollProgress { transform:none; width:0; }
+ @supports (animation-timeline:scroll(root block)) {
+  .sba-portal-page #scrollProgress { animation:pp-progress linear both!important; animation-timeline:scroll(root block)!important; }
+ }
+ .sba-portal-page :is(a,article,h2,h3):hover { transform:none; }
+}
+
+/* Layout breakpoints — responsive without any utility classes. */
+@media(max-width:1050px) {
+ .sba-portal-page { --pp-header:68px; }
+ .sba-portal-page .pp-desktop-nav, .sba-portal-page .pp-header-action { display:none; }
+ .sba-portal-page .pp-mobile-menu { display:block; margin-left:auto; }
+ .sba-portal-page .pp-hero { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:26px; }
+ .sba-portal-page .pp-audience { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .sba-portal-page .pp-person:nth-child(odd) { border-left:0; }
+ .sba-portal-page .pp-person:nth-child(n+3) { border-top:1px solid var(--pp-edge); }
+ .sba-portal-page .pp-services { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .sba-portal-page .pp-service:not(:nth-child(3n+1)) { border-left:0; }
+ .sba-portal-page .pp-service:nth-child(even) { border-left:1px solid var(--pp-edge); }
+ .sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) { grid-template-columns:minmax(0,1fr) minmax(0,2.3fr); gap:10px 22px; }
+}
+@media(max-width:820px) {
+ .sba-portal-page .pp-hero { grid-template-columns:1fr; }
+ .sba-portal-page .pp-hero h1 { font-size:clamp(2.75rem,7vw,4.6rem); }
+ .sba-portal-page .pp-hero-index { max-width:none; }
+ .sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) { display:block; padding-bottom:28px; margin-bottom:28px; }
+ .sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) > p { margin:8px 0 16px; }
+ .sba-portal-page .pp-cms > :is(section[id^="sba-nucleo-"],section#sba-ferramentas) > .grid { margin-top:16px; }
+ .sba-portal-page .pp-editorial-split { grid-template-columns:1fr; gap:24px; }
+ .sba-portal-page .pp-contact-inner { grid-template-columns:1fr; gap:20px; }
+ .sba-portal-page .pp-contact-inner > .pp-button { justify-self:start; }
+}
+@media(max-width:560px) {
+ .sba-portal-page { --pp-gutter:clamp(17px,4.8vw,26px); --pp-space:48px; }
+ .sba-portal-page .pp-brand { width:155px; }
+ .sba-portal-page .pp-header-inner { gap:12px; }
+ .sba-portal-page .pp-hero h1 { font-size:clamp(2.5rem,10vw,3.45rem); }
+ .sba-portal-page .pp-actions { display:grid; grid-template-columns:1fr; gap:12px; }
+ .sba-portal-page .pp-actions > a { width:100%; }
+ .sba-portal-page .pp-hero-index { padding:18px; }
+ .sba-portal-page .pp-hero-foot { flex-wrap:wrap; gap:3px; }
+ .sba-portal-page .pp-cms .grid, .sba-portal-page .pp-latest > .grid { grid-template-columns:1fr; }
+ .sba-portal-page .pp-cms > nav a { border-radius:9px; font-size:.79rem; padding-inline:12px; }
+ .sba-portal-page .pp-cms > nav ul { gap:8px; }
+ .sba-portal-page .pp-latest a.group.block { padding-right:8px; }
+ .sba-portal-page .pp-library-end { justify-content:stretch; }
+ .sba-portal-page .pp-library-end > a { width:100%; }
+ .sba-portal-page .pp-audience { grid-template-columns:1fr; }
+ .sba-portal-page .pp-person { display:grid; grid-template-columns:44px minmax(0,1fr); gap:3px 13px; padding:16px 0; align-items:start; }
+ .sba-portal-page .pp-person .pp-icon { grid-row:1 / span 2; width:42px; height:42px; }
+ .sba-portal-page .pp-person h3 { margin:0; align-self:center; }
+ .sba-portal-page .pp-person + .pp-person { border-left:0; border-top:1px solid var(--pp-edge); }
+ .sba-portal-page .pp-services, .sba-portal-page .pp-norms { grid-template-columns:1fr; }
+ .sba-portal-page .pp-service { padding:20px 0; }
+ .sba-portal-page .pp-service:nth-child(even) { border-left:0; }
+ .sba-portal-page .pp-title { font-size:clamp(1.95rem,7vw,2.55rem); }
+ .sba-portal-page .pp-faq summary, .sba-portal-page .pp-cms summary { padding:14px; font-size:.94rem; gap:10px; }
+ .sba-portal-page .pp-answer { margin-inline:12px; padding:13px; }
+ .sba-portal-page .pp-contact-inner > .pp-button { width:100%; }
+ .sba-portal-page .pp-footer-inner { gap:16px; }
+}
+@media(hover:none),(pointer:coarse) {
+ .sba-portal-page :is(.pp-cms,.pp-latest) a.group.block { --pp-card-bar:.8; }
+ .sba-portal-page .pp-title::after { width:92px; }
+ .sba-portal-page .pp-hero-index > a:active, .sba-portal-page .pp-breadcrumb a:active { background:#c49b5733; }
+}
+@media print {
+ .sba-portal-page :is(.pp-header,.pp-progress,.pp-hero-index,.pp-actions,.pp-contact,.pp-library-end,.pp-skip) { display:none!important; }
+ .sba-portal-page :is(.pp-dark,.pp-light) { --pp-text:#111; --pp-sub:#333; --pp-key:#664b23; --pp-surface:#fff; --pp-edge:#ccc; color:#111; background:white; }
+ .sba-portal-page * { animation:none!important; transform:none!important; translate:none!important; scale:none!important; box-shadow:none!important; }
+ .sba-portal-page .pp-section { padding-block:24px; }
+ .sba-portal-page .pp-hero h1,.sba-portal-page .pp-hero h1 span,.sba-portal-page .pp-hero-lead,.sba-portal-page .pp-hero-subtitle,.sba-portal-page .pp-hero-lead strong { color:#111; }
+ .sba-portal-page :is(article,.pp-norm,details) { break-inside:avoid; }
+}
+
+/* In-page discovery: optional enhancement built exclusively from current CMS links. */
+html.sba-portal-document { scroll-behavior:smooth; }
+.sba-portal-page .pp-nav-link[aria-current="location"] { color:#f3d99e; }
+.sba-portal-page .pp-nav-link[aria-current="location"]::after { transform:scaleX(1); }
+.sba-portal-page [hidden] { display:none!important; }
+.sba-portal-page .pp-search { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.55fr); gap:18px 28px; align-items:center; padding:17px 20px; margin-bottom:24px; background:linear-gradient(120deg,#f0e7d8,#fffdfa 75%); border:1px solid var(--pp-edge); border-radius:13px; }
+.sba-portal-page .pp-search label { display:block; font-weight:700; color:var(--pp-text); font-size:.95rem; }
+.sba-portal-page .pp-search small { display:block; margin-top:3px; color:var(--pp-sub); font-size:.79rem; line-height:1.5; }
+.sba-portal-page .pp-search-field { display:flex; align-items:center; min-width:0; gap:9px; padding:5px 6px 5px 13px; background:#fffdfa; border:1px solid #b3945d; border-radius:9px; transition:box-shadow .3s,border-color .3s; }
+.sba-portal-page .pp-search-field:focus-within { border-color:#765526; box-shadow:0 0 0 3px #c49b5730; }
+.sba-portal-page .pp-search-field > svg { width:19px; height:19px; color:#765526; }
+.sba-portal-page .pp-search-field input { flex:1; min-width:0; width:100%; border:0; background:transparent; color:#202020; min-height:41px; font:inherit; font-size:1rem; padding:6px 0; }
+.sba-portal-page .pp-search-field input:focus { outline:none; }
+.sba-portal-page .pp-search-field input::placeholder { color:#716b63; }
+.sba-portal-page .pp-search-clear { display:inline-grid; place-items:center; flex-shrink:0; width:42px; height:42px; border:0; border-radius:7px; background:#efe5d3; color:#765526; cursor:pointer; }
+.sba-portal-page .pp-search-clear:hover { background:#e5cc9a; }
+.sba-portal-page .pp-search-results { grid-column:1/-1; border-top:1px solid var(--pp-edge); padding-top:12px; }
+.sba-portal-page .pp-search-status { font-size:.84rem; color:var(--pp-sub); margin-bottom:10px; }
+.sba-portal-page .pp-search-results ul { list-style:none; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 14px; }
+.sba-portal-page .pp-search-results li { min-width:0; }
+.sba-portal-page .pp-search-results li a { display:block; position:relative; padding:13px 32px 13px 13px; border:1px solid var(--pp-edge); border-radius:9px; background:#fffdfa; font-size:.91rem; font-weight:600; color:#34291b; transition:background .3s,border-color .3s,transform .3s var(--pp-ease); }
+.sba-portal-page .pp-search-results li a::after { content:'↗'; position:absolute; right:12px; top:13px; color:#765526; }
+.sba-portal-page .pp-search-results li a:hover { background:#f1e8d8; border-color:#b3945d; transform:translateY(-2px); }
+@media(max-width:820px) { .sba-portal-page .pp-search { grid-template-columns:1fr; gap:12px; } }
+@media(max-width:560px) { .sba-portal-page .pp-search { padding:14px; } .sba-portal-page .pp-search-results ul { grid-template-columns:1fr; } }
+@media(prefers-reduced-motion:reduce) { html.sba-portal-document { scroll-behavior:auto!important; } .sba-portal-page .pp-search-results li a:hover { transform:none; } }
+
+/* Reusable layout variants and contextual question CTA (formerly inline). */
+    .sba-portal-page .pp-faq-more { display:flex; flex-direction:column; align-items:flex-start; gap:12px; margin-top:22px; padding:20px; background:linear-gradient(135deg,#f1e8d8,#fffdfa); border:1px solid var(--pp-edge); border-radius:13px; }
+    .sba-portal-page .pp-faq-more p { color:var(--pp-sub); font-size:.92rem; }
+    @media(min-width:1051px) {
+      .sba-portal-page .pp-audience.pp-audience--three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+      .sba-portal-page .pp-services.pp-services--five { grid-template-columns:repeat(6,minmax(0,1fr)); }
+      .sba-portal-page .pp-services--five > .pp-service { grid-column:span 2; }
+      .sba-portal-page .pp-services--five > .pp-service:nth-last-child(-n+2) { grid-column:span 3; }
+      .sba-portal-page .pp-desktop-nav ul { gap:clamp(8px,1.1vw,20px); }
+      .sba-portal-page .pp-desktop-nav .pp-nav-link { white-space:nowrap; }
+    }
+    @media(min-width:561px) and (max-width:1050px) {
+      .sba-portal-page .pp-audience--three > :last-child, .sba-portal-page .pp-services--five > :last-child { grid-column:1/-1; }
+    }
+    @media(max-width:560px) { .sba-portal-page .pp-faq-more .pp-button { width:100%; } }
+
+@media print { .sba-portal-page .pp-faq-more { display:none!important; } .sba-portal-page *::before,.sba-portal-page *::after { animation:none!important; } }
+</file>
+
 <file path="src/js/sba-medicao.js">
 /* SBA Advogados — medição do site (visitas e cliques de contato), sem cookies.
  * Gerado pelo sistema SBA (Marketing → SEO e Analytics → Configurar). Não edite à mão:
@@ -7876,6 +7918,342 @@ body > section :is(.sba-card,a.group.block,details):focus-within { animation: no
 </html>
 </file>
 
+<file path="src/css/style.css">
+/* --------------------------------------------------
+  ANIMAÇÕES PADRÃO
+-------------------------------------------------- */
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  
+  .animate-fade-in-up {
+    animation: fadeInUp 1s ease-out forwards;
+  }
+  
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+  }
+/* EFEITO FLUTUANTE */
+
+  @keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes drift {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(6px);
+  }
+}
+/* FIM DO EFEITO FLUTUANTE*/
+
+.animate-drift {
+  animation: drift 5s ease-in-out infinite;
+}
+  
+  
+  /* Botão flutuante do WhatsApp */
+  .joinchat__button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: pulse 2s infinite;
+  }
+  
+  .joinchat__icon-inner {
+    background-color: #25d366;
+    border: 2px solid white;
+    border-radius: 50%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .joinchat__icon-inner img {
+    width: 30px;
+    height: 30px;
+  }
+  
+  /* Tooltip escondida de verdade */
+  .joinchat__tooltip {
+    position: absolute;
+    right: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-right: 10px;
+    background-color: #202c33;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    white-space: nowrap;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+  
+  /* Aparece no hover */
+  .joinchat__button:hover .joinchat__tooltip {
+    visibility: visible;
+    opacity: 1;
+  }
+
+    /* NAV DE SERVIÇOS DE CADA ADVOGADO (SUBPÁGINA - landing pages) */
+  .dropdown:hover .dropdown-menu {
+    opacity: 1 !important;
+    transform: scale(1) !important;
+    pointer-events: auto !important;
+  }
+  
+  /* --------------------------------------------------
+    EFEITOS VISUAIS - CARDS DOS SERVIÇOS
+  -------------------------------------------------- */
+  #services .group:hover {
+    background-color: #f9f5ef;
+    border-color: #c49b57;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* --------------------------------------------------
+    ESTILO DO MENU DE NAVEGAÇÃO
+  -------------------------------------------------- */
+  .nav-link {
+    position: relative;
+    display: block;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    color: #000;
+    transition: all 0.3s;
+  }
+  
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -14px;
+    left: 1rem;
+    right: 1rem;
+    height: 2px;
+    background-color: #facc15;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+  }
+  
+  .nav-link:hover {
+    background-color: #eab800;
+    color: white;
+  }
+  
+  .nav-link:hover::after,
+  .nav-link.active::after {
+    transform: scaleX(1);
+  }
+  
+  .nav-link.active {
+    color: #facc15;
+    font-weight: 600;
+  }
+  /*  */
+.gradient-text {
+  background: linear-gradient(90deg, #facc15, #eab308);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* Efeito LINHA embaixo do titulo h2 Landing page mateus */
+.gradient-text-glow {
+  background: linear-gradient(to right, #C7A248, #b6974b);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  }
+.gradient-text-glow::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(to right, #C7A248, transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.gradient-text-glow:hover {
+  transform: scale(1.06);            /* Leve aumento */
+  letter-spacing: 2.0px;             /* Aumenta o espaçamento entre letras */
+}
+.gradient-text-glow:hover::after {
+  opacity: 1;
+}
+  
+  /* --------------------------------------------------
+    RESPONSIVIDADE GERAL - MOBILE FIRST
+  -------------------------------------------------- */
+  @media (max-width: 768px) {
+
+
+    
+    html, body {
+      overflow-x: hidden; /* ok */
+      margin: 0;
+      padding: 0;
+    }
+  
+    /* Ajuste de fundo com parallax */
+    .bg-parallax {
+      background-attachment: scroll !important;
+    }
+  
+    /* Tipografia geral */
+    h1, .text-5xl, .text-6xl, .text-7xl { font-size: 1.75rem; }
+    h2, .text-4xl, .text-3xl { font-size: 1.5rem; }
+    h3, .text-2xl { font-size: 1.25rem; }
+    p, .text-lg, .text-base { font-size: 1rem; }
+  
+    /* Grid padrão de 1 coluna */
+    .md\:grid-cols-2,
+    .md\:grid-cols-3,
+    .lg\:grid-cols-2,
+    .lg\:grid-cols-3,
+    .xl\:grid-cols-3 {
+      grid-template-columns: 1fr !important;
+    }
+  
+    /* Espaçamentos horizontais */
+    .px-6, .lg\:px-6, .lg\:px-8, .px-4 {
+      padding-left: 1rem !important;
+      padding-right: 1rem !important;
+    }
+  
+    /* Espaçamentos verticais */
+    .py-12, .py-24, .lg\:py-16, .lg\:py-12 {
+      padding-top: 2rem !important;
+      padding-bottom: 2rem !important;
+    }
+  
+    /* Imagens responsivas */
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  
+    /* Cards com padding reduzido */
+    .p-10, .p-8, .p-6 {
+      padding: 1rem !important;
+    }
+  
+    /* Justify vira alinhamento à esquerda */
+    .text-justify {
+      text-align: left !important;
+    }
+  
+    /* Seções que usavam full height */
+    .h-screen {
+      height: auto !important;
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+    }
+  
+
+  
+    /* HOME */
+    #home h1 {
+      font-size: 1.9rem;
+      line-height: 2.4rem;
+    }
+  
+    #home p {
+      font-size: 1.05rem;
+      padding: 0 1rem;
+    }
+  
+    /* SOBRE */
+    #about .grid-cols-1 {
+      display: flex;
+      flex-direction: column-reverse;
+    }
+  
+    #about img {
+      max-height: 250px;
+      object-fit: cover;
+    }
+  
+    #about h2 {
+      font-size: 1.6rem;
+      text-align: center;
+    }
+  
+    #about p,
+    #about ul {
+      font-size: 0.95rem;
+    }
+  
+    /* AOS (Animações) */
+    [data-aos="slide-right"] {
+      transform: translateX(20px);
+    }
+  
+    /* EQUIPE */
+    #team img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+    }
+  
+    #team .text-xl {
+      font-size: 1.1rem;
+    }
+  
+    #team .text-justify {
+      text-align: left;
+    }
+  
+    /* DEPOIMENTOS */
+    #testimonial-carousel p {
+      font-size: 1.05rem;
+    }
+  
+    #testimonial-carousel strong {
+      font-size: 0.95rem;
+    }
+  
+    /* FOOTER - grid simplificado */
+    footer [class*="grid-cols-2"][class*="sm:grid-cols-3"] {
+      grid-template-columns: 1fr;
+    }
+  }
+</file>
+
 <file path="CLAUDE.md">
 # Site institucional SBA Advogados — `souzabarrosaraujo.adv.br`
 
@@ -8882,342 +9260,6 @@ Nenhum desses testes toca no repositório remoto.
 <script src="../../src/js/head.js" defer></script>
 </body>
 </html>
-</file>
-
-<file path="src/css/style.css">
-/* --------------------------------------------------
-  ANIMAÇÕES PADRÃO
--------------------------------------------------- */
-@keyframes fadeInUp {
-    0% { opacity: 0; transform: translateY(20px); }
-    100% { opacity: 1; transform: translateY(0); }
-  }
-  
-  .animate-fade-in-up {
-    animation: fadeInUp 1s ease-out forwards;
-  }
-  
-  @keyframes pulse {
-    0% { transform: scale(1); }
-    50% { transform: scale(1.1); }
-    100% { transform: scale(1); }
-  }
-/* EFEITO FLUTUANTE */
-
-  @keyframes float {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-8px);
-  }
-}
-.animate-float {
-  animation: float 6s ease-in-out infinite;
-}
-
-@keyframes drift {
-  0%, 100% {
-    transform: translateX(0);
-  }
-  50% {
-    transform: translateX(6px);
-  }
-}
-/* FIM DO EFEITO FLUTUANTE*/
-
-.animate-drift {
-  animation: drift 5s ease-in-out infinite;
-}
-  
-  
-  /* Botão flutuante do WhatsApp */
-  .joinchat__button {
-    position: fixed;
-    bottom: 30px;
-    right: 30px;
-    background-color: #25d366;
-    color: white;
-    border-radius: 50%;
-    width: 60px;
-    height: 60px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    z-index: 9999;
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    animation: pulse 2s infinite;
-  }
-  
-  .joinchat__icon-inner {
-    background-color: #25d366;
-    border: 2px solid white;
-    border-radius: 50%;
-    padding: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  
-  .joinchat__icon-inner img {
-    width: 30px;
-    height: 30px;
-  }
-  
-  /* Tooltip escondida de verdade */
-  .joinchat__tooltip {
-    position: absolute;
-    right: 100%;
-    top: 50%;
-    transform: translateY(-50%);
-    margin-right: 10px;
-    background-color: #202c33;
-    color: white;
-    padding: 6px 12px;
-    border-radius: 6px;
-    font-size: 14px;
-    white-space: nowrap;
-    visibility: hidden;
-    opacity: 0;
-    transition: opacity 0.3s ease, visibility 0.3s ease;
-  }
-  
-  /* Aparece no hover */
-  .joinchat__button:hover .joinchat__tooltip {
-    visibility: visible;
-    opacity: 1;
-  }
-
-    /* NAV DE SERVIÇOS DE CADA ADVOGADO (SUBPÁGINA - landing pages) */
-  .dropdown:hover .dropdown-menu {
-    opacity: 1 !important;
-    transform: scale(1) !important;
-    pointer-events: auto !important;
-  }
-  
-  /* --------------------------------------------------
-    EFEITOS VISUAIS - CARDS DOS SERVIÇOS
-  -------------------------------------------------- */
-  #services .group:hover {
-    background-color: #f9f5ef;
-    border-color: #c49b57;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-  }
-  
-  /* --------------------------------------------------
-    ESTILO DO MENU DE NAVEGAÇÃO
-  -------------------------------------------------- */
-  .nav-link {
-    position: relative;
-    display: block;
-    padding: 0.5rem 1rem;
-    border-radius: 0.375rem;
-    color: #000;
-    transition: all 0.3s;
-  }
-  
-  .nav-link::after {
-    content: '';
-    position: absolute;
-    bottom: -14px;
-    left: 1rem;
-    right: 1rem;
-    height: 2px;
-    background-color: #facc15;
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 0.3s ease;
-  }
-  
-  .nav-link:hover {
-    background-color: #eab800;
-    color: white;
-  }
-  
-  .nav-link:hover::after,
-  .nav-link.active::after {
-    transform: scaleX(1);
-  }
-  
-  .nav-link.active {
-    color: #facc15;
-    font-weight: 600;
-  }
-  /*  */
-.gradient-text {
-  background: linear-gradient(90deg, #facc15, #eab308);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-
-/* Efeito LINHA embaixo do titulo h2 Landing page mateus */
-.gradient-text-glow {
-  background: linear-gradient(to right, #C7A248, #b6974b);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  display: inline-block;
-  position: relative;
-  transition: all 0.3s ease-in-out;
-  }
-.gradient-text-glow::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  bottom: -2px;
-  height: 1px;
-  width: 100%;
-  background: linear-gradient(to right, #C7A248, transparent);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-.gradient-text-glow:hover {
-  transform: scale(1.06);            /* Leve aumento */
-  letter-spacing: 2.0px;             /* Aumenta o espaçamento entre letras */
-}
-.gradient-text-glow:hover::after {
-  opacity: 1;
-}
-  
-  /* --------------------------------------------------
-    RESPONSIVIDADE GERAL - MOBILE FIRST
-  -------------------------------------------------- */
-  @media (max-width: 768px) {
-
-
-    
-    html, body {
-      overflow-x: hidden; /* ok */
-      margin: 0;
-      padding: 0;
-    }
-  
-    /* Ajuste de fundo com parallax */
-    .bg-parallax {
-      background-attachment: scroll !important;
-    }
-  
-    /* Tipografia geral */
-    h1, .text-5xl, .text-6xl, .text-7xl { font-size: 1.75rem; }
-    h2, .text-4xl, .text-3xl { font-size: 1.5rem; }
-    h3, .text-2xl { font-size: 1.25rem; }
-    p, .text-lg, .text-base { font-size: 1rem; }
-  
-    /* Grid padrão de 1 coluna */
-    .md\:grid-cols-2,
-    .md\:grid-cols-3,
-    .lg\:grid-cols-2,
-    .lg\:grid-cols-3,
-    .xl\:grid-cols-3 {
-      grid-template-columns: 1fr !important;
-    }
-  
-    /* Espaçamentos horizontais */
-    .px-6, .lg\:px-6, .lg\:px-8, .px-4 {
-      padding-left: 1rem !important;
-      padding-right: 1rem !important;
-    }
-  
-    /* Espaçamentos verticais */
-    .py-12, .py-24, .lg\:py-16, .lg\:py-12 {
-      padding-top: 2rem !important;
-      padding-bottom: 2rem !important;
-    }
-  
-    /* Imagens responsivas */
-    img {
-      max-width: 100%;
-      height: auto;
-    }
-  
-    /* Cards com padding reduzido */
-    .p-10, .p-8, .p-6 {
-      padding: 1rem !important;
-    }
-  
-    /* Justify vira alinhamento à esquerda */
-    .text-justify {
-      text-align: left !important;
-    }
-  
-    /* Seções que usavam full height */
-    .h-screen {
-      height: auto !important;
-      padding-top: 2rem;
-      padding-bottom: 2rem;
-    }
-  
-
-  
-    /* HOME */
-    #home h1 {
-      font-size: 1.9rem;
-      line-height: 2.4rem;
-    }
-  
-    #home p {
-      font-size: 1.05rem;
-      padding: 0 1rem;
-    }
-  
-    /* SOBRE */
-    #about .grid-cols-1 {
-      display: flex;
-      flex-direction: column-reverse;
-    }
-  
-    #about img {
-      max-height: 250px;
-      object-fit: cover;
-    }
-  
-    #about h2 {
-      font-size: 1.6rem;
-      text-align: center;
-    }
-  
-    #about p,
-    #about ul {
-      font-size: 0.95rem;
-    }
-  
-    /* AOS (Animações) */
-    [data-aos="slide-right"] {
-      transform: translateX(20px);
-    }
-  
-    /* EQUIPE */
-    #team img {
-      width: 100px;
-      height: 100px;
-      object-fit: cover;
-    }
-  
-    #team .text-xl {
-      font-size: 1.1rem;
-    }
-  
-    #team .text-justify {
-      text-align: left;
-    }
-  
-    /* DEPOIMENTOS */
-    #testimonial-carousel p {
-      font-size: 1.05rem;
-    }
-  
-    #testimonial-carousel strong {
-      font-size: 0.95rem;
-    }
-  
-    /* FOOTER - grid simplificado */
-    footer [class*="grid-cols-2"][class*="sm:grid-cols-3"] {
-      grid-template-columns: 1fr;
-    }
-  }
 </file>
 
 <file path="publicacoes/tributario/como-pagar-menos-impostos-legalmente.html">
@@ -12384,7 +12426,7 @@ const perguntas = [
         "name": "O que é Direito Médico?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Direito Médico é o ramo da advocacia dedicado às relações jurídicas envolvendo profissionais da saúde, instituições hospitalares, pacientes e o poder público. Reúne temas de responsabilidade civil, direito administrativo sanitário, direito trabalhista aplicado à saúde, direito da residência médica e defesa em processos éticos junto ao CRM e ao CFM."
+          "text": "É o ramo dedicado às relações jurídicas envolvendo profissionais da saúde, instituições hospitalares, pacientes e o poder público. Reúne responsabilidade civil, direito administrativo sanitário, direito trabalhista aplicado à saúde, direito da residência médica e defesa em processos éticos junto ao CRM e ao CFM."
         }
       },
       {
@@ -12392,15 +12434,15 @@ const perguntas = [
         "name": "Médico residente tem direito a auxílio-moradia?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sim, quando a instituição de ensino não fornece moradia adequada, a Lei 6.932/81 assegura ao médico residente o pagamento de auxílio-moradia. O direito pode ser reivindicado judicialmente, inclusive quanto a valores retroativos, dentro do prazo prescricional aplicável."
+          "text": "Sim. Quando a instituição de ensino não fornece moradia adequada, a Lei 6.932/81 assegura ao residente o pagamento de auxílio-moradia. O direito pode ser reivindicado judicialmente, inclusive quanto a valores retroativos, dentro do prazo prescricional aplicável."
         }
       },
       {
         "@type": "Question",
-        "name": "O que caracteriza erro médico para fins de indenização?",
+        "name": "Como funciona a responsabilidade civil do médico?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Configura-se erro médico quando há conduta profissional que se afasta do padrão técnico esperado — por imprudência, negligência ou imperícia — e da qual decorra dano ao paciente. A responsabilidade do médico é, em regra, subjetiva, exigindo prova da culpa, do dano e do nexo causal, enquanto a de hospitais e clínicas costuma ser objetiva na relação de consumo."
+          "text": "A responsabilidade do médico é, em regra, subjetiva: exige prova da conduta profissional afastada do padrão técnico (imprudência, negligência ou imperícia), do dano ao paciente e do nexo causal. Já a de hospitais e clínicas costuma ser objetiva, aplicando-se o Código de Defesa do Consumidor."
         }
       },
       {
@@ -12408,7 +12450,7 @@ const perguntas = [
         "name": "O escritório atende médicos e instituições fora de Belém?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sim. O escritório está sediado em Belém (PA) e atua em processos judiciais e administrativos em todo o Brasil, com apoio de recursos digitais para reuniões, envio de documentos e acompanhamento de audiências virtuais."
+          "text": "Sim. Estamos sediados em Belém (PA) e atuamos em processos judiciais e administrativos em todo o Brasil, com apoio de recursos digitais para reuniões, envio de documentos e acompanhamento de audiências virtuais."
         }
       },
       {
@@ -12416,7 +12458,7 @@ const perguntas = [
         "name": "Como funciona a primeira consulta em Direito Médico?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A primeira consulta é dedicada a compreender o caso concreto, analisar prontuários e documentos disponíveis e apresentar as alternativas jurídicas cabíveis. O sigilo profissional é integral, e o atendimento pode ser presencial ou remoto."
+          "text": "É dedicada a compreender o caso concreto, analisar prontuários e documentos disponíveis e apresentar as alternativas jurídicas cabíveis. O sigilo profissional é integral, e o atendimento pode ser presencial ou remoto."
         }
       }
     ]
@@ -12424,7 +12466,7 @@ const perguntas = [
   </script>
   <script src="/src/js/sba-medicao.js" defer></script>
 
-  <link rel="stylesheet" href="/src/css/portalpremium.css?v=1.0" />
+  <link rel="stylesheet" href="/src/css/portalpremium.css?v=1.2" />
 </head>
 <body class="sba-portal-page" data-sba-area="direitomedico">
   <a class="pp-skip" href="#conteudo">Ir para o conteúdo</a>
@@ -12432,15 +12474,15 @@ const perguntas = [
   <header class="pp-header" id="topo">
     <div class="pp-shell pp-header-inner">
       <a href="https://souzabarrosaraujo.adv.br/" class="pp-brand" aria-label="SBA Advogados — início"><img src="/src/images/novaslogos/ATUAL/svg/sba-horizontal-dourado.svg" alt="Souza Barros Araújo Advogados" width="1082" height="280" /></a>
-      <nav class="pp-desktop-nav" aria-label="Menu principal"><ul><li><a href="https://souzabarrosaraujo.adv.br/" class="pp-nav-link">Início</a></li><li><a href="#residencia" class="pp-nav-link">Temas</a></li><li><a href="#artigos" class="pp-nav-link">Artigos</a></li><li><a href="#servicos" class="pp-nav-link">Atuação</a></li><li><a href="#faq" class="pp-nav-link">FAQ</a></li><li><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="pp-nav-link">Publicações</a></li></ul></nav>
+      <nav class="pp-desktop-nav" aria-label="Menu principal"><ul><li><a href="https://souzabarrosaraujo.adv.br/" class="pp-nav-link">Início</a></li><li><a href="#residencia" class="pp-nav-link">Temas</a></li><li><a href="#artigos" class="pp-nav-link">Artigos</a></li><li><a href="#servicos" class="pp-nav-link">Atuação</a></li><li><a href="#faq" class="pp-nav-link">Perguntas Frequentes</a></li><li><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="pp-nav-link">Publicações</a></li></ul></nav>
       <div class="pp-header-action"><a class="pp-button pp-button--gold" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20de%20Direito%20M%C3%A9dico." data-sba-pos="cabecalho"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 20l.9-4.5a8.5 8.5 0 1 1 16.1-4Z"/><path d="M8 9c0 4 3 7 7 7l1-3-3-1-1 1-2-2 1-1-1-3Z"/></svg><span>Atendimento</span></a></div>
-      <details id="navbar-med" class="pp-mobile-menu"><summary aria-label="Menu de navegação"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></summary><nav aria-label="Menu principal para dispositivos móveis"><ul><li><a href="https://souzabarrosaraujo.adv.br/" class="pp-nav-link">Início</a></li><li><a href="#residencia" class="pp-nav-link">Temas</a></li><li><a href="#artigos" class="pp-nav-link">Artigos</a></li><li><a href="#servicos" class="pp-nav-link">Atuação</a></li><li><a href="#faq" class="pp-nav-link">FAQ</a></li><li><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="pp-nav-link">Publicações</a></li></ul><a class="pp-button pp-button--gold" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20de%20Direito%20M%C3%A9dico." data-sba-pos="cabecalho"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 20l.9-4.5a8.5 8.5 0 1 1 16.1-4Z"/><path d="M8 9c0 4 3 7 7 7l1-3-3-1-1 1-2-2 1-1-1-3Z"/></svg><span>Falar com um advogado</span></a></nav></details>
+      <details id="navbar-med" class="pp-mobile-menu"><summary aria-label="Menu de navegação"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></summary><nav aria-label="Menu principal para dispositivos móveis"><ul><li><a href="https://souzabarrosaraujo.adv.br/" class="pp-nav-link">Início</a></li><li><a href="#residencia" class="pp-nav-link">Temas</a></li><li><a href="#artigos" class="pp-nav-link">Artigos</a></li><li><a href="#servicos" class="pp-nav-link">Atuação</a></li><li><a href="#faq" class="pp-nav-link">Perguntas Frequentes</a></li><li><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="pp-nav-link">Publicações</a></li></ul><a class="pp-button pp-button--gold" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20de%20Direito%20M%C3%A9dico." data-sba-pos="cabecalho"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 20l.9-4.5a8.5 8.5 0 1 1 16.1-4Z"/><path d="M8 9c0 4 3 7 7 7l1-3-3-1-1 1-2-2 1-1-1-3Z"/></svg><span>Falar com um advogado</span></a></nav></details>
     </div>
   </header>
   <div class="pp-hero-band pp-dark">
     <nav class="pp-shell pp-breadcrumb" aria-label="breadcrumb"><ol><li><a href="https://souzabarrosaraujo.adv.br/">Início</a></li><li aria-hidden="true">›</li><li aria-current="page">Direito Médico</li></ol></nav>
     <section class="pp-shell pp-hero" aria-labelledby="h1-portal">
-      <div class="pp-hero-copy"><p class="pp-kicker">SBA · Central de conhecimento jurídico</p><h1 id="h1-portal">Direito Médico <span>e da Saúde.</span></h1><p class="pp-hero-subtitle">Advocacia em Belém (PA), com atuação em todo o Brasil.</p><p class="pp-hero-lead">A SBA Advogados atua na defesa de <strong>médicos, residentes, clínicas e hospitais</strong> e no assessoramento de <strong>pacientes</strong> em situações que envolvem responsabilidade civil, processos éticos, direito da residência médica e questões regulatórias do setor da saúde.</p><div class="pp-actions"><a class="pp-button pp-button--gold" href="#residencia"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg><span>Explorar os temas</span></a><a class="pp-button pp-button--outline" href="#servicos"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg><span>Ver áreas de atuação</span></a></div></div>
+      <div class="pp-hero-copy"><p class="pp-kicker">SBA · Central de conhecimento jurídico</p><h1 id="h1-portal">Direito Médico <span>e da Saúde.</span></h1><p class="pp-hero-subtitle">Advocacia em Belém (PA), com atuação em todo o Brasil.</p><p class="pp-hero-lead">A SBA Advogados atua na defesa de <strong>médicos, residentes, clínicas e hospitais</strong> em situações que envolvem responsabilidade civil, processos éticos, direito da residência médica e questões regulatórias do setor da saúde.</p><div class="pp-actions"><a class="pp-button pp-button--gold" href="#residencia"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg><span>Explorar os temas</span></a><a class="pp-button pp-button--outline" href="#servicos"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg><span>Ver áreas de atuação</span></a></div></div>
       <aside class="pp-hero-index" aria-labelledby="pp-index-title"><p class="pp-kicker">Navegação editorial</p><h2 id="pp-index-title">Por onde começar?</h2><p>Encontre o conteúdo certo para sua situação.</p><a href="#residencia"><span class="pp-index-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6 6-2Z"/></svg></span><span><strong>Temas e guias jurídicos</strong><small>Explore os assuntos por núcleo.</small></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="#artigos"><span class="pp-index-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0 0 4h14M8 7h8m-8 4h6"/></svg></span><span><strong>Publicações recentes</strong><small>Leia análises e orientações.</small></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="#servicos"><span class="pp-index-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m-5 0h10M3 7h18M5 7l-3 7h6L5 7Zm14 0-3 7h6l-3-7Z"/></svg></span><span><strong>Áreas de atuação</strong><small>Conheça o atendimento jurídico.</small></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></aside>
     </section>
     <div class="pp-shell pp-hero-foot"><span>Direito Médico e da Saúde</span><span>Conhecimento · Orientação · Atuação jurídica</span></div>
@@ -12523,7 +12565,7 @@ const perguntas = [
       </div>
     </div></section>
     <section id="artigos" class="pp-section pp-dark pp-library" aria-labelledby="h2-artigos"><div class="pp-shell">
-      <div class="pp-section-heading"><p class="pp-kicker">02 / Biblioteca jurídica</p><h2 id="h2-artigos" class="pp-title">Publicações recentes</h2><p class="pp-lead">Publicamos análises voltadas a orientar médicos, residentes e pacientes sobre temas concretos do Direito Médico:</p></div>
+      <div class="pp-section-heading"><p class="pp-kicker">02 / Biblioteca jurídica</p><h2 id="h2-artigos" class="pp-title">Publicações recentes</h2><p class="pp-lead">Publicamos análises voltadas a orientar médicos, residentes e instituições de saúde sobre temas concretos do Direito Médico:</p></div>
       <div class="pp-latest">
 <!-- sba-lista:direitomedico limite=6 -->
       <div class="grid md:grid-cols-2 gap-6">
@@ -12570,19 +12612,17 @@ const perguntas = [
     </div></section>
     <section id="para-quem" class="pp-section pp-light pp-compact" aria-labelledby="h2-quem"><div class="pp-shell">
       <div class="pp-section-heading"><p class="pp-kicker">03 / Para quem atuamos</p><h2 id="h2-quem" class="pp-title">A quem se destina o serviço</h2></div>
-      <div class="pp-audience"><article class="pp-person"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span><h3>Médicos</h3><p>Defesa em ações de responsabilidade civil, processos éticos junto ao CRM/CFM e consultoria preventiva.</p></article>
+      <div class="pp-audience pp-audience--three"><article class="pp-person"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span><h3>Médicos</h3><p>Defesa em ações de responsabilidade civil, processos éticos junto ao CRM/CFM e consultoria preventiva.</p></article>
 <article class="pp-person"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6m4-2v7"/></svg></span><h3>Médicos residentes</h3><p>Auxílio-moradia, bônus para a prova de residência (Mais Médicos), carga horária e demais direitos previstos em lei.</p></article>
 <article class="pp-person"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V5h14v16M9 21v-5h6v5M12 7v6m-3-3h6"/></svg></span><h3>Clínicas e hospitais</h3><p>Consultoria regulatória, contratos, gestão de riscos, contencioso institucional e adequação a normas sanitárias.</p></article>
-<article class="pp-person"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 5.7a5.4 5.4 0 0 0-7.6 0L12 6.9l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 22l8.8-8.7a5.4 5.4 0 0 0 0-7.6Z"/></svg></span><h3>Pacientes</h3><p>Análise técnica de caso, orientação sobre erro médico e reparação civil por danos decorrentes de atendimento em saúde.</p></article>
 </div></div></section>
     <section id="servicos" class="pp-section pp-light pp-services-band" aria-labelledby="h2-servicos"><div class="pp-shell">
-<div class="pp-section-heading"><p class="pp-kicker">04 / Atuação jurídica</p><h2 id="h2-servicos" class="pp-title">Áreas de atuação</h2><p class="pp-lead">Conheça as frentes de atendimento em Direito Médico e da Saúde.</p></div><div class="pp-services">
+<div class="pp-section-heading"><p class="pp-kicker">04 / Atuação jurídica</p><h2 id="h2-servicos" class="pp-title">Áreas de atuação</h2><p class="pp-lead">Conheça as frentes de atendimento em Direito Médico e da Saúde.</p></div><div class="pp-services pp-services--five">
 <article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m-5 0h10M3 7h18M5 7l-3 7h6L5 7Zm14 0-3 7h6l-3-7Z"/></svg></span><span class="pp-ordinal">01</span></div><h3>Responsabilidade civil médica</h3><p>Atuação para médicos e instituições de saúde em ações que discutem erro médico, falha na prestação do serviço, quebra do dever de informação e danos decorrentes de intervenções cirúrgicas, obstétricas ou estéticas.</p><a class="pp-text-link" href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade.html">Ler artigo: quando cabe indenização <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article>
 <article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6m4-2v7"/></svg></span><span class="pp-ordinal">02</span></div><h3>Direitos da residência médica</h3><p>Análise dos direitos à moradia e ao auxílio-moradia, das regras de bonificação na seleção de residência (inclusive a transição legislativa e o direito adquirido), da carga horária e das condições do programa.</p><a class="pp-text-link" href="#residencia">Ver os temas <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article>
 <article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22S3 18 3 10V5l9-3 9 3v5c0 8-9 12-9 12Zm-4-10 3 3 5-6"/></svg></span><span class="pp-ordinal">03</span></div><h3>Processos ético-disciplinares</h3><p>Defesa técnica de médicos em sindicâncias e processos éticos perante Conselhos Regionais de Medicina e Conselho Federal de Medicina, com atuação em todas as instâncias.</p></article>
 <article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V5h14v16M9 21v-5h6v5M12 7v6m-3-3h6"/></svg></span><span class="pp-ordinal">04</span></div><h3>Consultoria a clínicas e hospitais</h3><p>Adequação a normas da Anvisa e do Ministério da Saúde, contratos com profissionais, planos de saúde e prestadores, gestão de riscos assistenciais e políticas internas de compliance.</p></article>
-<article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l5 5v13H6zM14 3v6h6M9 13h8m-8 4h8"/></svg></span><span class="pp-ordinal">05</span></div><h3>Planos de saúde e SUS</h3><p>Negativa de cobertura, tratamentos de alto custo, medicamentos, home care e fornecimento de insumos pelo SUS, com base na jurisprudência consolidada dos tribunais superiores.</p></article>
-<article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12h18m-9-1v3"/></svg></span><span class="pp-ordinal">06</span></div><h3>Direito do trabalho médico</h3><p>Vínculos empregatícios, plantões, cooperativas médicas, contratos de prestação de serviço, jornada e demais questões da relação de trabalho na área da saúde.</p></article>
+<article class="pp-service"><div class="pp-service-top"><span class="pp-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12h18m-9-1v3"/></svg></span><span class="pp-ordinal">05</span></div><h3>Direito do trabalho médico</h3><p>Vínculos empregatícios, plantões, cooperativas médicas, contratos de prestação de serviço, jornada e demais questões da relação de trabalho na área da saúde.</p></article>
 </div></div></section>
     <section id="sobre" class="pp-section pp-dark" aria-labelledby="h2-oque"><div class="pp-shell pp-editorial-split">
       <div class="pp-section-heading"><p class="pp-kicker">05 / Contexto jurídico</p><h2 id="h2-oque" class="pp-title">O que é Direito Médico?</h2></div><div class="pp-prose"><p>
@@ -12593,7 +12633,7 @@ const perguntas = [
     <section id="como-escolher" class="pp-section pp-light" aria-labelledby="h2-escolher"><div class="pp-shell pp-editorial-split">
       <div class="pp-section-heading"><p class="pp-kicker">06 / Orientação</p><h2 id="h2-escolher" class="pp-title">Como escolher um advogado de Direito Médico</h2></div><div class="pp-prose"><p>
           Direito Médico é uma área <strong>fortemente técnica</strong> e sensível: um bom advogado precisa entender tanto o direito quanto a linguagem clínica. Alguns pontos ajudam a identificar um profissional preparado para o caso:
-        </p><ul class="pp-checklist"><li><strong>Experiência específica em saúde</strong>, e não em Direito Civil em geral — a interpretação de prontuários, protocolos assistenciais e pareceres de conselhos de medicina exige familiaridade com o setor.</li><li><strong>Atuação nos dois lados</strong> (defesa de médicos/instituições e apoio a pacientes) ajuda o advogado a antecipar argumentos e organizar melhor as provas.</li><li><strong>Domínio de perícia médica</strong>: grande parte das ações se decide na fase pericial. A elaboração de quesitos precisos e a análise crítica de laudos costuma ser decisiva.</li><li><strong>Postura ética e discreta</strong>: a matéria envolve sigilo médico, dados sensíveis e, muitas vezes, exposição pública. A confidencialidade não é opcional.</li><li><strong>Transparência sobre expectativas</strong>: um advogado sério apresenta cenários realistas, prazos e riscos, sem prometer resultados.</li></ul><p>
+        </p><ul class="pp-checklist"><li><strong>Experiência específica em saúde</strong>, e não em Direito Civil em geral — a interpretação de prontuários, protocolos assistenciais e pareceres de conselhos de medicina exige familiaridade com o setor.</li><li><strong>Experiência na defesa de profissionais e instituições de saúde</strong> ajuda a antecipar argumentos, avaliar riscos e organizar as provas.</li><li><strong>Domínio de perícia médica</strong>: grande parte das ações se decide na fase pericial. A elaboração de quesitos precisos e a análise crítica de laudos costuma ser decisiva.</li><li><strong>Postura ética e discreta</strong>: a matéria envolve sigilo médico, dados sensíveis e, muitas vezes, exposição pública. A confidencialidade não é opcional.</li><li><strong>Transparência sobre expectativas</strong>: um advogado sério apresenta cenários realistas, prazos e riscos, sem prometer resultados.</li></ul><p>
           Na SBA Advogados, a área de Direito Médico é conduzida por profissional com <strong>vivência anterior na Consultoria Jurídica da UNIMED</strong> e experiência em contencioso de responsabilidade civil, licitações da saúde e processos éticos em conselhos profissionais.
         </p></div></div></section>
     <section id="normas" class="pp-section pp-light pp-norms-band" aria-labelledby="h2-legislacao"><div class="pp-shell">
@@ -12607,11 +12647,12 @@ const perguntas = [
 <div class="pp-norm"><span class="pp-ordinal">08</span><p><strong>Normas da Anvisa</strong> — funcionamento de estabelecimentos, dispositivos médicos e boas práticas assistenciais.</p></div>
 </div><p class="pp-note">Este conteúdo tem caráter informativo e não substitui a análise técnica de um advogado no caso concreto.</p></div></section>
     <section id="faq" class="pp-section pp-light pp-faq-band" aria-labelledby="h2-faq"><div class="pp-shell pp-editorial-split">
-      <div class="pp-section-heading"><p class="pp-kicker">08 / Dúvidas frequentes</p><h2 id="h2-faq" class="pp-title">Perguntas frequentes</h2><p class="pp-lead">Respostas para as questões mais comuns sobre a área.</p></div><div class="pp-faq"><details><summary>O que é Direito Médico?<span class="pp-toggle-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="pp-answer"><p>É o ramo dedicado às relações jurídicas envolvendo profissionais da saúde, instituições hospitalares, pacientes e o poder público. Reúne responsabilidade civil, direito administrativo sanitário, direito trabalhista aplicado à saúde, direito da residência médica e defesa em processos éticos junto ao CRM e ao CFM.</p></div></details>
+      <div class="pp-section-heading"><p class="pp-kicker">08 / Dúvidas frequentes</p><h2 id="h2-faq" class="pp-title">Perguntas Frequentes</h2><p class="pp-lead">Respostas para as questões mais comuns sobre a área.</p></div><div class="pp-faq"><details><summary>O que é Direito Médico?<span class="pp-toggle-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="pp-answer"><p>É o ramo dedicado às relações jurídicas envolvendo profissionais da saúde, instituições hospitalares, pacientes e o poder público. Reúne responsabilidade civil, direito administrativo sanitário, direito trabalhista aplicado à saúde, direito da residência médica e defesa em processos éticos junto ao CRM e ao CFM.</p></div></details>
 <details><summary>Médico residente tem direito a auxílio-moradia?<span class="pp-toggle-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="pp-answer"><p>Sim. Quando a instituição de ensino não fornece moradia adequada, a Lei 6.932/81 assegura ao residente o pagamento de auxílio-moradia. O direito pode ser reivindicado judicialmente, inclusive quanto a valores retroativos, dentro do prazo prescricional aplicável.</p></div></details>
-<details><summary>O que caracteriza erro médico para fins de indenização?<span class="pp-toggle-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="pp-answer"><p>A responsabilidade do médico é, em regra, subjetiva: exige prova da conduta profissional afastada do padrão técnico (imprudência, negligência ou imperícia), do dano ao paciente e do nexo causal. Já a de hospitais e clínicas costuma ser objetiva, aplicando-se o Código de Defesa do Consumidor.</p></div></details>
+<details><summary>Como funciona a responsabilidade civil do médico?<span class="pp-toggle-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="pp-answer"><p>A responsabilidade do médico é, em regra, subjetiva: exige prova da conduta profissional afastada do padrão técnico (imprudência, negligência ou imperícia), do dano ao paciente e do nexo causal. Já a de hospitais e clínicas costuma ser objetiva, aplicando-se o Código de Defesa do Consumidor.</p></div></details>
 <details><summary>O escritório atende médicos e instituições fora de Belém?<span class="pp-toggle-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="pp-answer"><p>Sim. Estamos sediados em Belém (PA) e atuamos em processos judiciais e administrativos em todo o Brasil, com apoio de recursos digitais para reuniões, envio de documentos e acompanhamento de audiências virtuais.</p></div></details>
 <details><summary>Como funciona a primeira consulta em Direito Médico?<span class="pp-toggle-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="pp-answer"><p>É dedicada a compreender o caso concreto, analisar prontuários e documentos disponíveis e apresentar as alternativas jurídicas cabíveis. O sigilo profissional é integral, e o atendimento pode ser presencial ou remoto.</p></div></details>
+<div class="pp-faq-more"><p>Não encontrou a resposta que procurava?</p><a class="pp-button pp-button--gold" href="https://wa.me/5591986344794?text=Ol%C3%A1%21%20Estive%20no%20portal%20de%20Direito%20M%C3%A9dico%20da%20SBA%20e%20gostaria%20de%20esclarecer%20outra%20d%C3%BAvida." data-sba-pos="conteudo"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 20l.9-4.5a8.5 8.5 0 1 1 16.1-4Z"/><path d="M8 9c0 4 3 7 7 7l1-3-3-1-1 1-2-2 1-1-1-3Z"/></svg><span>Tenho outra Pergunta</span></a></div>
 </div></div></section>
     <section id="contato" class="pp-section pp-dark pp-contact" aria-labelledby="h2-contato"><div class="pp-shell pp-contact-inner"><div class="pp-section-heading"><p class="pp-kicker">09 / Atendimento</p><h2 id="h2-contato" class="pp-title">Precisa de um advogado de Direito Médico?</h2><p class="pp-lead">Descreva sua situação e a equipe da SBA Advogados retornará o contato para análise técnica e confidencial do caso.</p></div><a class="pp-button pp-button--gold" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20de%20Direito%20M%C3%A9dico." data-sba-pos="conteudo"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 20l.9-4.5a8.5 8.5 0 1 1 16.1-4Z"/><path d="M8 9c0 4 3 7 7 7l1-3-3-1-1 1-2-2 1-1-1-3Z"/></svg><span>Falar com um advogado</span></a></div></section>
   </main>
@@ -12688,19 +12729,46 @@ const perguntas = [
     input.addEventListener('keydown', event => { if (event.key === 'Escape') { input.value = ''; render(); } });
     search.hidden = entries.size === 0;
   }
-  // No content is hidden before the animation starts; all links remain native.
+  // Scroll Motion: the stylesheet owns all keyframes and timing.
+  // The observer only marks elements when they enter the viewport.
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const nativeMotion = window.CSS && CSS.supports('animation-timeline', 'view()');
-  if (!nativeMotion && !reduced.matches && 'IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) { entry.target.classList.add('pp-entered'); observer.unobserve(entry.target); }
-      });
-    }, { threshold: 0.05 });
-    document.querySelectorAll('.pp-section-heading,.pp-cms > section > h3,.pp-cms a.group.block,.pp-latest a.group.block,.pp-person,.pp-service,.pp-norm,.pp-faq details,.pp-cms details,.pp-prose').forEach(element => observer.observe(element));
-    const stop = event => { if (event.matches) { observer.disconnect(); document.querySelectorAll('.pp-entered').forEach(el => el.classList.remove('pp-entered')); } };
-    if (reduced.addEventListener) reduced.addEventListener('change', stop);
+  const targets = Array.from(document.querySelectorAll([
+    '.pp-section-heading', '.pp-search:not([hidden])', '.pp-cms > nav li',
+    '.pp-cms > section > h3', '.pp-cms > section > p',
+    '.pp-cms a.group.block', '.pp-latest a.group.block',
+    '.pp-person', '.pp-service', '.pp-norm', '.pp-faq details', '.pp-cms details',
+    '.pp-prose > p', '.pp-checklist > li', '.pp-library-end > a', '.pp-note',
+    '.pp-faq-more', '.pp-contact-inner > .pp-button', '.pp-footer-inner > div',
+    '.pp-footer-inner nav'
+  ].join(',')));
+  const sections = Array.from(document.querySelectorAll('main > .pp-section'));
+  let observer = null;
+  function stopMotion() {
+    if (observer) observer.disconnect();
+    document.body.classList.remove('pp-motion-enhanced');
+    targets.forEach(el => { el.classList.remove('pp-entered'); el.removeAttribute('data-pp-reveal'); });
+    sections.forEach(el => el.classList.remove('pp-section-arrived'));
   }
+  function startMotion() {
+    if (reduced.matches || !('IntersectionObserver' in window)) return;
+    if (!window.CSS || !CSS.supports('translate', '0 1px') || !CSS.supports('scale', '1')) return;
+    try {
+      observer = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const el = entry.target;
+          observer.unobserve(el);
+          if (el.matches('.pp-section')) el.classList.add('pp-section-arrived');
+          else el.classList.add('pp-entered');
+        }
+      }, { rootMargin:'0px 0px -20px 0px', threshold:0 });
+      document.body.classList.add('pp-motion-enhanced');
+      targets.forEach(el => { el.setAttribute('data-pp-reveal',''); observer.observe(el); });
+      sections.forEach(el => observer.observe(el));
+    } catch (_) { stopMotion(); }
+  }
+  if (reduced.addEventListener) reduced.addEventListener('change', () => { stopMotion(); if (!reduced.matches) startMotion(); });
+  startMotion();
 })();
   </script>
 </body>
