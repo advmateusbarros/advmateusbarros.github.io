@@ -198,6 +198,28 @@
    "data": "2026-07-28",
    "imagem": "",
    "tipo": "artigo"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/direitomedico/auxilio_moradia_para_medicos_residentes/",
+   "titulo": "Auxílio-Moradia para Médicos Residentes",
+   "descricao": "Auxílio-moradia do médico residente: Lei 6.932/81, Decreto 12.681/2025, Tema 325 da TNU, quem tem direito, valores de referência, prazo e simulador.",
+   "rotulo": "Guia do tema",
+   "area": "direitomedico",
+   "tese": "auxilio-moradia-residentes",
+   "data": "",
+   "imagem": "",
+   "tipo": "landing"
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/",
+   "titulo": "Bônus de 10% na Residência Médica: Mais Médicos, Direito Adquirido e MFC",
+   "descricao": "Entenda o bônus de 10% na residência médica após a Lei 15.233/2025: direito adquirido no Mais Médicos, regras da MFC e Portaria MEC 446/2026.",
+   "rotulo": "Guia do tema",
+   "area": "direitomedico",
+   "tese": "",
+   "data": "",
+   "imagem": "",
+   "tipo": "landing"
   }
  ]
 }

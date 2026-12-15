@@ -41,3 +41,33 @@
 .fp-page .fp-result-line[hidden],.fp-page .fp-prescription-value[hidden]{display:none!important}
 @media(max-width:480px){.fp-page .fp-result-line{padding:13px 12px}.fp-page .fp-prescription-value{align-items:flex-start;flex-direction:column}.fp-page .fp-result-line span{font-size:.8rem}}
 @media print{.fp-page .fp-result-hero,.fp-page .fp-result-lines,.fp-page .fp-prescription{background:white!important;box-shadow:none!important;border:1px solid #ccc}.fp-page .fp-result-line{break-inside:avoid}}
+
+/* SBA-EMBED-PREMIUM-1.3 — visual da ferramenta do motor da Central dentro de um artigo.
+   Escopo exclusivo: não modifica a calculadora independente nem seus cálculos. */
+.sba-ap-cms [data-sba-ferramenta]{color:#f5eee2!important;background:radial-gradient(ellipse at top right,#bd95552b,transparent 58%),linear-gradient(145deg,#292725,#121212)!important;border:1px solid #c49b57!important;border-radius:17px!important;box-shadow:0 18px 36px -24px #0009;min-width:0;max-width:100%;padding:clamp(16px,3vw,30px)!important;margin:24px 0!important;color-scheme:dark}
+.sba-ap-cms [data-sba-ferramenta] :is(p,ul,small,label,.sbaf-rotulo,.sbaf-ajuda,.sbaf-instrucao,.sbaf-vazio){color:#e1d8c9!important}
+.sba-ap-cms [data-sba-ferramenta] :is(.sbaf-tipo,.sbaf-res-titulo,.sbaf-quando,.sbaf-presel){color:#ead3a3!important;font-weight:700}
+.sba-ap-cms [data-sba-ferramenta] .sbaf-input{background:#1c1b19;color:#fff4df;border-color:#927341;max-width:100%;min-width:0}
+.sba-ap-cms [data-sba-ferramenta] .sbaf-input:focus{border-color:#e6c372;box-shadow:0 0 0 3px #c49b5738}
+.sba-ap-cms [data-sba-ferramenta] :is(.sbaf-pilula,.sbaf-item,.sbaf-fluxo-opcao,.sbaf-fluxo-etapa,.sbaf-evento,.sbaf-saida,.sbaf-dia){background:#252320;border-color:#927341;color:#f6eddb;min-width:0;transition:background .25s,border-color .25s,transform .25s}
+.sba-ap-cms [data-sba-ferramenta] :is(.sbaf-pilula,.sbaf-fluxo-opcao,.sbaf-item):hover{background:#403623;border-color:#dfb96b}
+.sba-ap-cms [data-sba-ferramenta] .sbaf-pilula[aria-pressed=true]{background:#e1c17d;border-color:#e1c17d;color:#201606}
+.sba-ap-cms [data-sba-ferramenta] :is(.sbaf-saida b,.sbaf-fluxo-res strong,.sbaf-progresso,.sbaf-mes){color:#ead3a3}
+.sba-ap-cms [data-sba-ferramenta] .sbaf-saida.sbaf-destaque{background:linear-gradient(135deg,#493820,#29241a);border-color:#c49b57}
+.sba-ap-cms [data-sba-ferramenta] :is(.sbaf-botao,.sbaf-principal){background:#e1c17d;color:#201606;border-color:#e1c17d;text-decoration:none;font-weight:650}
+.sba-ap-cms [data-sba-ferramenta] :is(.sbaf-botao,.sbaf-principal):hover{background:#f0d69d;transform:translateY(-2px)}
+.sba-ap-cms [data-sba-ferramenta] .sbaf-aviso{color:#d8cbb4;border-color:#c49b5760}
+.sba-ap-cms [data-sba-ferramenta] :is(.sbaf-campo,.sbaf-fluxo-res,.sbaf-campos,.sbaf-saidas){min-width:0;overflow-wrap:anywhere}
+.sba-ap-cms [data-sba-ferramenta] :is(.sbaf-fluxo-pergunta,.sbaf-item-titulo,.sbaf-rotulo){color:#f7e8c8}
+.sba-ap-cms [data-sba-ferramenta] a:not(.sbaf-botao){color:#ead3a3}
+.sba-ap-cms [data-sba-ferramenta] .sbaf-feito .sbaf-item-titulo{color:#c8b994}
+.sba-ap-cms [data-sba-ferramenta] .sbaf-resultado{border-color:#c49b5766}
+@media(max-width:560px){.sba-ap-cms [data-sba-ferramenta] :is(.sbaf-campos,.sbaf-saidas){grid-template-columns:minmax(0,1fr)}}
+@media print{.sba-ap-cms [data-sba-ferramenta],.sba-ap-cms [data-sba-ferramenta] *{color:#111!important;background:#fff!important;box-shadow:none!important;border-color:#aaa!important}}
+.sba-ap-cms [data-sba-ferramenta] :is(.sbaf-fluxo-res,.sbaf-fluxo-trilha li,.sbaf-quando){background:#30291e;border-color:#927341;color:#f5eee2}
+.sba-ap-cms [data-sba-ferramenta] :is(.sbaf-fluxo-res h4,.sbaf-fluxo-trilha b,.sbaf-dia b,.sbaf-dia span,.sbaf-fluxo-num){color:#ead3a3}
+.sba-ap-cms [data-sba-ferramenta] .sbaf-evento.sbaf-passado{opacity:.85}
+.sba-ap-cms [data-sba-ferramenta] .sbaf-nivel-positivo{border-left-color:#62c487}
+.sba-ap-cms [data-sba-ferramenta] .sbaf-nivel-atencao{border-left-color:#e8a958}
+.sba-ap-cms [data-sba-ferramenta] .sbaf-nivel-info{border-left-color:#78a8df}
+@media print{.sba-ap-cms [data-sba-ferramenta] :is(.sbaf-fluxo-res,.sbaf-fluxo-trilha li,.sbaf-quando){background:#fff!important;color:#111!important}}

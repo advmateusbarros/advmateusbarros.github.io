@@ -23,9 +23,9 @@
   const local = u => { try {const x=new URL(u,HOST);return x.protocol==='https:' && x.origin===HOST && !x.username && !x.password ? x : null;}catch{return null;} };
   // Avoid false duplicates for .html / extensionless paths, but keep distinct paths and case.
   const keyOf = u => {const x=local(u);return x ? x.pathname.replace(/\/index\.html$/i,'/').replace(/\.html$/i,'').replace(/\/+$/,'') : '';};
-  const contentURL = u => {const x=local(u); return x && /^\/(?:publicacoes|ferramentas)\/[^/]+\/.+/i.test(x.pathname) && !/\/$/.test(x.pathname) ? x.href : '';};
+  const contentURL = (u,guide=false) => {const x=local(u); return x && !x.search && !x.hash && (guide ? /^\/[^/]+\/[^/]+\/(?:index\.html)?$/i.test(x.pathname) && !/^\/(?:publicacoes|ferramentas|src|assets)\//i.test(x.pathname) : /^\/(?:publicacoes|ferramentas)\/[^/]+\/.+/i.test(x.pathname) && !/\/$/.test(x.pathname)) ? x.href : '';};
   const imgURL = u => {const x=local(u);return x && /^\/(?:publicacoes\/imagens|src\/images)\//.test(x.pathname) ? x.href : '';};
-  const pathArea = u => {const x=local(u);return x?.pathname.match(/^\/(?:publicacoes|ferramentas)\/([^/]+)\//)?.[1] || '';};
+  const pathArea = (u,guide=false) => {const x=local(u);return x?.pathname.match(guide ? /^\/([^/]+)\// : /^\/(?:publicacoes|ferramentas)\/([^/]+)\//)?.[1] || '';};
   const guessKind = (u, label, c) => c?.dataset.bpKind==='guia'?'guia':(/^\/ferramentas\//.test(local(u)?.pathname || '') || /^ferramenta\b/i.test(label))?'ferramenta':'artigo';
   let saved = new Set();
   try {const v=JSON.parse(localStorage.getItem('sba-biblioteca-salvos-v1') || '[]');if(Array.isArray(v))saved=new Set(v.filter(x=>typeof x==='string'));}catch{}
@@ -83,37 +83,37 @@
     const a=$('a[href]',c), h=a&&$('h3',a);if(!a||!h)return;
     const href=a.getAttribute('href'), key=keyOf(href);if(!key)return;
     if(records.has(key)){c.hidden=true;return;}
-    const label=text($('span',a)), guide=s.el.hasAttribute('data-bp-guides');const area=guide?'direitomedico':pathArea(href)||s.area||'outros';
+    const label=text($('span',a)), guide=s.el.hasAttribute('data-bp-guides');const area=c.dataset.bpArea||pathArea(href,guide)||s.area||'outros';
     if(!areaNames.has(area))areaNames.set(area,labels[area]||s.name);
     const r={key,el:c,link:a,section:s,title:text(h),label,description:text($('p',a)),theme:'',date:dateOK(c.dataset.bpDate)?c.dataset.bpDate:'',kind:guide?'guia':guessKind(href,label,c),area,ordinal:ordinal++,static:true};
     s.items.push(r);records.set(key,r);decorate(r);
   }
   for(const sec of Array.from(main.children).filter(e=>e.matches('section[id]'))){
     const g=Array.from(sec.children).find(e=>e.matches('div.grid'));if(!g)continue;
-    const first=$('article a[href]',g), area=sec.hasAttribute('data-bp-guides')?'direitomedico':knownIds[sec.id]||pathArea(first?.getAttribute('href'))||sec.id;
+    const first=$('article a[href]',g), area=sec.hasAttribute('data-bp-guides')?'':knownIds[sec.id]||pathArea(first?.getAttribute('href'))||sec.id;
     const s=registerSection(sec,area);for(const c of Array.from(g.children).filter(e=>e.matches('article')))registerCard(c,s);
   }
   function addFromIndex(item){
     if(!item||typeof item!=='object'||typeof item.url!=='string'||typeof item.titulo!=='string'||!item.titulo.trim())return;
-    const href=contentURL(item.url), key=keyOf(href);if(!href||!key)return;
-    const area=typeof item.area==='string'&&/^[a-z0-9_-]{1,70}$/i.test(item.area)?item.area:pathArea(href)||'outros';
+    const guide=item.tipo==='landing', href=contentURL(item.url,guide), key=keyOf(href);if(!href||!key)return;
+    const area=typeof item.area==='string'&&/^[a-z0-9_-]{1,70}$/i.test(item.area)?item.area:pathArea(href,guide)||'outros';
     const title=item.titulo.trim(), label=typeof item.rotulo==='string'?item.rotulo:'Publicação jurídica', date=dateOK(item.data)?item.data:'', theme=typeof item.tese==='string'?item.tese.replace(/-/g,' '):'';
-    const kind=item.tipo==='ferramenta'||/^\/ferramentas\//.test(local(href)?.pathname||'')?'ferramenta':'artigo';
+    const kind=guide?'guia':item.tipo==='ferramenta'||/^\/ferramentas\//.test(local(href)?.pathname||'')?'ferramenta':'artigo';
     const old=records.get(key);
-    if(old){old.date=date||old.date;old.theme=theme;old.kind=kind;
+    if(!areaNames.has(area))areaNames.set(area,labels[area]||area.replace(/[-_]/g,' '));
+    if(old){old.date=date||old.date;old.theme=theme;old.kind=kind;old.area=area;
       // HTML from a CMS publication is authoritative; index titles enrich older manual cards.
       if(!old.el.hasAttribute('data-sba-cms')){old.title=title;$('h3',old.link).textContent=title;old.link.href=href;}
       if(!old.description&&typeof item.descricao==='string'){old.description=item.descricao;old.link.insertBefore(make('p','',old.description),old.link.lastElementChild);}
       decorate(old);return;}
-    if(!areaNames.has(area))areaNames.set(area,labels[area]||area.replace(/[-_]/g,' '));
-    const s=ensureSection(area);const c=make('article','group h-full');c.dataset.bpSource='indice';const a=make('a');a.href=href;
+    const s=guide?sections.get($('#guias-juridicos')):ensureSection(area);if(!s)return;const c=make('article','group h-full');c.dataset.bpSource='indice';const a=make('a');a.href=href;
     const img=imgURL(item.imagem);if(img){const im=make('img');im.src=img;im.alt='';im.loading='lazy';im.decoding='async';im.addEventListener('error',()=>im.remove(),{once:true});a.append(im);}
     const description=typeof item.descricao==='string'?item.descricao.trim():'';
-    a.append(make('span','',label),make('h3','',title));if(description)a.append(make('p','',description));a.append(make('span','',kind==='ferramenta'?'Usar a ferramenta →':'Ler o artigo →'));c.append(a);s.grid.append(c);
+    a.append(make('span','',label),make('h3','',title));if(description)a.append(make('p','',description));a.append(make('span','',kind==='guia'?'Explorar guia →':kind==='ferramenta'?'Usar a ferramenta →':'Ler o artigo →'));c.append(a);s.grid.append(c);
     const r={key,el:c,link:a,section:s,title,label,description,theme,date,kind,area,ordinal:ordinal++,static:false};s.items.push(r);records.set(key,r);decorate(r);
   }
   function populateAreas(){const prev=state.area;areaSel.replaceChildren(new Option('Todas as áreas',''));[...areaNames].sort((a,b)=>a[1].localeCompare(b[1],'pt-BR')).forEach(([k,v])=>areaSel.add(new Option(v,k)));if([...areaSel.options].some(o=>o.value===prev))areaSel.value=prev;else state.area='';}
-  function metrics(){const all=[...records.values()];const count=k=>all.filter(r=>r.kind===k).length;for(const [k,v] of Object.entries({articles:count('artigo'),tools:count('ferramenta'),areas:new Set(all.filter(r=>r.kind!=='guia').map(r=>r.area)).size})){const el=$(`[data-bp-stat="${k}"]`);if(el)el.textContent=v;}
+  function metrics(){const all=[...records.values()];const count=k=>all.filter(r=>r.kind===k).length;for(const [k,v] of Object.entries({articles:count('artigo'),tools:count('ferramenta'),areas:new Set(all.map(r=>r.area)).size})){const el=$(`[data-bp-stat="${k}"]`);if(el)el.textContent=v;}
     $$('[data-bp-area-shortcut]').forEach(a=>{const area=knownIds[a.dataset.bpAreaShortcut]||a.dataset.bpAreaShortcut;const count=all.filter(r=>r.area===area&&r.kind!=='guia').length;const el=$('[data-bp-count]',a);if(el){el.textContent=count?`${count}`:'';el.hidden=!count;}const s=[...sections.values()].find(s=>s.area===area&&!s.el.hasAttribute('data-bp-guides'));if(s&&count)a.href='#'+s.el.id;});}
   const collator=new Intl.Collator('pt-BR',{sensitivity:'base'});
   function match(r){return (!state.area||r.area===state.area)&&(!state.type||r.kind===state.type)&&(!state.saved||saved.has(r.key))&&normalize(state.q).split(/\s+/).filter(Boolean).every(t=>r.search.includes(t));}
