@@ -4,28 +4,29 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/assedio-moral-empresas-prevencao-defesa.html",
    "titulo": "Assédio moral nas empresas: como prevenir condenações e fortalecer a defesa trabalhista",
-   "rotulo": "Prevenção trabalhista empresarial",
+   "descricao": "Entenda o ônus da prova em ações de assédio moral, a decisão do TST sobre prova dividida e as medidas de prevenção, apuração e documentação para empresas.",
+   "rotulo": "Direito do Trabalho",
    "area": "trabalhista",
-   "tese": "",
+   "tese": "assedio-moral-trabalho",
    "data": "2026-12-15",
    "imagem": "",
-   "tipo": "artigo",
-   "descricao": "Entenda o ônus da prova em ações de assédio moral, a decisão do TST sobre prova dividida e as medidas de prevenção, apuração e documentação para empresas."
+   "tipo": "artigo"
   },
   {
    "url": "https://souzabarrosaraujo.adv.br/ferramentas/direitomedico/simulador-de-auxilio-moradia-do-medico-residente.html",
    "titulo": "Simulador de auxílio-moradia do médico residente",
-   "rotulo": "Ferramenta · Simulador",
+   "descricao": "Estime o auxílio-moradia da residência médica mês a mês, com os regimes de 30% e 10%, reajustes da bolsa e abatimentos. Consulte a memória de cálculo.",
+   "rotulo": "Ferramenta interativa",
    "area": "direitomedico",
    "tese": "auxilio-moradia-residentes",
    "data": "2026-12-15",
    "imagem": "",
-   "tipo": "ferramenta",
-   "descricao": "Estime o auxílio-moradia da residência médica mês a mês, com os regimes de 30% e 10%, reajustes da bolsa e abatimentos. Consulte a memória de cálculo."
+   "tipo": "ferramenta"
   },
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-terceirizacao.html",
    "titulo": "Fim da escala 6x1 nos contratos de terceirização: quem deverá arcar com os novos custos?",
+   "descricao": "O fim da escala 6x1 aumentou os custos do seu contrato de terceirização? Saiba quando é possível solicitar revisão contratual e reequilíbrio financeiro. ",
    "rotulo": "Direito do Trabalho para empresas",
    "area": "trabalhista",
    "tese": "fim-da-escala-6x1",
@@ -36,6 +37,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/medicos-clt-horas-extras.html",
    "titulo": "Fim da escala 6x1: Médicos contratados pela CLT terão direito a horas extras após o fim da escala 6x1?",
+   "descricao": "Médicos contratados pela CLT poderão perder o direito às horas extras? Entenda as novas regras, os limites salariais e os impactos nos plantões médicos.",
    "rotulo": "Direito médico do Trabalho",
    "area": "trabalhista",
    "tese": "fim-da-escala-6x1",
@@ -46,6 +48,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-empresas.html",
    "titulo": "Fim da escala 6x1: o que muda para as empresas? Entenda os novos limites, os prazos de adequação e os cuidados que devem ser adotados",
+   "descricao": "Entenda o fim da escala 6x1, os novos prazos, o aumento do custo das horas extras e como adequar sua empresa para evitar multas e passivos trabalhistas.",
    "rotulo": "Direito do Trabalho para Empresas",
    "area": "trabalhista",
    "tese": "fim-da-escala-6x1",
@@ -56,6 +59,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/empregados-21-mil-horas-extras.html",
    "titulo": "Quem ganha acima de R$ 21 mil perde as horas extras? Entenda a nova regra:",
+   "descricao": "Quem ganha acima de R$ 21 mil perde as horas extras? A nova regra trabalhista pode dispensar empregados de alta remuneração do controle de jornada.",
    "rotulo": "Direito do Trabalho para empresas",
    "area": "trabalhista",
    "tese": "fim-da-escala-6x1",
@@ -66,6 +70,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade",
    "titulo": "Erro Médico: Quando Cabe Indenização?",
+   "descricao": "Saiba quando um erro médico pode gerar responsabilidade civil e indenização ao paciente. Entenda seus direitos com o SBA Advogados.",
    "rotulo": "Direito Médico",
    "area": "direitomedico",
    "tese": "",
@@ -76,6 +81,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html",
    "titulo": "Preço Muito Baixo na Licitação? Saiba Como Defender Sua Proposta",
+   "descricao": "Sua proposta foi desclassificada por estar abaixo de 75% do valor estimado? Descubra como reverter esse cenário com base na Lei 14.133/2021.",
    "rotulo": "Licitações e Contratos Administrativos",
    "area": "licitacoes",
    "tese": "",
@@ -86,6 +92,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html",
    "titulo": "Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer",
+   "descricao": "Saiba como solicitar transferência/remanejamento no Mais Médicos, quais documentos são necessários e como recorrer de uma negativa. Guia completo para médicos.",
    "rotulo": "Mais Médicos",
    "area": "direitomedico",
    "tese": "transferencia-remanejamento",
@@ -96,6 +103,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html",
    "titulo": "Indenizações e benefícios do Programa Mais Médicos: o que o médico precisa saber",
+   "descricao": "Entenda os critérios para receber integralmente a indenização no Mais Médicos valores das parcelas e benefícios no Programa Mais Médicos.",
    "rotulo": "Mais Médicos – Indenizações",
    "area": "direitomedico",
    "tese": "indenizacao-mais-medicos",
@@ -106,6 +114,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes",
    "titulo": "Auxílio-moradia retroativo: como calcular",
+   "descricao": "Como calcular o auxílio-moradia retroativo da residência médica: meses no prazo de 5 anos, 30% da bolsa bruta até 20/10/2025, 10% depois, exemplo e simulador.",
    "rotulo": "Direito Médico",
    "area": "direitomedico",
    "tese": "auxilio-moradia-residentes",
@@ -116,6 +125,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html",
    "titulo": "Bônus de 10% na Residência Médica: quem tem direito e como garantir (PROVAB e Mais Médicos)",
+   "descricao": "Bônus de 10% na prova de residência médica para quem fez PROVAB ou Mais Médicos: base legal, direito adquirido, requisitos, como recorrer no edital e quando entrar com mandado de segurança.",
    "rotulo": "Direito Médico",
    "area": "direitomedico",
    "tese": "bonificacao-residencia-medica",
@@ -126,6 +136,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html",
    "titulo": "Como Evitar Ser Desclassificado em Licitações: guia estratégico (Lei 14.133/2021)",
+   "descricao": "Guia prático para evitar a desclassificação em licitações públicas sob a Lei 14.133/2021: erros mais comuns, checklist de proposta, defesa administrativa e caminhos judiciais.",
    "rotulo": "Licitações e Contratos Administrativos",
    "area": "licitacoes",
    "tese": "",
@@ -136,6 +147,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/como-pagar-menos-impostos-legalmente.html",
    "titulo": "Como Pagar Menos Impostos Legalmente: guia de planejamento tributário para empresas",
+   "descricao": "Como pagar menos impostos de forma legal: planejamento tributário, escolha do regime (Simples, Presumido, Lucro Real), recuperação de créditos e incentivos fiscais. Guia jurídico da SBA Advogados.",
    "rotulo": "Direito Tributário",
    "area": "tributario",
    "tese": "planejamento-tributario",
@@ -146,6 +158,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/iss-fixo-sociedades-uniprofissionais.html",
    "titulo": "ISS Fixo para Sociedades Uniprofissionais: como não pagar ISS sobre o faturamento",
+   "descricao": "Clínicas e escritórios podem recolher ISS fixo por profissional em vez de sobre o faturamento. Entenda a base legal (DL 406/68, LC 116/2003, STJ), os requisitos e como recuperar o que foi pago a mais nos últimos 5 anos.",
    "rotulo": "Direito Tributário",
    "area": "tributario",
    "tese": "iss-fixo-sociedades-uniprofissionais",
@@ -156,6 +169,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/criminal/prisao-em-flagrante-primeiras-24-horas.html",
    "titulo": "Prisão em Flagrante: o que fazer nas primeiras 24 horas",
+   "descricao": "Guia jurídico sobre prisão em flagrante: direitos do preso, comunicação à família, papel do advogado, audiência de custódia em até 24 horas e possibilidade de liberdade provisória.",
    "rotulo": "Direito Criminal",
    "area": "criminal",
    "tese": "",
@@ -166,6 +180,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/recuperacao-de-creditos-tributarios.html",
    "titulo": "Recuperação de Créditos Tributários: como sua empresa pode reaver impostos pagos a mais",
+   "descricao": "Recuperação de créditos tributários: como restituir ou compensar impostos federais, estaduais e municipais pagos a mais nos últimos 5 anos. Base legal, teses aplicáveis, vias administrativa e judicial.",
    "rotulo": "Direito Tributário",
    "area": "tributario",
    "tese": "recuperacao-de-creditos-tributarios",
@@ -176,6 +191,7 @@
   {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-de-municipio-no-mais-medicos.html",
    "titulo": "Transferência de Município no Programa Mais Médicos: quando é possível e como pedir",
+   "descricao": "Guia jurídico sobre a transferência de município no Programa Mais Médicos: hipóteses admitidas, base legal (Lei 12.871/2013), pedido administrativo ao Ministério da Saúde e caminhos judiciais.",
    "rotulo": "Direito Médico",
    "area": "direitomedico",
    "tese": "transferencia-remanejamento",
