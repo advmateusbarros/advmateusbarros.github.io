@@ -22,3 +22,22 @@
 .fp-page .fp-conditional small{display:block;color:#e5d8c4;line-height:1.5;margin-top:6px}
 .fp-page .fp-table td:last-child{font-weight:600;color:#ead3a3;min-width:130px}
 @media(max-width:560px){.fp-page #fp-prior .fp-options,.fp-page #fp-post .fp-options{grid-template-columns:1fr}.fp-page .fp-date-pair{gap:8px}.fp-page .fp-date-pair select{padding-inline:10px}}
+
+/* v1.2 — leitura do resultado: um total, composição e prazo. */
+.fp-page .fp-result-hero{border:1px solid #b590535c;border-radius:17px;padding:clamp(16px,3vw,26px);margin-top:24px;background:radial-gradient(ellipse at 90% 0%,#a57b3832,transparent 72%),linear-gradient(145deg,#29241d,#171717);box-shadow:0 12px 32px #0003}
+.fp-page .fp-result-hero .fp-result-label{margin:0 0 8px;color:#ead3a3}
+.fp-page .fp-result-lines{border:1px solid var(--fp-edge);border-radius:14px;overflow:hidden;background:#ffffff04}
+.fp-page .fp-result-line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;transition:background .25s}
+.fp-page .fp-result-line+.fp-result-line{border-top:1px solid var(--fp-edge)}
+.fp-page .fp-result-line:hover{background:#c49b5712}
+.fp-page .fp-result-line span,.fp-page .fp-prescription-value span{display:block;color:#f4eee4;font-weight:600;font-size:.9rem}
+.fp-page .fp-result-line small,.fp-page .fp-prescription-value small{display:block;color:#c7bfb2;font-size:.78rem;line-height:1.5;margin-top:4px}
+.fp-page .fp-result-line strong,.fp-page .fp-prescription-value strong{color:#f2d69b;font-size:clamp(.95rem,2.2vw,1.35rem);font-variant-numeric:tabular-nums;white-space:nowrap}
+.fp-page .fp-result-counts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fp-page .fp-prescription{border:1px solid #b5905366;border-radius:14px;background:linear-gradient(145deg,#2d271d,#1b1916);padding:clamp(16px,3vw,23px);margin:22px 0;box-shadow:0 8px 26px #0003}
+.fp-page .fp-prescription h3{color:#f4dfb0;margin:6px 0 10px}
+.fp-page .fp-prescription p{color:#ded5c7;margin:8px 0;line-height:1.6}
+.fp-page .fp-prescription-value{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;margin:10px 0;border-top:1px solid #b5905344;border-bottom:1px solid #b5905344}
+.fp-page .fp-result-line[hidden],.fp-page .fp-prescription-value[hidden]{display:none!important}
+@media(max-width:480px){.fp-page .fp-result-line{padding:13px 12px}.fp-page .fp-prescription-value{align-items:flex-start;flex-direction:column}.fp-page .fp-result-line span{font-size:.8rem}}
+@media print{.fp-page .fp-result-hero,.fp-page .fp-result-lines,.fp-page .fp-prescription{background:white!important;box-shadow:none!important;border:1px solid #ccc}.fp-page .fp-result-line{break-inside:avoid}}

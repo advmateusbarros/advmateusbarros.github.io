@@ -1,4 +1,4 @@
-/* SBA | Motor de cálculo v1.1. Sem rede, sem DOM; centavos inteiros. */
+/* SBA | Motor de cálculo v1.2. Sem rede, sem DOM; centavos inteiros. */
 (function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.SBAAuxilio=factory();})(typeof globalThis!=='undefined'?globalThis:this,function(){'use strict';
  const parseMonth=s=>{if(typeof s!=='string'||!/^\d{4}-(0[1-9]|1[0-2])$/.test(s))throw Error('Mês inválido.');const [y,m]=s.split('-').map(Number);if(y<1900||y>2200)throw Error('Ano inválido.');return y*12+m-1;};
  const month=n=>`${Math.floor(n/12)}-${String(n%12+1).padStart(2,'0')}`;
@@ -11,9 +11,9 @@
  if(n<=transition){if(!['no','yes','offered','unknown'].includes(housing))throw Error('Informe a moradia no período anterior.');if(housing==='yes')reason='Moradia efetivamente fornecida';else {before=Math.round(salary*30/100*(n===transition?20/31:1));rate=n===transition?'30% × 20/31':'30%';conditional=housing!=='no'||n===transition;reason=n===transition?'Outubro/2025: hipótese proporcional até dia 20':housing==='offered'?'Oferta sem fornecimento efetivo: análise individual':housing==='unknown'?'Fornecimento a confirmar: análise individual':'Referência TNU, sem moradia fornecida';if(n===transition&&housing!=='no')reason+='; fornecimento a confirmar';}}
  else {if(!['no','yes','unknown'].includes(housing))throw Error('Informe a oferta de moradia no regime atual.');if(housing==='yes')reason='Estrutura habitacional disponibilizada (regime atual)';else if(p.approval!=='approved')reason=({none:'Sem requerimento administrativo',denied:'Requerimento negado: análise individual',pending:'Requerimento pendente: análise individual',unknown:'Situação administrativa a confirmar'})[p.approval]||'Sem deferimento confirmado';else if(n<=approval)reason='Anterior ao mês seguinte ao deferimento';else {after=Math.round(salary*10/100);rate='10%';conditional=housing==='unknown';reason=conditional?'Estrutura habitacional a confirmar':'Mês posterior ao deferimento';}}
  const gross=before+after,deducted=Math.min(gross,paid),net=gross-deducted;
- if(outside)reason='Fora do recorte de 60 meses · '+reason;
- return {month:m,salary,paid,deducted,before,after,gross,net,rate,reason,conditional,outside,included:!outside&&!conditional&&gross>0};});
- const sum=(items,k)=>items.reduce((s,x)=>s+x[k],0),base=rows.filter(x=>!x.outside&&!x.conditional),review=rows.filter(x=>!x.outside&&x.conditional),old=rows.filter(x=>x.outside);
- return {rows,before:sum(base,'before'),after:sum(base,'after'),gross:sum(base,'gross'),deducted:sum(base,'deducted'),net:sum(base,'net'),conditional:sum(review,'net'),conditionalCount:review.filter(x=>x.gross>0).length,outside:sum(old,'net'),outsideCount:old.length,included:base.filter(x=>x.included).length,excluded:rows.filter(x=>!x.included).length,currentOmitted:parseMonth(p.end)===r,reference:p.reference,cutoff:month(r-60)};}
+ if(outside)reason='Anterior ao recorte de cinco anos · '+reason;
+ return {month:m,salary,paid,deducted,before,after,gross,net,rate,reason,conditional,outside,included:!outside&&gross>0};});
+ const sum=(items,k)=>items.reduce((s,x)=>s+x[k],0),base=rows.filter(x=>!x.outside),review=rows.filter(x=>!x.outside&&x.conditional),old=rows.filter(x=>x.outside);
+ return {rows,before:sum(base,'before'),after:sum(base,'after'),gross:sum(base,'gross'),deducted:sum(base,'deducted'),net:sum(base,'net'),conditional:sum(review,'net'),conditionalCount:review.filter(x=>x.gross>0).length,beforeCount:base.filter(x=>x.before>0).length,afterCount:base.filter(x=>x.after>0).length,otherExcluded:base.filter(x=>!x.included).length,outside:sum(old,'net'),outsideCount:old.length,included:base.filter(x=>x.included).length,excluded:rows.filter(x=>!x.included).length,currentOmitted:parseMonth(p.end)===r,reference:p.reference,cutoff:month(r-60)};}
  return {calculate,period,parseMonth,month,cents};
 });
