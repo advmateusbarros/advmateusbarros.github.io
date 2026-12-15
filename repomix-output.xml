@@ -52,6 +52,9 @@ direitomedico/
   index.html
 direitotributario/
   index.html
+ferramentas/
+  direitomedico/
+    simulador-de-auxilio-moradia-do-medico-residente.html
 publicacoes/
   criminal/
     prisao-em-flagrante-primeiras-24-horas.html
@@ -93,6 +96,7 @@ src/
     artigo.css
     artigopremium.css
     bibliotecapremium.css
+    ferramentapremium.css
     landingdark.css
     landingpremium.css
     portalpremium.css
@@ -235,9 +239,11 @@ src/
   js/
     artigo-plus.js
     bibliotecapremium.js
+    ferramentapremium.js
     head.js
     sba-medicao.js
     script.js
+    simulador-auxilio-moradia.js
 404.html
 CLAUDE.md
 CNAME
@@ -5593,6 +5599,36 @@ Os artigos e as ferramentas do site são informativos, assinados pelos advogados
 - WhatsApp: +55 91 98634-4794
 </file>
 
+<file path="ferramentas/direitomedico/simulador-de-auxilio-moradia-do-medico-residente.html">
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#0a0a0b" name="theme-color"/><title>Simulador de auxílio-moradia do médico residente | SBA Advogados</title><meta content="Estime o auxílio-moradia da residência médica mês a mês, com os regimes de 30% e 10%, reajustes da bolsa e abatimentos. Consulte a memória de cálculo." name="description"/><meta content="index,follow" name="robots"/><meta content="ferramenta" name="sba-tipo"/><meta content="direitomedico" name="sba-area"/><meta content="auxilio-moradia-residentes" name="sba-tese"/><meta content="Direito Médico" property="article:section"/><link href="https://souzabarrosaraujo.adv.br/ferramentas/direitomedico/simulador-de-auxilio-moradia-do-medico-residente.html" rel="canonical"/><meta content="website" property="og:type"/><meta content="Simulador de auxílio-moradia do médico residente" property="og:title"/><meta content="Estime o auxílio-moradia da residência médica mês a mês, com os regimes de 30% e 10%, reajustes da bolsa e abatimentos. Consulte a memória de cálculo." property="og:description"/><meta content="https://souzabarrosaraujo.adv.br/ferramentas/direitomedico/simulador-de-auxilio-moradia-do-medico-residente.html" property="og:url"/><meta content="pt_BR" property="og:locale"/><meta content="summary" name="twitter:card"/><meta content="Simulador de auxílio-moradia do médico residente" name="twitter:title"/><meta content="Estime o auxílio-moradia da residência médica mês a mês, com os regimes de 30% e 10%, reajustes da bolsa e abatimentos. Consulte a memória de cálculo." name="twitter:description"/><link href="/src/images/novaslogos/ATUAL/favicon/favicon.svg" rel="icon"/><link href="/src/css/ferramentapremium.css?v=1.2" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Simulador de auxílio-moradia do médico residente", "url": "https://souzabarrosaraujo.adv.br/ferramentas/direitomedico/simulador-de-auxilio-moradia-do-medico-residente.html", "description": "Estime o auxílio-moradia da residência médica mês a mês, com os regimes de 30% e 10%, reajustes da bolsa e abatimentos. Consulte a memória de cálculo.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "publisher": {"@type": "Organization", "name": "Souza Barros Araújo Advogados Associados", "url": "https://souzabarrosaraujo.adv.br/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://souzabarrosaraujo.adv.br/"}, {"@type": "ListItem", "position": 2, "name": "Direito Médico", "item": "https://souzabarrosaraujo.adv.br/direitomedico/"}, {"@type": "ListItem", "position": 3, "name": "Auxílio-moradia", "item": "https://souzabarrosaraujo.adv.br/direitomedico/auxilio_moradia_para_medicos_residentes/"}, {"@type": "ListItem", "position": 4, "name": "Simulador de auxílio-moradia do médico residente", "item": "https://souzabarrosaraujo.adv.br/ferramentas/direitomedico/simulador-de-auxilio-moradia-do-medico-residente.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Preciso informar meu nome ou telefone?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O cálculo é executado no navegador. O nome da instituição é opcional e não é transmitido pelo simulador. Se desejar, você pode compartilhar o resumo com a SBA pelo WhatsApp."}}, {"@type": "Question", "name": "Qual percentual é usado?", "acceptedAnswer": {"@type": "Answer", "text": "Usamos 30% antes da regulamentação, quando não houve moradia efetivamente fornecida, e 10% a partir do mês seguinte ao deferimento, se não houver estrutura disponibilizada. Outubro de 2025 é incluído proporcionalmente (20/31), como aproximação."}}, {"@type": "Question", "name": "Por que o último mês ainda em andamento não entra?", "acceptedAnswer": {"@type": "Answer", "text": "Para não estimar parcelas futuras ou incompletas, a ferramenta usa competências mensais encerradas. Informe datas e valores exatos para uma análise jurídica individual."}}, {"@type": "Question", "name": "E se eu não tiver solicitado o auxílio?", "acceptedAnswer": {"@type": "Answer", "text": "Para parcelas anteriores ao decreto, o Tema 325 da TNU dispensa requerimento administrativo. Desde 21/10/2025, o requerimento deve ser feito durante o vínculo ativo. Negativa ou demora exigem análise individual; não são equiparadas a deferimento."}}, {"@type": "Question", "name": "A estimativa inclui correção e juros?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O resultado corresponde à soma nominal das referências mensais, descontados os pagamentos informados. Atualização monetária, juros e prescrição dependem das circunstâncias e do regime jurídico aplicável."}}, {"@type": "Question", "name": "Minha instituição é privada. Posso usar?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A ferramenta usa o recorte de cinco anos para a estimativa; parcelas anteriores são identificadas separadamente. Em instituições privadas, o prazo prescricional pode ser diferente."}}, {"@type": "Question", "name": "Terminei a residência antes do decreto. E agora?", "acceptedAnswer": {"@type": "Answer", "text": "A regulamentação posterior não reduz automaticamente a indenização pelas parcelas anteriores. A referência de 30% depende da ausência de fornecimento efetivo de moradia; a mera existência de estrutura habitacional não resolve, por si só, o direito. Devem ser avaliados os documentos e os prazos do caso."}}]}</script>
+<script defer="" src="/src/js/sba-medicao.js"></script><script defer="" src="/src/js/simulador-auxilio-moradia.js?v=1.2"></script><script defer="" src="/src/js/ferramentapremium.js?v=1.2"></script></head>
+<body class="fp-page" data-sba-area="direitomedico"><a class="fp-skip" href="#simulador">Ir para a calculadora</a>
+<header class="fp-header"><div class="fp-shell fp-header-inner"><a aria-label="SBA Advogados — início" class="fp-logo" href="/"><img alt="Souza Barros Araújo Advogados" src="/src/images/novaslogos/ATUAL/svg/sba-horizontal-dourado.svg"/></a><button aria-controls="fp-nav" aria-expanded="false" aria-label="Abrir menu" class="fp-menu" type="button">☰</button><nav aria-label="Navegação principal" class="fp-nav" id="fp-nav"><a href="/">Início</a><a href="/direitomedico/">Direito Médico</a><a href="/publicacoes/">Biblioteca</a><a href="#metodologia">Metodologia</a><a class="fp-button" data-fp-start="" href="#simulador">Simular agora ↗</a></nav></div></header>
+<main><section class="fp-hero"><div class="fp-shell"><nav aria-label="Caminho de navegação" class="fp-breadcrumb"><a href="/">Início</a><span>›</span><a href="/direitomedico/">Direito Médico</a><span>›</span><a href="/direitomedico/auxilio_moradia_para_medicos_residentes/">Auxílio-moradia</a><span>›</span><span aria-current="page">Simulador</span></nav><div class="fp-hero-grid"><div><div class="fp-kicker">SBA Ferramentas · Direito Médico</div><h1>Seu auxílio-moradia, <em>mês a mês.</em></h1><p class="fp-lead">Calcule uma estimativa com a sua bolsa, o período da residência e os critérios jurídicos de cada época. Entenda de onde vem cada parcela.</p><div class="fp-actions"><a class="fp-button" data-fp-start="" href="#simulador">Começar minha simulação <span aria-hidden="true">→</span></a><a class="fp-button fp-secondary" href="#metodologia">Entender o cálculo</a></div><div class="fp-proof"><span>Sem cadastro</span><span>Memória de cálculo</span><span>Respostas no navegador</span></div></div><aside aria-label="Exemplo ilustrativo de resultado" class="fp-showcase"><div class="fp-showcase-top"><span class="fp-tag">Exemplo ilustrativo</span><span aria-hidden="true" class="fp-icon">∑</span></div><p class="fp-showcase-label">Estimativa nominal · 36 meses</p><div class="fp-showcase-number">R$ 46.320,00</div><div class="fp-bars"><div><div class="fp-bar-label"><span>10 meses × R$ 4.000 × 30%</span><strong>R$ 12.000</strong></div><div class="fp-bar-track"><span class="fp-example-bar-one"></span></div></div><div><div class="fp-bar-label"><span>26 meses × R$ 4.400 × 30%</span><strong>R$ 34.320</strong></div><div class="fp-bar-track"><span class="fp-example-bar-two"></span></div></div></div><p class="fp-caption">Mar/2022 a fev/2025, referência dez/2026. Cenário hipotético, sem moradia, sem pagamentos, sem juros ou correção. Não é promessa de recebimento.</p></aside></div></div></section>
+<section class="fp-section fp-section-alt" id="simulador"><div class="fp-shell"><div class="fp-section-heading"><div><div class="fp-kicker">01 · Simulação personalizada</div><h2>Vamos entender <em>seu período.</em></h2><p>Você pode voltar e alterar as respostas. Nenhum contato é necessário para visualizar o resultado.</p></div><button class="fp-button fp-secondary" hidden="" id="fp-example" type="button">Testar exemplo ilustrativo ↗</button></div>
+<div class="fp-workspace"><div><noscript><p class="fp-noscript">Ative o JavaScript para usar o simulador. Consulte o <a href="/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html">artigo sobre o cálculo</a> para fazer a conta manualmente.</p></noscript><div aria-live="polite" class="fp-noscript" id="fp-load">Carregando a calculadora. Se não iniciar, consulte o <a href="/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html">guia de cálculo</a>.</div>
+<form class="fp-wizard sbaf" hidden="" id="fp-form" novalidate=""><div class="fp-wizard-head"><div class="fp-step-top"><span id="fp-step-label">Etapa 1 de 4 · Residência</span><span id="fp-percent">25%</span></div><progress aria-label="Progresso da simulação" class="fp-progress" id="fp-progress" max="4" value="1"></progress><ol aria-label="Etapas" class="fp-steps"><li aria-current="step"><span>1</span>Residência</li><li><span>2</span>Moradia</li><li><span>3</span>Valores</li><li><span>4</span>Revisão</li></ol></div>
+<div class="fp-step" data-step="0"><h3 tabindex="-1">Onde e quando foi sua residência?</h3><p>Informe as datas da residência para começarmos sua simulação.</p><div class="fp-fields"><div class="fp-field fp-wide"><label for="fp-university">Instituição ou universidade <span class="fp-help">(opcional)</span></label><input autocomplete="off" id="fp-university" maxlength="120" placeholder="Ex.: universidade, hospital ou instituição ofertante"/><small>Não precisa informar nome, matrícula ou CPF. O campo só acompanha seu resumo se você escolher compartilhá-lo.</small></div><div class="fp-field"><label id="fp-start-label">Mês de início</label><div aria-labelledby="fp-start-label" class="fp-date-pair" role="group"><select aria-label="Mês de início: mês" id="fp-start-month"><option value="">Mês</option></select><select aria-label="Mês de início: ano" id="fp-start-year"><option value="">Ano</option></select></div><input id="fp-start" type="hidden"/></div><div class="fp-field"><label id="fp-end-label">Último mês da residência</label><div aria-labelledby="fp-end-label" class="fp-date-pair" role="group"><select aria-label="Último mês da residência: mês" id="fp-end-month"><option value="">Mês</option></select><select aria-label="Último mês da residência: ano" id="fp-end-year"><option value="">Ano</option></select></div><input id="fp-end" type="hidden"/><label class="fp-check"><input id="fp-active" type="checkbox"/> Ainda estou cursando</label></div><div class="fp-field fp-wide"><label for="fp-reference">Data da Consulta</label><input id="fp-reference" min="1900-01-01" required="" type="date"/></div></div></div>
+<div class="fp-step" data-step="1" hidden=""><h3 tabindex="-1">Como foi sua situação de moradia?</h3><div hidden="" id="fp-prior"><fieldset class="fp-field fp-fieldset"><legend>Antes de 21/10/2025, você recebeu moradia da instituição?</legend><p class="fp-observation">(Moradia destinada a domicílio temporário é diferente do espaço de descanso de plantão.)</p><div class="fp-options"><label class="fp-option"><input name="priorHousing" type="radio" value="no"/>Não recebi moradia</label><label class="fp-option"><input name="priorHousing" type="radio" value="yes"/>Recebi moradia</label></div></fieldset><p class="fp-observation">Para o período anterior à vigência do decreto, a indenização relativa à moradia não fornecida é analisada pelas regras anteriores, independentemente de requerimento administrativo.</p></div><div hidden="" id="fp-post"><fieldset class="fp-field fp-fieldset"><legend>A instituição disponibiliza moradia?</legend><p class="fp-observation">(Moradia destinada a domicílio temporário é diferente do espaço de descanso de plantão.)</p><div class="fp-options"><label class="fp-option"><input name="housing" type="radio" value="no"/>Não ofereceu</label><label class="fp-option"><input name="housing" type="radio" value="yes"/>Ofereceu</label><label class="fp-option"><input name="housing" type="radio" value="unknown"/>Não sei / variou</label></div></fieldset><fieldset class="fp-field fp-fieldset fp-mt"><legend>Você realizou requerimento administrativo à instituição para obter moradia?</legend><div class="fp-options"><label class="fp-option"><input name="approval" type="radio" value="none"/>Não fiz</label><label class="fp-option"><input name="approval" type="radio" value="denied"/>Sim, foi negado</label><label class="fp-option"><input name="approval" type="radio" value="pending"/>Sim, ainda está pendente de resposta</label><label class="fp-option"><input name="approval" type="radio" value="approved"/>Sim, foi deferido</label><label class="fp-option"><input name="approval" type="radio" value="unknown"/>Não sei informar</label></div></fieldset><div hidden="" id="fp-approval-wrap"><div class="fp-field"><label id="fp-approval-label">Mês do deferimento</label><div aria-labelledby="fp-approval-label" class="fp-date-pair" role="group"><select aria-label="Mês do deferimento: mês" id="fp-approval-month"><option value="">Mês</option></select><select aria-label="Mês do deferimento: ano" id="fp-approval-year"><option value="">Ano</option></select></div><input id="fp-approval" type="hidden"/></div></div><div aria-live="polite" class="fp-note fp-request-feedback" id="fp-request-feedback">Desde 21/10/2025, é necessário requerer o benefício enquanto houver vínculo ativo. Quando cabível, os 10% são pagos a partir do mês seguinte ao deferimento.</div></div></div>
+<div class="fp-step" data-step="2" hidden=""><h3 tabindex="-1">Qual era o valor bruto da bolsa?</h3><p>Use o valor antes dos descontos. Se houve reajuste ou pagamentos parciais, ajuste as competências específicas.</p><div class="fp-fields"><div class="fp-field"><label for="fp-salary">Bolsa mensal padrão (R$)</label><input id="fp-salary" inputmode="decimal" max="1000000" min="0.01" placeholder="4000,00" required="" step="0.01" type="number"/><small>Valor bruto predominante.</small></div><div class="fp-field"><label for="fp-paid">Auxílio já recebido por mês (R$)</label><input id="fp-paid" inputmode="decimal" max="1000000" min="0" required="" step="0.01" type="number" value="0"/><small>Zero se não recebeu. Aplicado como padrão.</small></div></div><details class="fp-details" id="fp-adjust"><summary>Ajustar valores e moradia por mês</summary><div class="fp-details-body"><p>Preencha apenas os meses que diferem do padrão. Campos em branco herdam os valores acima. O abatimento é limitado à parcela estimada daquele mês.</p><div aria-label="Ajustes por competência" class="fp-table-wrap" tabindex="0"><table class="fp-table"><thead><tr><th scope="col">Competência</th><th scope="col">Bolsa bruta (R$)</th><th scope="col">Moradia oferecida</th><th scope="col">Já pago (R$)</th></tr></thead><tbody id="fp-adjust-rows"></tbody></table></div><button class="fp-button fp-secondary" id="fp-clear-adjust" type="button">Limpar ajustes mensais</button></div></details><div class="fp-note"><strong>Precisão:</strong> meses incompletos no início ou fim e vencimentos exatos podem exigir ajuste adicional. A ferramenta trabalha por competências completas.</div></div>
+<div class="fp-step" data-step="3" hidden=""><h3 tabindex="-1">Confira suas informações.</h3><p>Veja os critérios utilizados antes de calcular. Você pode voltar a qualquer momento.</p><div aria-live="polite" class="fp-metric" id="fp-review"></div><div class="fp-note"><strong>O resultado é uma estimativa nominal.</strong> Não inclui juros, atualização monetária, reconhecimento de direito ou decisão sobre prescrição. Não constitui parecer jurídico.</div></div>
+<div class="fp-error" hidden="" id="fp-error" role="alert"></div><div class="fp-wizard-foot"><button class="fp-button fp-secondary" hidden="" id="fp-back" type="button">← Voltar</button><span></span><button class="fp-button" id="fp-next" type="submit">Continuar →</button></div></form>
+<section aria-labelledby="fp-result-title" class="fp-result sbaf" hidden="" id="fp-result"><span class="fp-tag">Simulação concluída</span><h2 id="fp-result-title" tabindex="-1">Seu resultado.</h2><p id="fp-result-intro">Veja quanto o seu período pode representar em auxílio-moradia.</p><div class="fp-result-hero"><p class="fp-result-label">Valor estimado do seu auxílio-moradia</p><div aria-live="polite" class="fp-total" id="fp-total">R$ 0,00</div><p class="fp-caption">Após descontar o que já foi pago. Sem juros e correção monetária.</p></div>
+<div class="fp-result-block"><h3>Como chegamos a esse valor?</h3><div class="fp-result-lines"><div class="fp-result-line" id="fp-before-wrap"><div><span>Antes do decreto · 30%</span><small id="fp-before-count"></small></div><strong id="fp-before"></strong></div><div class="fp-result-line" id="fp-after-wrap"><div><span>Após o decreto · 10%</span><small id="fp-after-count"></small></div><strong id="fp-after"></strong></div><div class="fp-result-line" id="fp-deducted-wrap"><div><span>Auxílio já recebido</span><small>Descontado da estimativa</small></div><strong id="fp-deducted"></strong></div></div></div>
+<div class="fp-grid fp-result-counts"><div class="fp-metric"><span>Meses considerados no cálculo</span><strong id="fp-included"></strong></div><div class="fp-metric"><span>Meses não incluídos</span><strong id="fp-excluded"></strong></div></div>
+<div class="fp-prescription"><div class="fp-kicker">Prazo para cobrar</div><h3>Prescrição de cinco anos</h3><p id="fp-result-note"></p><div class="fp-prescription-value" hidden="" id="fp-outside-wrap"><div><span>Parcelas anteriores ao recorte</span><small id="fp-outside-note"></small></div><strong id="fp-outside"></strong></div><p class="fp-caption">O prazo de cinco anos é a referência para cobranças contra a Fazenda Pública. Em instituições privadas, o prazo pode ser diferente. O vencimento de cada parcela, a data do ajuizamento e eventuais causas de suspensão ou interrupção podem alterar o cálculo.</p></div>
+<div class="fp-result-block"><h3>O que você precisa saber</h3><ul class="fp-list" id="fp-explain"></ul></div><details class="fp-details" id="fp-memory"><summary>Ver memória de cálculo mês a mês</summary><div class="fp-details-body"><p>A tabela explica cada mês. As parcelas anteriores ao recorte de cinco anos aparecem identificadas e não entram no total acima.</p><div aria-label="Memória de cálculo" class="fp-table-wrap" tabindex="0"><table class="fp-table"><thead><tr><th>Competência</th><th>Bolsa</th><th>Critério</th><th>Referência</th><th>Abatimento</th><th>Estimativa</th><th>Situação</th></tr></thead><tbody id="fp-result-rows"></tbody></table></div></div></details><div class="fp-actions"><button class="fp-button fp-secondary" id="fp-csv" type="button">Baixar memória CSV ↓</button><button class="fp-button fp-secondary" id="fp-print" type="button">Imprimir / salvar PDF</button><button class="fp-button fp-secondary" id="fp-copy" type="button">Copiar resumo</button></div><p class="fp-copy-status" id="fp-copy-status" role="status"></p><div class="fp-share"><div class="fp-kicker">Próximos passos · SBA</div><h3>Quer compreender como essa estimativa se aplica ao seu caso?</h3><p>Uma análise jurídica individual pode considerar os documentos da residência, a oferta de moradia, os prazos e a situação administrativa. O resultado continua disponível independentemente de contato.</p><label class="fp-check"><input id="fp-consent" type="checkbox"/>Desejo incluir o resumo da simulação e a instituição informada na mensagem de WhatsApp à SBA. Entendo que só serão enviados se eu confirmar o envio no WhatsApp.</label><a class="fp-button" data-sba-pos="ferramenta" href="https://wa.me/5591986344794" id="fp-contact" rel="noopener noreferrer" target="_blank">Informações sobre análise jurídica ↗</a><p class="fp-help">Sem marcar a opção, o botão abre uma mensagem genérica. O envio é voluntário.</p></div><div class="fp-actions"><button class="fp-button fp-secondary" id="fp-edit" type="button">← Alterar respostas</button><button class="fp-button fp-secondary" id="fp-reset" type="button">Nova simulação</button></div></section></div>
+<aside aria-label="Orientação durante o cálculo" class="fp-side"><div class="fp-card fp-reveal"><span aria-hidden="true" class="fp-icon">i</span><h3 id="fp-side-title">Sua residência</h3><p id="fp-side-text">Preencha os meses em que participou do programa.</p></div><div class="fp-card fp-reveal"><div class="fp-kicker">Seu cenário</div><div class="fp-mini-line"><span>Competências encerradas</span><strong id="fp-side-months">—</strong></div><div class="fp-mini-line"><span>Até out/2025 (inclui transição)</span><strong id="fp-side-before">—</strong></div><div class="fp-mini-line"><span>Desde nov/2025</span><strong id="fp-side-after">—</strong></div><p class="fp-caption fp-mt-small">Contagem de período, antes dos filtros de elegibilidade.</p></div><div class="fp-card fp-reveal"><span aria-hidden="true" class="fp-icon">✓</span><h3>Suas respostas ficam aqui.</h3><p>Registramos eventos de uso (início e resultado) para aperfeiçoar a ferramenta. Os valores e dados preenchidos não são enviados pelo simulador. O compartilhamento pelo WhatsApp é opcional.</p></div></aside></div></div></section>
+<section class="fp-section" id="metodologia"><div class="fp-shell"><div class="fp-section-heading"><div><div class="fp-kicker">02 · Metodologia transparente</div><h2>Dois regimes. <em>Uma conta clara.</em></h2><p>O cálculo segue as referências jurídicas abaixo, com hipóteses explícitas para o período de transição.</p></div></div><div class="fp-grid fp-timeline"><article class="fp-card fp-reveal"><span class="fp-tag">Até 20/10/2025</span><div class="fp-large">30%</div><h3>Referência do Tema 325 da TNU</h3><p>A indenização de referência é de 30% da bolsa bruta quando não houve fornecimento efetivo de moradia. O requerimento prévio não era exigido. O decreto não retroage automaticamente sobre parcelas anteriores.</p><a class="fp-link" href="https://www.cjf.jus.br/publico/pdfs/00012487320224058400-TEMA325.pdf" rel="noopener" target="_blank">Consultar decisão oficial ↗</a></article><article class="fp-card fp-reveal"><span class="fp-tag">Desde 21/10/2025</span><div class="fp-large">10%</div><h3>Regime regulamentado</h3><p>Desde 21/10/2025, o decreto exige requerimento com vínculo ativo, ausência de estrutura habitacional nos termos dos arts. 4º a 10 e prevê 10% a partir do mês seguinte ao deferimento.</p><a class="fp-link" href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12681.htm" rel="noopener" target="_blank">Consultar decreto ↗</a></article><article class="fp-card fp-reveal"><span class="fp-tag">Recorte da simulação</span><div class="fp-large">60 meses</div><h3>Prescrição de cinco anos</h3><p>Nas cobranças contra a Fazenda Pública, a regra é a prescrição quinquenal. A ferramenta estima os últimos 60 meses encerrados e identifica os meses anteriores. O prazo real depende dos vencimentos, da data do ajuizamento e do caso concreto.</p><a class="fp-link" href="https://www.planalto.gov.br/ccivil_03/decreto/antigos/d20910.htm" rel="noopener" target="_blank">Consultar Decreto nº 20.910/1932 ↗</a></article></div><details class="fp-details fp-mt"><summary>Como tratamos outubro de 2025?</summary><div class="fp-details-body">Outubro de 2025 entra na estimativa pelo cálculo proporcional de 30% da bolsa × 20/31, se não houve moradia fornecida. É uma aproximação baseada em meses inteiros, não uma regra jurídica definida. As datas efetivas podem alterar o valor.</div></details></div></section>
+<section class="fp-section fp-section-alt" id="documentos"><div class="fp-shell"><div class="fp-section-heading"><div><div class="fp-kicker">03 · Preparação</div><h2>Documentos que ajudam na análise.</h2></div></div><div class="fp-grid"><article class="fp-card fp-reveal"><span class="fp-icon">01</span><h3>Período da residência</h3><p>Declaração, certificado ou documento que indique o início e fim do programa.</p></article><article class="fp-card fp-reveal"><span class="fp-icon">02</span><h3>Comprovantes da bolsa</h3><p>Contracheques e informes de todo o período, inclusive reajustes e valores de moradia recebidos.</p></article><article class="fp-card fp-reveal"><span class="fp-icon">03</span><h3>Moradia e requerimento</h3><p>Edital, regulamento, informações da instituição e decisão administrativa, quando houver.</p></article></div></div></section>
+<section class="fp-section" id="faq"><div class="fp-shell"><div class="fp-section-heading"><div><div class="fp-kicker">04 · Perguntas frequentes</div><h2>Entenda antes de concluir.</h2></div></div><details class="fp-details fp-reveal"><summary>Preciso informar meu nome ou telefone?</summary><div class="fp-details-body">Não. O cálculo é executado no navegador. O nome da instituição é opcional e não é transmitido pelo simulador. Se desejar, você pode compartilhar o resumo com a SBA pelo WhatsApp.</div></details><details class="fp-details fp-reveal"><summary>Qual percentual é usado?</summary><div class="fp-details-body">Usamos 30% antes da regulamentação, quando não houve moradia efetivamente fornecida, e 10% a partir do mês seguinte ao deferimento, se não houver estrutura disponibilizada. Outubro de 2025 é incluído proporcionalmente (20/31), como aproximação.</div></details><details class="fp-details fp-reveal"><summary>Por que o último mês ainda em andamento não entra?</summary><div class="fp-details-body">Para não estimar parcelas futuras ou incompletas, a ferramenta usa competências mensais encerradas. Informe datas e valores exatos para uma análise jurídica individual.</div></details><details class="fp-details fp-reveal"><summary>E se eu não tiver solicitado o auxílio?</summary><div class="fp-details-body">Para parcelas anteriores ao decreto, o Tema 325 da TNU dispensa requerimento administrativo. Desde 21/10/2025, o requerimento deve ser feito durante o vínculo ativo. Negativa ou demora exigem análise individual; não são equiparadas a deferimento.</div></details><details class="fp-details fp-reveal"><summary>A estimativa inclui correção e juros?</summary><div class="fp-details-body">Não. O resultado corresponde à soma nominal das referências mensais, descontados os pagamentos informados. Atualização monetária, juros e prescrição dependem das circunstâncias e do regime jurídico aplicável.</div></details><details class="fp-details fp-reveal"><summary>Minha instituição é privada. Posso usar?</summary><div class="fp-details-body">Sim. A ferramenta usa o recorte de cinco anos para a estimativa; parcelas anteriores são identificadas separadamente. Em instituições privadas, o prazo prescricional pode ser diferente.</div></details><details class="fp-details fp-reveal"><summary>Terminei a residência antes do decreto. E agora?</summary><div class="fp-details-body">A regulamentação posterior não reduz automaticamente a indenização pelas parcelas anteriores. A referência de 30% depende da ausência de fornecimento efetivo de moradia; a mera existência de estrutura habitacional não resolve, por si só, o direito. Devem ser avaliados os documentos e os prazos do caso.</div></details></div></section>
+<section class="fp-section fp-section-alt" id="leia-tambem"><div class="fp-shell"><div class="fp-section-heading"><div><div class="fp-kicker">05 · Continue explorando</div><h2>O cálculo é parte do contexto.</h2></div></div><div class="fp-grid fp-two"><article class="fp-card fp-reveal"><span class="fp-tag">Guia completo</span><h3>Auxílio-moradia para médicos residentes</h3><p>Base legal, requisitos e mudanças trazidas pelo decreto.</p><a class="fp-link" href="/direitomedico/auxilio_moradia_para_medicos_residentes/">Explorar guia →</a></article><article class="fp-card fp-reveal"><span class="fp-tag">Artigo jurídico</span><h3>Auxílio-moradia retroativo: quais meses entram?</h3><p>Entenda os critérios e os exemplos de cálculo por competência.</p><a class="fp-link" href="/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html">Ler artigo →</a></article></div></div></section></main>
+<footer class="fp-footer"><div class="fp-shell"><div class="fp-footer-grid"><div><a href="/"><img alt="SBA Advogados" src="/src/images/novaslogos/ATUAL/svg/sba-horizontal-dourado.svg"/></a><p>Ferramentas jurídicas informativas. A estimativa não substitui análise jurídica individual.</p></div><div><h3>Conhecimento</h3><a href="/publicacoes/">Biblioteca Jurídica</a><a href="/direitomedico/">Direito Médico</a><a href="/direitomedico/auxilio_moradia_para_medicos_residentes/">Guia do auxílio-moradia</a></div><div><h3>Contato</h3><a data-sba-pos="rodape" href="https://wa.me/5591986344794" rel="noopener" target="_blank">WhatsApp institucional</a><a href="#simulador">Voltar à simulação ↑</a></div></div><div class="fp-footer-bottom">© Souza Barros Araújo Advogados Associados · Modelo Ferramenta Premium 1.2</div></div></footer></body></html>
+</file>
+
 <file path="publicacoes/criminal/prisao-em-flagrante-primeiras-24-horas.html">
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
@@ -6744,6 +6780,22 @@ Os artigos e as ferramentas do site são informativos, assinados pelos advogados
 </html>
 </file>
 
+<file path="publicacoes/licitacoes/PRESUNÇÃO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inexequibilidade de Proposta em Licitação | SBA Advogados</title>
+  <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
+  <meta http-equiv="refresh" content="0; url=https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
+</head>
+<body>
+  <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">Clique aqui para continuar</a>.</p>
+</body>
+</html>
+</file>
+
 <file path="publicacoes/publicacoes.html">
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -6759,6 +6811,52 @@ Os artigos e as ferramentas do site são informativos, assinados pelos advogados
   <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/">Clique aqui para continuar</a>.</p>
 </body>
 </html>
+</file>
+
+<file path="src/css/ferramentapremium.css">
+/* SBA Ferramentas Premium | 1.1 | independente, reutilizável */
+:root{color-scheme:dark;--fp-bg:#0a0a0b;--fp-panel:#151516;--fp-panel2:#1c1c1d;--fp-ink:#f9f5ed;--fp-muted:#c4beb2;--fp-gold:#d8b575;--fp-gold2:#f6e2b1;--fp-edge:#b5905355;--fp-metal:linear-gradient(115deg,#a4783f 0%,#e2c185 28%,#fff0c8 47%,#d3aa63 69%,#b18a4d 100%);--fp-serif:Georgia,'Times New Roman',serif;--fp-sans:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;--fp-radius:22px;--fp-width:1200px;--fp-shadow:0 20px 52px #0007}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body.fp-page{margin:0;font:16px/1.65 var(--fp-sans);background:var(--fp-bg);color:var(--fp-ink);overflow-wrap:anywhere}body.fp-page [hidden]{display:none!important}button,input,select{font:inherit}button,a,input,select,summary{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:var(--fp-gold2);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--fp-gold2);outline-offset:4px}img{max-width:100%;height:auto}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.15}h1,h2{font-family:var(--fp-serif);font-weight:400;letter-spacing:-.035em}h1{font-size:clamp(2.5rem,5.7vw,5rem)}h2{font-size:clamp(1.85rem,3vw,3rem)}h3{font-size:1.15rem}p{color:var(--fp-muted)}.fp-shell{width:min(var(--fp-width),calc(100% - 48px));margin-inline:auto}.fp-skip{position:absolute;top:-100px;left:10px;background:#fff;color:#111;padding:12px;z-index:100}.fp-skip:focus{top:12px}.fp-header{position:sticky;top:0;z-index:20;background:#0b0b0bed;backdrop-filter:blur(16px);border-bottom:1px solid var(--fp-edge)}.fp-header-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.fp-logo{display:flex;align-items:center;gap:12px}.fp-logo img{width:164px;max-height:58px;object-fit:contain}.fp-nav{display:flex;align-items:center;gap:23px;font-size:.88rem}.fp-nav a{color:var(--fp-muted)}.fp-nav a:hover{color:var(--fp-gold2)}.fp-nav .fp-button{color:#17110b}.fp-menu{display:none}.fp-breadcrumb{display:flex;gap:9px;flex-wrap:wrap;font-size:.78rem;color:var(--fp-muted);padding:21px 0}.fp-breadcrumb a{color:var(--fp-muted)}.fp-hero{position:relative;isolation:isolate;overflow:hidden;padding:24px 0 65px;background:radial-gradient(ellipse at 87% 15%,#b68a4125,transparent 45%),radial-gradient(ellipse at 7% 70%,#57432a18,transparent 55%),#0a0a0b}.fp-hero:before{content:'';position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#e9c98309 1px,transparent 1px),linear-gradient(90deg,#e9c98309 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(black,transparent 88%)}.fp-hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:clamp(24px,5vw,76px);align-items:center;padding:28px 0 12px}.fp-kicker{display:flex;align-items:center;gap:10px;color:var(--fp-gold);font-size:.72rem;font-weight:750;text-transform:uppercase;letter-spacing:.19em;margin-bottom:17px}.fp-kicker:before{content:'';width:25px;height:1px;background:var(--fp-gold)}.fp-hero h1 em,.fp-section-heading h2 em{color:var(--fp-gold2);font-style:normal}.fp-lead{font-size:clamp(1rem,1.7vw,1.18rem);max-width:64ch;margin:21px 0 26px}.fp-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.fp-button{min-height:48px;padding:12px 20px;border:1px solid #b99861;border-radius:11px;display:inline-flex;align-items:center;justify-content:center;gap:10px;color:#1b140b;background:var(--fp-metal);font-weight:750;font-size:.93rem;position:relative;isolation:isolate;overflow:hidden;transition:transform .25s,box-shadow .25s,filter .25s;text-align:center;text-decoration:none}.fp-button:before,.fp-card:before,.fp-option:before{content:'';position:absolute;pointer-events:none;inset:0;z-index:0;background:linear-gradient(110deg,transparent 20%,#fff3 48%,transparent 76%);transform:translateX(-120%);transition:transform .8s}.fp-button:hover,.fp-button:focus-visible{transform:translateY(-3px);box-shadow:0 10px 28px #bd995844;filter:brightness(1.08);text-decoration:none}.fp-button:hover:before,.fp-card:hover:before,.fp-option:hover:before{transform:translateX(120%)}.fp-button:active{transform:translateY(0) scale(.98)}.fp-button.fp-secondary{background:#1c1c1d;color:var(--fp-gold2);border-color:var(--fp-edge);box-shadow:none}.fp-button:disabled{opacity:.48;cursor:not-allowed;transform:none}.fp-proof{display:flex;gap:18px;flex-wrap:wrap;color:var(--fp-muted);font-size:.78rem;margin-top:22px}.fp-proof span:before{content:'✓';color:var(--fp-gold);margin-right:6px}.fp-showcase{position:relative;border-radius:25px;border:1px solid #caa36b80;background:radial-gradient(ellipse at 100% 0%,#a57e4430,transparent 65%),linear-gradient(145deg,#232323,#121213 65%);box-shadow:0 26px 70px #000a,0 0 55px #c49b5714;padding:clamp(22px,3vw,37px);overflow:hidden}.fp-showcase:after,.fp-card:after{content:'';position:absolute;left:8%;right:8%;bottom:0;height:2px;background:linear-gradient(90deg,transparent,#b59053,#f8e1a8,#b59053,transparent);opacity:.85}.fp-showcase-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.fp-tag{display:inline-flex;align-items:center;border-radius:99px;border:1px solid var(--fp-edge);padding:5px 11px;font-size:.72rem;color:var(--fp-gold2);font-weight:650;background:#b5905314}.fp-icon{display:grid;place-items:center;background:var(--fp-metal);color:#21170d;width:46px;height:46px;flex:none;border-radius:12px;font-weight:800;font-size:1.25rem;box-shadow:0 7px 25px #ba925844}.fp-showcase-label{margin:25px 0 3px;color:var(--fp-muted);font-size:.85rem}.fp-showcase-number{font-size:clamp(2rem,3.2vw,3.5rem);color:var(--fp-gold2);font-family:var(--fp-serif);letter-spacing:-.045em;line-height:1.15;font-variant-numeric:tabular-nums}.fp-bars{display:grid;gap:14px;margin:23px 0}.fp-bar-label{display:flex;justify-content:space-between;gap:10px;color:var(--fp-muted);font-size:.78rem}.fp-bar-track{height:7px;border-radius:10px;background:#ffffff14;overflow:hidden;margin-top:7px}.fp-bar-track span{display:block;height:100%;border-radius:10px;background:var(--fp-metal);width:var(--fp-bar,100%);transition:width .7s cubic-bezier(.2,.8,.2,1)}.fp-caption{font-size:.79rem;color:var(--fp-muted)}.fp-section{padding:65px 0}.fp-section-alt{background:linear-gradient(120deg,#191919,#121213 85%);border-block:1px solid #ffffff09}.fp-section-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:26px}.fp-section-heading p{max-width:56ch;margin-top:10px}.fp-workspace{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:24px;align-items:start}.fp-wizard,.fp-card,.fp-result{background:linear-gradient(145deg,#1d1d1e,#141415);border:1px solid var(--fp-edge);border-radius:var(--fp-radius);box-shadow:var(--fp-shadow);min-width:0}.fp-wizard{overflow:hidden}.fp-wizard-head{padding:24px 28px 20px;border-bottom:1px solid var(--fp-edge);background:radial-gradient(ellipse at top right,#b68a4122,transparent 65%)}.fp-step-top{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:.8rem;color:var(--fp-gold2);margin-bottom:12px}.fp-progress{width:100%;height:6px;display:block;border:0;border-radius:100px;overflow:hidden;appearance:none;background:#ffffff12}.fp-progress::-webkit-progress-bar{background:#ffffff12}.fp-progress::-webkit-progress-value{background:var(--fp-metal);transition:width .45s}.fp-progress::-moz-progress-bar{background:var(--fp-metal)}.fp-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:17px 0 0}.fp-steps li{display:flex;align-items:center;gap:7px;font-size:.76rem;color:#a6a19a;line-height:1.2}.fp-steps li span{display:grid;place-items:center;width:26px;height:26px;border:1px solid #ffffff22;border-radius:50%;flex:none}.fp-steps li[aria-current=step]{color:var(--fp-gold2);font-weight:700}.fp-steps li[aria-current=step] span,.fp-steps li.fp-completed span{background:var(--fp-metal);color:#21170d;border-color:transparent}.fp-step{padding:28px;animation:fp-step-in .42s ease both}.fp-step h3{font:400 clamp(1.65rem,3vw,2.35rem)/1.15 var(--fp-serif);color:var(--fp-ink);margin-bottom:9px;letter-spacing:-.02em}.fp-step>p{margin-bottom:24px}.fp-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.fp-field{display:grid;gap:7px;min-width:0;align-content:start}.fp-field.fp-wide{grid-column:1/-1}.fp-field label,.fp-field legend{font-size:.91rem;font-weight:650;color:var(--fp-ink)}.fp-field small,.fp-help{color:var(--fp-muted);font-size:.79rem;line-height:1.5}.fp-field input,.fp-field select,.fp-table input,.fp-table select{width:100%;min-width:0;min-height:48px;border-radius:10px;border:1px solid #b5905359;background:#0e0e0f;color:var(--fp-ink);padding:10px 12px;transition:border-color .2s,box-shadow .2s;font-size:16px}.fp-field input:focus,.fp-field select:focus,.fp-table input:focus,.fp-table select:focus{outline:none;border-color:var(--fp-gold2);box-shadow:0 0 0 3px #d1ae7133}.fp-field input::placeholder{color:#a5a098}.fp-fieldset{border:0;margin:0;padding:0;min-width:0}.fp-fieldset legend{margin-bottom:8px}.fp-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.fp-option{display:flex;gap:9px;align-items:center;position:relative;overflow:hidden;min-height:61px;padding:12px 10px;border:1px solid #b5905344;border-radius:12px;background:#131314;cursor:pointer;font-size:.87rem;transition:border-color .2s,transform .25s,background .25s}.fp-option input{width:18px;min-height:18px;height:18px;accent-color:#e2c185;flex:none;margin:0}.fp-option:has(input:checked){background:linear-gradient(135deg,#42331f,#24211b);border-color:#d1ad70;color:var(--fp-gold2)}.fp-option:hover{transform:translateY(-3px);border-color:var(--fp-gold)}.fp-check{display:flex;gap:10px;align-items:flex-start;font-size:.87rem;color:var(--fp-muted);cursor:pointer}.fp-check input{width:19px;height:19px;min-height:19px;flex:none;accent-color:var(--fp-gold);margin-top:4px}.fp-note{border-left:3px solid #d4ae6d;border-radius:0 12px 12px 0;padding:14px 16px;background:#b5905313;color:var(--fp-muted);font-size:.85rem;margin:18px 0 0}.fp-note strong{color:var(--fp-gold2)}.fp-error{color:#ffd4c5;background:#57332b66;border:1px solid #f3ad9166;border-radius:10px;padding:11px 13px;font-size:.88rem;margin:14px 0 0}.fp-wizard-foot{padding:17px 28px 23px;border-top:1px solid #ffffff0e;display:flex;align-items:center;justify-content:space-between;gap:12px}.fp-side{display:grid;gap:14px;position:sticky;top:100px}.fp-card{position:relative;isolation:isolate;overflow:hidden;padding:22px;transition:transform .28s,box-shadow .28s,border-color .28s}.fp-card:hover{transform:translateY(-5px);border-color:#c49b57;box-shadow:0 22px 48px #0009,0 0 24px #c49b5719}.fp-card h3{margin:12px 0 8px;color:var(--fp-ink);transition:color .25s,transform .25s;transform-origin:left}.fp-card:hover h3{color:var(--fp-gold2);transform:scale(1.025)}.fp-card p{font-size:.87rem}.fp-side .fp-card{box-shadow:0 12px 32px #0004}.fp-side .fp-card h3{font-size:1rem}.fp-side .fp-icon{width:36px;height:36px;font-size:1rem}.fp-mini-line{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ffffff0d;font-size:.8rem;color:var(--fp-muted)}.fp-mini-line strong{color:var(--fp-gold2);text-align:right}.fp-details{border:1px solid var(--fp-edge);border-radius:12px;background:#151516;overflow:hidden;margin-top:15px}.fp-details summary{cursor:pointer;padding:15px 16px;font-weight:650;color:var(--fp-gold2);list-style:none;display:flex;gap:12px;align-items:center;justify-content:space-between}.fp-details summary::-webkit-details-marker{display:none}.fp-details summary:after{content:'+';font-size:1.3rem;font-weight:400;flex:none}.fp-details[open] summary:after{content:'−'}.fp-details[open] summary{border-bottom:1px solid var(--fp-edge)}.fp-details-body{padding:15px 16px;color:var(--fp-muted);font-size:.88rem}.fp-table-wrap{overflow:auto;max-width:100%;border:1px solid var(--fp-edge);border-radius:13px;margin-top:12px;scrollbar-color:#a78048 #161616}.fp-table{border-collapse:collapse;min-width:600px;width:100%;font-size:.83rem;font-variant-numeric:tabular-nums;text-align:left}.fp-table th,.fp-table td{padding:11px 12px;border-bottom:1px solid #ffffff10;vertical-align:middle}.fp-table th{background:#26221b;color:var(--fp-gold2);font-size:.75rem;font-weight:700}.fp-table tr:hover td{background:#b590530e}.fp-table tr:last-child td{border-bottom:0}.fp-table input,.fp-table select{min-height:40px;padding:6px 8px;font-size:14px}.fp-table input{min-width:105px}.fp-table select{min-width:135px}.fp-table .fp-money{text-align:right;white-space:nowrap}.fp-result{padding:clamp(20px,4vw,38px);position:relative;background:radial-gradient(ellipse at 90% 0%,#a57b382b,transparent 60%),linear-gradient(145deg,#202020,#101011 65%);animation:fp-step-in .55s ease both}.fp-result h2{margin:8px 0 11px}.fp-total{font-family:var(--fp-serif);color:var(--fp-gold2);font-size:clamp(2.45rem,5.8vw,4.7rem);line-height:1.12;letter-spacing:-.05em;font-variant-numeric:tabular-nums;margin:8px 0 12px;overflow-wrap:anywhere}.fp-result-label{color:var(--fp-muted);font-size:.84rem;margin-top:23px}.fp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.fp-grid.fp-two{grid-template-columns:repeat(2,minmax(0,1fr))}.fp-metric{background:#ffffff06;border:1px solid var(--fp-edge);padding:16px;border-radius:13px;min-width:0}.fp-metric span{display:block;color:var(--fp-muted);font-size:.77rem}.fp-metric strong{display:block;font-size:clamp(1rem,2vw,1.5rem);color:var(--fp-gold2);font-variant-numeric:tabular-nums;margin-top:6px}.fp-result .fp-grid{margin:20px 0}.fp-result-block{margin-top:25px}.fp-result-block h3{margin-bottom:10px}.fp-result .fp-actions{margin-top:19px}.fp-result .fp-note{margin-top:15px}.fp-list{padding-left:19px;margin:10px 0;color:var(--fp-muted);font-size:.88rem}.fp-list li+li{margin-top:8px}.fp-share{background:linear-gradient(135deg,#32291e,#1d1b17);border:1px solid #be965c80;border-radius:17px;padding:22px;margin-top:26px}.fp-share p{margin-top:8px;font-size:.88rem}.fp-share .fp-check{margin:16px 0}.fp-share h3{color:var(--fp-gold2)}.fp-share .fp-actions{margin-top:12px}.fp-copy-status{font-size:.84rem;color:var(--fp-gold2);margin-top:8px}.fp-timeline .fp-card{min-height:230px}.fp-large{color:var(--fp-gold2);font:400 2.8rem/1.1 var(--fp-serif);margin:15px 0}.fp-card .fp-link{display:inline-block;font-size:.87rem;margin-top:15px;color:var(--fp-gold2);font-weight:650}.fp-footer{border-top:1px solid var(--fp-edge);padding:38px 0;background:#0b0b0b}.fp-footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:22px}.fp-footer p,.fp-footer a{font-size:.82rem}.fp-footer img{width:175px}.fp-footer a{display:block;margin-top:6px}.fp-footer-bottom{border-top:1px solid #ffffff12;margin-top:25px;padding-top:16px;color:var(--fp-muted);font-size:.75rem}.fp-reveal.fp-arrived{animation:fp-reveal .7s cubic-bezier(.2,.8,.2,1) both}@keyframes fp-step-in{from{opacity:.35;transform:translateY(13px)}to{opacity:1;transform:none}}@keyframes fp-reveal{from{opacity:.42;translate:0 20px}to{opacity:1;translate:0 0}}.fp-noscript{border:1px solid var(--fp-edge);padding:18px;border-radius:12px;margin:15px 0}.fp-js .fp-noscript{display:none}.fp-help a{text-decoration:underline}.fp-hero .fp-showcase{animation:fp-step-in .8s ease both}
+@media(max-width:1000px){.fp-workspace{grid-template-columns:minmax(0,1fr) 245px;gap:16px}.fp-hero-grid{gap:30px}.fp-nav{gap:13px}.fp-header-inner{gap:12px}.fp-side .fp-card{padding:16px}}@media(max-width:820px){.fp-shell{width:calc(100% - 32px)}.fp-hero-grid,.fp-workspace{grid-template-columns:1fr}.fp-hero-grid{padding-top:9px}.fp-hero{padding-bottom:38px}.fp-showcase{max-width:650px}.fp-side{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}.fp-section{padding:44px 0}.fp-header-inner{min-height:67px}.fp-logo img{width:140px}.fp-nav{display:none;position:absolute;left:0;right:0;top:100%;padding:18px 16px;background:#131313;border-bottom:1px solid var(--fp-edge);flex-direction:column;align-items:stretch;gap:6px}.fp-nav.fp-open{display:flex}.fp-nav a{padding:10px}.fp-menu{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--fp-edge);background:#1e1e1e;color:var(--fp-gold2);border-radius:9px;font-size:1.4rem}.fp-footer-grid{grid-template-columns:1fr 1fr}.fp-footer-grid>div:first-child{grid-column:1/-1}.fp-section-heading{align-items:start;flex-direction:column}.fp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.fp-shell{width:calc(100% - 24px)}.fp-hero-grid{gap:21px}.fp-hero h1{font-size:clamp(2.3rem,11vw,3.3rem)}.fp-kicker{font-size:.65rem;letter-spacing:.12em}.fp-wizard-head,.fp-step{padding:19px 16px}.fp-wizard-foot{padding:15px 16px}.fp-steps{gap:5px}.fp-steps li{flex-direction:column;align-items:start;font-size:.66rem;gap:4px}.fp-steps li span{width:23px;height:23px}.fp-fields,.fp-grid,.fp-grid.fp-two,.fp-side{grid-template-columns:1fr}.fp-options{grid-template-columns:1fr}.fp-option{min-height:48px}.fp-actions .fp-button{flex:1 1 auto}.fp-button{padding:11px 14px;font-size:.84rem}.fp-showcase{padding:21px}.fp-share{padding:16px}.fp-total{font-size:clamp(2.2rem,10.8vw,3.2rem)}.fp-card{padding:18px}.fp-proof{gap:7px 14px}.fp-result .fp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.fp-metric{padding:12px}.fp-timeline .fp-card{min-height:0}.fp-footer-grid{grid-template-columns:1fr}.fp-footer-grid>div:first-child{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}@media print{ :root{color-scheme:light}body.fp-page{background:white;color:#111;font:12px/1.4 Arial,sans-serif}.fp-header,.fp-hero,.fp-breadcrumb,.fp-section:not(#simulador),.fp-footer,.fp-side,.fp-section-heading,.fp-wizard,.fp-share,.fp-result .fp-actions,.fp-copy-status{display:none!important}.fp-workspace{display:block}.fp-shell{width:100%}.fp-section#simulador{padding:0}.fp-result,.fp-metric,.fp-note,.fp-details,.fp-table th{background:white!important;color:#111!important;box-shadow:none;border-color:#ccc}.fp-result *{color:#111!important;animation:none!important}.fp-result details>summary{display:none}.fp-table-wrap{overflow:visible;border:0}.fp-table{min-width:0;font-size:10px}.fp-table tr{break-inside:avoid}.fp-result{border:0;padding:0}.fp-result .fp-total{font-size:32px}.fp-result .fp-grid{grid-template-columns:repeat(3,1fr)}}
+
+.fp-example-bar-one{--fp-bar:25.9067%}.fp-example-bar-two{--fp-bar:74.0933%}.fp-mt{margin-top:18px}.fp-mt-small{margin-top:10px}#fp-clear-adjust{margin-top:12px}.fp-wizard>.fp-error{margin:12px 28px}.fp-js .fp-menu{touch-action:manipulation}@media(max-width:820px){html:not(.fp-js) .fp-header-inner{flex-wrap:wrap}html:not(.fp-js) .fp-nav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;flex-basis:100%;padding:4px 0;gap:7px}html:not(.fp-js) .fp-menu{display:none}}@media(max-width:520px){.fp-wizard>.fp-error{margin:10px 16px}}
+
+/* 1.1 — controles de competência e cenários jurídicos independentes */
+.fp-page .fp-date-pair{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:10px;min-width:0}
+.fp-page .fp-date-pair select{width:100%;min-width:0;min-height:52px;cursor:pointer;font-size:16px}
+.fp-page input[type=date]{color-scheme:dark;min-height:52px;min-width:0;width:100%;font-size:16px}
+.fp-page .fp-date-pair select:focus,.fp-page input[type=date]:focus{border-color:#efd49a;box-shadow:0 0 0 3px #c49b5730}
+.fp-page .fp-observation{font-size:.88rem;line-height:1.65;color:#cfc5b7;font-style:italic;margin:10px 0 16px}
+.fp-page #fp-prior:not([hidden])+#fp-post:not([hidden]){margin-top:26px;padding-top:24px;border-top:1px solid #c49b5744}
+.fp-page #fp-prior .fp-options,.fp-page #fp-post .fp-options{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fp-page .fp-option{min-width:0;overflow-wrap:anywhere;line-height:1.45}
+.fp-page .fp-request-feedback{margin-top:18px}
+.fp-page .fp-scenario-results{display:grid;gap:12px;margin:18px 0}
+.fp-page .fp-conditional{border-color:#b58b50;background:linear-gradient(135deg,#32291d,#211d18);box-shadow:0 8px 26px #0004}
+.fp-page .fp-conditional strong{color:#f5dba4;font-size:clamp(1.4rem,3vw,2rem)}
+.fp-page .fp-conditional small{display:block;color:#e5d8c4;line-height:1.5;margin-top:6px}
+.fp-page .fp-table td:last-child{font-weight:600;color:#ead3a3;min-width:130px}
+@media(max-width:560px){.fp-page #fp-prior .fp-options,.fp-page #fp-post .fp-options{grid-template-columns:1fr}.fp-page .fp-date-pair{gap:8px}.fp-page .fp-date-pair select{padding-inline:10px}}
+
+/* v1.2 — leitura do resultado: um total, composição e prazo. */
+.fp-page .fp-result-hero{border:1px solid #b590535c;border-radius:17px;padding:clamp(16px,3vw,26px);margin-top:24px;background:radial-gradient(ellipse at 90% 0%,#a57b3832,transparent 72%),linear-gradient(145deg,#29241d,#171717);box-shadow:0 12px 32px #0003}
+.fp-page .fp-result-hero .fp-result-label{margin:0 0 8px;color:#ead3a3}
+.fp-page .fp-result-lines{border:1px solid var(--fp-edge);border-radius:14px;overflow:hidden;background:#ffffff04}
+.fp-page .fp-result-line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;transition:background .25s}
+.fp-page .fp-result-line+.fp-result-line{border-top:1px solid var(--fp-edge)}
+.fp-page .fp-result-line:hover{background:#c49b5712}
+.fp-page .fp-result-line span,.fp-page .fp-prescription-value span{display:block;color:#f4eee4;font-weight:600;font-size:.9rem}
+.fp-page .fp-result-line small,.fp-page .fp-prescription-value small{display:block;color:#c7bfb2;font-size:.78rem;line-height:1.5;margin-top:4px}
+.fp-page .fp-result-line strong,.fp-page .fp-prescription-value strong{color:#f2d69b;font-size:clamp(.95rem,2.2vw,1.35rem);font-variant-numeric:tabular-nums;white-space:nowrap}
+.fp-page .fp-result-counts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fp-page .fp-prescription{border:1px solid #b5905366;border-radius:14px;background:linear-gradient(145deg,#2d271d,#1b1916);padding:clamp(16px,3vw,23px);margin:22px 0;box-shadow:0 8px 26px #0003}
+.fp-page .fp-prescription h3{color:#f4dfb0;margin:6px 0 10px}
+.fp-page .fp-prescription p{color:#ded5c7;margin:8px 0;line-height:1.6}
+.fp-page .fp-prescription-value{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;margin:10px 0;border-top:1px solid #b5905344;border-bottom:1px solid #b5905344}
+.fp-page .fp-result-line[hidden],.fp-page .fp-prescription-value[hidden]{display:none!important}
+@media(max-width:480px){.fp-page .fp-result-line{padding:13px 12px}.fp-page .fp-prescription-value{align-items:flex-start;flex-direction:column}.fp-page .fp-result-line span{font-size:.8rem}}
+@media print{.fp-page .fp-result-hero,.fp-page .fp-result-lines,.fp-page .fp-prescription{background:white!important;box-shadow:none!important;border:1px solid #ccc}.fp-page .fp-result-line{break-inside:avoid}}
 </file>
 
 <file path="src/css/landingdark.css">
@@ -7669,6 +7767,94 @@ body > section :is(.sba-card,a.group.block,details):focus-within { animation: no
   }
 </file>
 
+<file path="src/js/ferramentapremium.js">
+/* SBA | Ferramenta Premium — controlador. Motor separado; sem armazenamento de respostas. */
+(function(){'use strict';const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],el=id=>document.getElementById(id),money=c=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(c/100),monthLabel=m=>m?m.slice(5)+'/'+m.slice(0,4):'—';
+ const menu=$('.fp-menu'),nav=$('.fp-nav');if(menu&&nav){const close=()=>{nav.classList.remove('fp-open');menu.setAttribute('aria-expanded','false');};menu.addEventListener('click',()=>{const open=nav.classList.toggle('fp-open');menu.setAttribute('aria-expanded',String(open));});nav.addEventListener('click',e=>{if(e.target.closest('a'))close();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('fp-open')){close();menu.focus();}});document.addEventListener('click',e=>{if(!e.target.closest('.fp-header'))close();});}
+ if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const enter=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('fp-arrived');}),{threshold:.05});const reset=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)e.target.classList.remove('fp-arrived');}),{rootMargin:'80px 0px 80px 0px'});$$('.fp-reveal').forEach(x=>{enter.observe(x);reset.observe(x);});}
+ const form=el('fp-form'),engine=window.SBAAuxilio;if(!form||!engine)return;
+ const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Belem',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const now=parts.find(x=>x.type==='year').value+'-'+parts.find(x=>x.type==='month').value,today=now+'-'+parts.find(x=>x.type==='day').value;
+ let step=0,started=false,finished=false,overrides={},last=null,example=false;const steps=$$('[data-step]'),names=['Residência','Moradia','Valores','Revisão'],side=[['Seu período de residência','Selecione o mês e o ano de início e término.'],['Dois regimes jurídicos','O fornecimento efetivo de moradia e as exigências do decreto são analisados separadamente.'],['Por que a bolsa bruta?','Cada mês deve usar o valor vigente da bolsa. Você pode registrar reajustes e abatimentos na tabela de ajustes.'],['Confira suas respostas','Você poderá revisar a memória de cálculo e os próximos passos.']];
+ const value=id=>el(id).value,radio=n=>form.querySelector(`input[name="${n}"]:checked`)?.value||'',setRadio=(n,v)=>{const x=form.querySelector(`input[name="${n}"][value="${v}"]`);if(x)x.checked=true;},set=(id,v)=>{el(id).value=v;if(el(id+'-month')){el(id+'-month').value=v.slice(5,7);el(id+'-year').value=v.slice(0,4);}},text=(id,v)=>{el(id).textContent=v;};
+ const event=nome=>document.dispatchEvent(new CustomEvent('sba:ferramenta',{detail:{evento:nome,tipo:'simulador'}}));function start(){if(!started){started=true;event('inicio');}}
+ const dateIds=['fp-start','fp-end','fp-approval'];const monthsBR=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+ for(const id of dateIds){const m=el(id+'-month'),y=el(id+'-year');monthsBR.forEach((label,i)=>m.add(new Option(label,String(i+1).padStart(2,'0'))));for(let year=Number(now.slice(0,4));year>=1900;year--)y.add(new Option(String(year),String(year)));const change=()=>{el(id).value=m.value&&y.value?y.value+'-'+m.value:'';};m.addEventListener('change',change);y.addEventListener('change',change);m.addEventListener('input',change);y.addEventListener('input',change);}
+ el('fp-reference').max=today;set('fp-reference',today);
+ const refMonth=()=>value('fp-reference').slice(0,7);
+ function input(){return {start:value('fp-start'),end:value('fp-end'),reference:refMonth(),consultation:value('fp-reference'),university:value('fp-university').trim(),priorHousing:radio('priorHousing'),housing:radio('housing'),approval:el('fp-post').hidden?'none':radio('approval'),approvalMonth:value('fp-approval'),salary:value('fp-salary'),paid:value('fp-paid'),overrides};}
+ function months(){try{return engine.period(value('fp-start'),value('fp-end'),refMonth());}catch{return [];}}
+ function sync(){const ref=refMonth()||now;if(el('fp-active').checked)set('fp-end',ref);for(const suffix of ['-month','-year'])el('fp-end'+suffix).disabled=el('fp-active').checked;const ms=months(),hasDates=!!value('fp-start')&&!!value('fp-end')&&!!refMonth();text('fp-side-months',hasDates?ms.length:'—');text('fp-side-before',hasDates?ms.filter(x=>x<='2025-10').length:'—');text('fp-side-after',hasDates?ms.filter(x=>x>'2025-10').length:'—');el('fp-prior').hidden=!ms.some(x=>x<='2025-10');el('fp-post').hidden=!ms.some(x=>x>'2025-10');el('fp-approval-wrap').hidden=el('fp-post').hidden||radio('approval')!=='approved';for(const suffix of ['-month','-year'])el('fp-approval'+suffix).disabled=el('fp-approval-wrap').hidden;
+ const feedback={none:'Desde 21/10/2025, é necessário requerer o benefício durante o vínculo ativo. Sem deferimento, não estimamos parcelas de 10%.',denied:'Guarde a decisão e o protocolo. A negativa pode exigir análise jurídica; não a tratamos como deferimento.',pending:'Guarde o protocolo. A demora pode exigir análise jurídica; os 10% ainda não são computados.',approved:'Informe o mês do deferimento. Os 10% começam no mês seguinte, se atendidos os demais requisitos.',unknown:'Confira o protocolo e a decisão da instituição.'};text('fp-request-feedback',feedback[radio('approval')]||'Desde 21/10/2025, é necessário requerer o benefício enquanto houver vínculo ativo. Quando cabível, os 10% são pagos a partir do mês seguinte ao deferimento.');}
+ function err(msg){el('fp-error').hidden=!msg;text('fp-error',msg||'');}
+ function focusStep(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
+ function show(i,focus=true){step=i;err('');steps.forEach((x,j)=>x.hidden=i!==j);text('fp-step-label',`Etapa ${i+1} de 4 · ${names[i]}`);text('fp-percent',`${(i+1)*25}%`);el('fp-progress').value=i+1;$$('.fp-steps li').forEach((x,j)=>{x.classList.toggle('fp-completed',j<i);if(j===i)x.setAttribute('aria-current','step');else x.removeAttribute('aria-current');});el('fp-back').hidden=i===0;text('fp-next',i===3?'Calcular estimativa →':'Continuar →');text('fp-side-title',side[i][0]);text('fp-side-text',side[i][1]);sync();if(i===2)renderAdjust();if(i===3)review();if(focus)focusStep(steps[i].querySelector('h3'));}
+ const node=(tag,content)=>{const e=document.createElement(tag);if(content!==undefined)e.textContent=content;return e;};
+ function renderAdjust(){const tbody=el('fp-adjust-rows');tbody.replaceChildren();const valid=new Set(months());Object.keys(overrides).forEach(k=>{if(!valid.has(k))delete overrides[k];});for(const m of valid){const tr=node('tr');tr.append(node('th',monthLabel(m)));tr.firstChild.scope='row';for(const k of ['salary','housing','paid']){const td=node('td'),f=node(k==='housing'?'select':'input');f.dataset.month=m;f.dataset.field=k;f.setAttribute('aria-label',`${k==='salary'?'Bolsa bruta':k==='paid'?'Auxílio já recebido':'Situação de moradia'} em ${monthLabel(m)}`);if(k==='housing'){for(const [v,l] of (m<='2025-10'?[['','Usar padrão'],['no','Não recebi'],['yes','Recebi']]:[['','Usar padrão'],['no','Não ofereceu'],['yes','Ofereceu'],['unknown','A confirmar']])){const opt=node('option',l);opt.value=v;f.append(opt);}}else{f.type='number';f.min=k==='salary'?'0.01':'0';f.max='1000000';f.step='0.01';f.inputMode='decimal';f.placeholder=k==='salary'?'Bolsa padrão':'Valor padrão';}f.value=overrides[m]?.[k]??'';td.append(f);tr.append(td);}tbody.append(tr);}}
+ function readAdjust(){for(const f of $$('#fp-adjust-rows [data-month]')){if(f.validity.badInput||!f.checkValidity()){el('fp-adjust').open=true;f.focus();throw Error('Confira os valores dos ajustes mensais.');}const m=f.dataset.month,k=f.dataset.field;if(f.value!==''){overrides[m]??={};overrides[m][k]=f.value;}else if(overrides[m])delete overrides[m][k];}}
+ function validate(i){const p=input();if(i===0){if(!p.start||!p.end||!p.reference)throw Error('Selecione o mês e o ano de início e término, e a data da consulta.');if(p.consultation>today||!el('fp-reference').checkValidity())throw Error('Informe uma data de consulta válida, até hoje.');engine.period(p.start,p.end,p.reference);if(!months().length)throw Error('Ainda não há competências encerradas neste período.');}if(i===1){if(!el('fp-prior').hidden&&!p.priorHousing)throw Error('Informe se recebeu moradia antes do decreto.');if(!el('fp-post').hidden&&(!p.housing||!p.approval))throw Error('Informe a oferta de moradia e a situação do requerimento.');if(p.approval==='approved'&&(!p.approvalMonth||p.approvalMonth>p.reference||p.approvalMonth<'2025-10'||p.approvalMonth<p.start||p.approvalMonth>p.end))throw Error('Informe o mês do deferimento dentro do período da residência, a partir de outubro de 2025.');}if(i===2){for(const id of ['fp-salary','fp-paid']){const f=el(id);if(!f.checkValidity()){f.focus();throw Error('Informe uma bolsa positiva e um valor já recebido igual ou maior que zero.');}}readAdjust();}}
+ const priorLabel={no:'Não recebi',offered:'Oferecida, mas não recebida',yes:'Recebi moradia',unknown:'A confirmar / variável'},housingLabel={no:'Não oferecida',yes:'Oferecida',unknown:'A confirmar / variável'},approvalLabel={approved:'Deferido',pending:'Pendente',denied:'Negado',none:'Não fiz',unknown:'Não sei informar'},dateLabel=d=>d?d.split('-').reverse().join('/'):'—';
+ function answers(p){const a=[['Instituição',p.university||'Não informada'],['Residência',`${monthLabel(p.start)} a ${monthLabel(p.end)}`],['Data da consulta',dateLabel(p.consultation)]];if(!el('fp-prior').hidden)a.push(['Moradia antes do decreto',priorLabel[p.priorHousing]]);if(!el('fp-post').hidden)a.push(['Moradia no regime atual',housingLabel[p.housing]],['Requerimento',approvalLabel[p.approval]+(p.approval==='approved'?' em '+monthLabel(p.approvalMonth):'')]);a.push(['Bolsa padrão',money(engine.cents(p.salary))],['Pago por mês (padrão)',money(engine.cents(p.paid))],['Ajustes individuais',Object.values(overrides).filter(o=>Object.keys(o).length).length+' mês(es)']);return a;}
+ function review(){const p=input(),r=el('fp-review');r.replaceChildren();for(const [k,v] of answers(p)){const line=node('div');line.className='fp-mini-line';line.append(node('span',k),node('strong',v));r.append(line);}}
+ function summary(p,r){return ['Simulação de auxílio-moradia · SBA',example?'EXEMPLO ILUSTRATIVO — não representa caso real':'Estimativa informativa, sem juros/correção',...answers(p).map(([k,v])=>k+': '+v),`Antes do decreto: ${money(r.before)} | Após o decreto: ${money(r.after)}`,`Abatimentos: ${money(r.deducted)} | valor estimado: ${money(r.net)}`,`Prescrição de cinco anos (recorte estimado): desde ${monthLabel(r.cutoff)}; ${r.outsideCount} mês(es) anterior(es), ${money(r.outside)} não somados.`,`Meses computados: ${r.included} | não incluídos: ${r.excluded}`,'Outubro de 2025, quando aplicável, foi calculado proporcionalmente (20/31). Oferta de moradia desconhecida no regime atual, quando computada, pressupõe ausência de estrutura. Prescrição real e direito dependem de análise.'].join('\n');}
+ const status=x=>x.outside?'Anterior ao recorte de 5 anos':x.included?'Incluído na estimativa':'Não incluído';
+ function contact(){if(!last)return;const generic='Olá! Consultei o simulador de auxílio-moradia e gostaria de informações sobre análise jurídica.';el('fp-contact').href='https://wa.me/5591986344794?text='+encodeURIComponent(generic+(el('fp-consent').checked?'\n\n'+last.summary:''));}
+ function result(){
+  for(let i=0;i<3;i++)validate(i);const p=input(),r=engine.calculate(p);last={p,r,summary:summary(p,r)};
+  form.hidden=true;el('fp-result').hidden=false;el('fp-consent').checked=false;el('fp-memory').open=false;text('fp-copy-status','');text('fp-total',money(r.net));
+  text('fp-before',money(r.before));text('fp-after',money(r.after));text('fp-deducted','− '+money(r.deducted));
+  text('fp-before-count',`${r.beforeCount} ${r.beforeCount===1?'mês considerado':'meses considerados'}`);text('fp-after-count',`${r.afterCount} ${r.afterCount===1?'mês considerado':'meses considerados'}`);
+  el('fp-before-wrap').hidden=!r.rows.some(x=>x.month<='2025-10'&&!x.outside);el('fp-after-wrap').hidden=!r.rows.some(x=>x.month>'2025-10'&&!x.outside);el('fp-deducted-wrap').hidden=!r.deducted;
+  text('fp-included',String(r.included));text('fp-excluded',String(r.excluded));
+  text('fp-result-intro',example?'Exemplo ilustrativo, sem representar um caso real.':r.net>0?'Confira o valor estimado para o seu período de residência.':'Não encontramos parcelas a somar nesta estimativa. Isso não significa que você não tenha direito.');
+  const [y,m,d]=p.consultation.split('-').map(Number),cutYear=y-5,cutDay=Math.min(d,new Date(Date.UTC(cutYear,m,0)).getUTCDate()),cutDate=`${cutYear}-${String(m).padStart(2,'0')}-${String(cutDay).padStart(2,'0')}`;
+  text('fp-result-note',`Na data da consulta (${dateLabel(p.consultation)}), cinco anos atrás corresponde a ${dateLabel(cutDate)}. Para estimar, consideramos os meses encerrados desde ${monthLabel(r.cutoff)}.`);
+  el('fp-outside-wrap').hidden=!r.outsideCount;text('fp-outside',money(r.outside));text('fp-outside-note',`${r.outsideCount} ${r.outsideCount===1?'mês anterior':'meses anteriores'} ao recorte; valor não somado ao resultado.`);
+  const exp=el('fp-explain');exp.replaceChildren();const add=t=>exp.append(node('li',t));
+  if(r.beforeCount)add('Antes de 21/10/2025, a referência de 30% não exige requerimento administrativo quando a moradia não foi fornecida.');
+  if(r.rows.some(x=>x.month==='2025-10'&&x.included))add('Outubro/2025 já está incluído no total: 30% da bolsa proporcional aos primeiros 20 dias (20/31). É uma aproximação; as datas reais podem mudar a conta.');
+  const post=r.rows.filter(x=>x.month>'2025-10'&&!x.outside);
+  if(post.length){const n=post.filter(x=>x.reason.includes('Estrutura habitacional disponibilizada')).length;if(n)add(`${n} ${n===1?'mês não incluído':'meses não incluídos'} porque foi informada moradia disponibilizada pela instituição.`);
+   if(p.approval==='approved')add('No regime atual, os 10% são calculados a partir do mês seguinte ao deferimento, quando não há estrutura habitacional.');
+   else add('Após 20/10/2025, o decreto exige requerimento durante o vínculo ativo. O pagamento começa no mês seguinte ao deferimento. Sem deferimento confirmado, não somamos os 10%; negativas ou pendências precisam de análise.');
+  }
+  if(r.rows.some(x=>x.included&&x.conditional&&x.month>'2025-10'))add('Nos meses com oferta de moradia desconhecida, a estimativa pressupõe que não havia estrutura disponível. Confirme essa informação.');
+  const received=r.rows.filter(x=>!x.outside&&x.reason==='Moradia efetivamente fornecida').length;if(received)add(`${received} ${received===1?'mês não incluído':'meses não incluídos'} porque houve recebimento de moradia.`);
+  if(r.currentOmitted)add('O mês da consulta ainda não entra no cálculo.');
+  add('O valor é uma estimativa, não uma garantia de recebimento. Juros e correção monetária não estão incluídos.');
+  const tb=el('fp-result-rows');tb.replaceChildren();for(const x of r.rows){const tr=node('tr');for(const [i,v] of [monthLabel(x.month),money(x.salary),`${x.rate} · ${x.reason}`,money(x.gross),money(x.deducted),money(x.net),status(x)].entries()){const td=node(i===0?'th':'td',v);if(i===0)td.scope='row';if([1,3,4,5].includes(i))td.className='fp-money';tr.append(td);}tb.append(tr);}contact();if(!finished&&!example){finished=true;event('resultado');}focusStep(el('fp-result-title'));
+ }
+ function reset(){form.reset();for(const id of dateIds)set(id,'');overrides={};started=false;finished=false;last=null;example=false;set('fp-reference',today);set('fp-paid','0');el('fp-consent').checked=false;el('fp-contact').href='https://wa.me/5591986344794';el('fp-result').hidden=true;form.hidden=false;el('fp-adjust').open=false;show(0);}
+ form.addEventListener('input',e=>{if(!example)start();err('');if(e.target.matches('[data-month]')){const f=e.target;overrides[f.dataset.month]??={};if(f.value==='')delete overrides[f.dataset.month][f.dataset.field];else overrides[f.dataset.month][f.dataset.field]=f.value;}sync();});form.addEventListener('change',sync);
+ form.addEventListener('submit',e=>{e.preventDefault();if(!example)start();try{validate(step);if(step<3)show(step+1);else result();}catch(x){err(x.message||'Confira as respostas.');}});el('fp-back').addEventListener('click',()=>{if(step===2){try{readAdjust();}catch(x){err(x.message);return;}}if(step>0)show(step-1);});el('fp-clear-adjust').addEventListener('click',()=>{overrides={};renderAdjust();});el('fp-consent').addEventListener('change',contact);el('fp-edit').addEventListener('click',()=>{if(example){reset();return;}example=false;started=false;finished=false;el('fp-result').hidden=true;el('fp-consent').checked=false;form.hidden=false;show(0);});el('fp-reset').addEventListener('click',reset);$$('[data-fp-start]').forEach(a=>a.addEventListener('click',()=>{if(!example&&!last)start();}));
+ el('fp-example').addEventListener('click',()=>{reset();example=true;setRadio('priorHousing','no');setRadio('housing','no');set('fp-start','2022-03');set('fp-end','2025-02');set('fp-reference',today<'2026-12-15'?today:'2026-12-15');set('fp-salary','4400');set('fp-paid','0');sync();for(const m of months())if(m<'2023-01')overrides[m]={salary:'4000'};show(2,false);try{validate(0);validate(2);result();}catch(x){show(0);err(x.message);}});
+ el('fp-csv').addEventListener('click',()=>{if(!last)return;const esc=s=>'"'+String(s).replace(/"/g,'""')+'"',num=c=>(c/100).toFixed(2).replace('.',',');const header=['Competência','Bolsa bruta (R$)','Critério','Referência (R$)','Pago informado (R$)','Abatimento considerado (R$)','Estimativa (R$)','Situação'];const rows=last.r.rows.map(x=>[monthLabel(x.month),num(x.salary),x.rate+' · '+x.reason,num(x.gross),num(x.paid),num(x.deducted),num(x.net),status(x)]);rows.push(['TOTAL ESTIMADO — sem juros ou correção','','',num(last.r.gross),'',num(last.r.deducted),num(last.r.net),'Incluído na estimativa'],['ANTERIOR AO RECORTE DE CINCO ANOS','','','','','',num(last.r.outside),'Não somado']);const blob=new Blob(['\ufeff'+[header,...rows].map(row=>row.map(esc).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=node('a');a.href=url;a.download='sba-memoria-auxilio-moradia.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+ el('fp-print').addEventListener('click',()=>{el('fp-memory').open=true;window.print();});el('fp-copy').addEventListener('click',async()=>{if(!last)return;try{await navigator.clipboard.writeText(last.summary);text('fp-copy-status','Resumo copiado.');}catch{const ta=node('textarea');ta.value=last.summary;ta.setAttribute('aria-label','Resumo da simulação para copiar');ta.style.cssText='width:100%;min-height:140px;margin-top:12px';el('fp-copy-status').replaceChildren(node('span','Selecione e copie o resumo abaixo:'),ta);ta.focus();ta.select();}});
+ form.hidden=false;el('fp-example').hidden=false;el('fp-load').hidden=true;document.documentElement.classList.add('fp-js');show(0,false);
+})();
+</file>
+
+<file path="src/js/simulador-auxilio-moradia.js">
+/* SBA | Motor de cálculo v1.2. Sem rede, sem DOM; centavos inteiros. */
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.SBAAuxilio=factory();})(typeof globalThis!=='undefined'?globalThis:this,function(){'use strict';
+ const parseMonth=s=>{if(typeof s!=='string'||!/^\d{4}-(0[1-9]|1[0-2])$/.test(s))throw Error('Mês inválido.');const [y,m]=s.split('-').map(Number);if(y<1900||y>2200)throw Error('Ano inválido.');return y*12+m-1;};
+ const month=n=>`${Math.floor(n/12)}-${String(n%12+1).padStart(2,'0')}`;
+ const cents=v=>{if(v===''||v===null||v===undefined||!Number.isFinite(Number(v))||Number(v)<0||Number(v)>1000000)throw Error('Valor monetário inválido.');return Math.round(Number(v)*100);};
+ const transition=parseMonth('2025-10');
+ function period(start,end,reference){const a=parseMonth(start),b=parseMonth(end),r=parseMonth(reference);if(a>b||b>r||b-a>=120)throw Error('Confira as datas: o período deve ter até 120 meses e não pode estar no futuro.');return Array.from({length:Math.max(0,Math.min(b,r-1)-a+1)},(_,i)=>month(a+i));}
+ function calculate(p){const r=parseMonth(p.reference),months=period(p.start,p.end,p.reference),approval=p.approval==='approved'?parseMonth(p.approvalMonth):null;
+ if(approval!==null&&(approval>r||approval<transition||approval<parseMonth(p.start)||approval>parseMonth(p.end)))throw Error('O deferimento deve estar no período da residência, a partir de outubro de 2025 e até a consulta.');
+ const rows=months.map(m=>{const n=parseMonth(m),o=p.overrides?.[m]||{},salary=cents(o.salary??p.salary),paid=cents(o.paid??p.paid??0),housing=o.housing??(n<=transition?p.priorHousing:p.housing);if(salary<=0)throw Error('A bolsa deve ser positiva.');let reason='',before=0,after=0,rate='—',conditional=false,outside=n<r-60;
+ if(n<=transition){if(!['no','yes','offered','unknown'].includes(housing))throw Error('Informe a moradia no período anterior.');if(housing==='yes')reason='Moradia efetivamente fornecida';else {before=Math.round(salary*30/100*(n===transition?20/31:1));rate=n===transition?'30% × 20/31':'30%';conditional=housing!=='no'||n===transition;reason=n===transition?'Outubro/2025: hipótese proporcional até dia 20':housing==='offered'?'Oferta sem fornecimento efetivo: análise individual':housing==='unknown'?'Fornecimento a confirmar: análise individual':'Referência TNU, sem moradia fornecida';if(n===transition&&housing!=='no')reason+='; fornecimento a confirmar';}}
+ else {if(!['no','yes','unknown'].includes(housing))throw Error('Informe a oferta de moradia no regime atual.');if(housing==='yes')reason='Estrutura habitacional disponibilizada (regime atual)';else if(p.approval!=='approved')reason=({none:'Sem requerimento administrativo',denied:'Requerimento negado: análise individual',pending:'Requerimento pendente: análise individual',unknown:'Situação administrativa a confirmar'})[p.approval]||'Sem deferimento confirmado';else if(n<=approval)reason='Anterior ao mês seguinte ao deferimento';else {after=Math.round(salary*10/100);rate='10%';conditional=housing==='unknown';reason=conditional?'Estrutura habitacional a confirmar':'Mês posterior ao deferimento';}}
+ const gross=before+after,deducted=Math.min(gross,paid),net=gross-deducted;
+ if(outside)reason='Anterior ao recorte de cinco anos · '+reason;
+ return {month:m,salary,paid,deducted,before,after,gross,net,rate,reason,conditional,outside,included:!outside&&gross>0};});
+ const sum=(items,k)=>items.reduce((s,x)=>s+x[k],0),base=rows.filter(x=>!x.outside),review=rows.filter(x=>!x.outside&&x.conditional),old=rows.filter(x=>x.outside);
+ return {rows,before:sum(base,'before'),after:sum(base,'after'),gross:sum(base,'gross'),deducted:sum(base,'deducted'),net:sum(base,'net'),conditional:sum(review,'net'),conditionalCount:review.filter(x=>x.gross>0).length,beforeCount:base.filter(x=>x.before>0).length,afterCount:base.filter(x=>x.after>0).length,otherExcluded:base.filter(x=>!x.included).length,outside:sum(old,'net'),outsideCount:old.length,included:base.filter(x=>x.included).length,excluded:rows.filter(x=>!x.included).length,currentOmitted:parseMonth(p.end)===r,reference:p.reference,cutoff:month(r-60)};}
+ return {calculate,period,parseMonth,month,cents};
+});
+</file>
+
 <file path="direitotributario/index.html">
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth sba-portal-document">
@@ -8067,22 +8253,6 @@ body > section :is(.sba-card,a.group.block,details):focus-within { animation: no
   startMotion();
 })();
   </script>
-</body>
-</html>
-</file>
-
-<file path="publicacoes/licitacoes/PRESUNÇÃO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Inexequibilidade de Proposta em Licitação | SBA Advogados</title>
-  <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
-  <meta http-equiv="refresh" content="0; url=https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
-</head>
-<body>
-  <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">Clique aqui para continuar</a>.</p>
 </body>
 </html>
 </file>
@@ -10857,6 +11027,148 @@ const perguntas = [
 });
 </file>
 
+<file path="publicacoes/direitomedico/responsabilidade.html">
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="https://souzabarrosaraujo.adv.br/faviconn.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://souzabarrosaraujo.adv.br/src/images/favicon/favicon-32x32.png">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erro Médico: Quando Cabe Indenização? | SBA Advogados</title>
+    <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade" />
+  <meta name="description" content="Saiba quando um erro médico pode gerar responsabilidade civil e indenização ao paciente. Entenda seus direitos com o SBA Advogados.">
+  <meta name="author" content="Souza Barros Araújo Advogados Associados">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Erro Médico: Quando Cabe Indenização? | SBA Advogados">
+  <meta property="og:description" content="Entenda a responsabilidade civil médica e quando cabe indenização por erro médico.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade">
+  <meta property="og:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" />
+  <meta name="keywords" content="Erro médico, Responsabilidade civil médica, Indenização por erro médico, Direito Médico, Negligência médica, Especialista em erro médico">
+  <link rel="stylesheet" href="../../src/css/style.css">
+  <link rel="stylesheet" href="../../src/css/artigo.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous">
+  <!-- CSS do Flowbite 2.5.2 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" />
+  <!-- JS do Flowbite 2.5.2 -->
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16995797158">
+</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-16995797158');
+</script>
+  <link rel="stylesheet" href="../../src/css/artigo-plus.css">
+  <script src="../../src/js/artigo-plus.js" defer></script>
+  <script src="/src/js/sba-medicao.js" defer></script>
+</head>
+
+<body>
+<header class="apx-header" id="apxHeader">
+  <div class="apx-bar">
+    <a class="apx-logo" href="https://souzabarrosaraujo.adv.br/#home" aria-label="Início — SBA Advogados">
+      <img src="../../src/images/novaslogos/svg/sba-horizontal-dourado.svg" alt="Souza Barros Araújo Advogados Associados" height="38">
+    </a>
+    <button class="apx-burger" id="apxBurger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="apx-menu" id="apxMenu" aria-label="Menu principal">
+      <a href="https://souzabarrosaraujo.adv.br/#home">Início</a>
+      <a href="https://souzabarrosaraujo.adv.br/#about">Sobre</a>
+      <a href="https://souzabarrosaraujo.adv.br/#services">Serviços</a>
+      <a href="https://souzabarrosaraujo.adv.br/#team">Nossa Equipe</a>
+      <a href="https://souzabarrosaraujo.adv.br/#areas">Áreas de Atuação</a>
+      <a href="https://souzabarrosaraujo.adv.br/publicacoes/">Publicações</a>
+      <a class="apx-contact" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20da%20SBA."><i class="fab fa-whatsapp"></i> Contato</a>
+    </nav>
+  </div>
+  <div class="apx-progress"><span id="scrollProgress"></span></div>
+</header>
+
+<nav aria-label="breadcrumb" class="max-w-screen-xl mx-auto px-4 pt-4 text-sm text-gray-500"><ol class="flex flex-wrap items-center gap-2"><li><a href="/" class="hover:text-yellow-600">Início</a></li><li aria-hidden="true">›</li><li><a href="/direitomedico/" class="hover:text-yellow-600">Direito Médico</a></li><li aria-hidden="true">›</li><li aria-current="page" class="text-gray-800">Erro Médico (artigo)</li></ol></nav>
+  <article>
+    <header class="text-center">
+      <h1 class="titulo-principal">Erro Médico: <span class="destaque-span">Quando Cabe Indenização?</span></h1>
+      <p>Por <strong>SBA Advogados</strong> • Publicado em 04/05/2025</p>
+    </header>
+
+    <section>
+      <div class="resumo">
+        <p><strong>Resumo:</strong> Saiba quando um erro médico pode gerar responsabilidade civil e indenização ao paciente. Entenda seus direitos, os tipos de responsabilidade envolvidas e como agir juridicamente.</p>
+      </div>
+
+      <h2>Tópicos abordados</h2>
+      <ul>
+        <li>O que é responsabilidade civil médica</li>
+        <li>O que caracteriza um erro médico</li>
+        <li>Quando cabe indenização</li>
+        <li>Como agir diante de um erro médico</li>
+      </ul>
+
+      <h2>O que é responsabilidade civil médica?</h2>
+      <p>A responsabilidade civil médica ocorre quando um profissional da saúde, por ação ou omissão, causa dano ao paciente e é legalmente obrigado a reparar os prejuízos causados. No Brasil, essa responsabilidade pode ser objetiva (em casos de falha do hospital) ou subjetiva (quando se exige comprovação de culpa do médico).</p>
+
+      <h2>O que caracteriza um erro médico?</h2>
+      <p>Erro médico é qualquer conduta inadequada durante o exercício da profissão que cause dano ao paciente. Exemplos comuns incluem:</p>
+      <ul>
+        <li>Diagnóstico incorreto</li>
+        <li>Erro na administração de medicamentos</li>
+        <li>Negligência no acompanhamento pós-operatório</li>
+      </ul>
+
+      <h2>Quando cabe indenização por erro médico?</h2>
+      <p>O paciente tem direito à indenização quando se comprova:</p>
+      <ol>
+        <li>Que houve conduta inadequada do profissional;</li>
+        <li>Que essa conduta causou um dano concreto;</li>
+        <li>Que existe nexo causal entre o erro e o dano sofrido.</li>
+      </ol>
+
+      <h2>Como o paciente pode agir?</h2>
+      <p>O ideal é buscar orientação jurídica especializada o quanto antes. Documentar exames, laudos, receituários e prontuários é essencial para sustentar uma eventual ação judicial.</p>
+      <p>Nosso <a href="https://souzabarrosaraujo.adv.br/" class="text-indigo-600 underline">escritório atua amplamente na área da saúde</a>, com advogados experientes em ações de responsabilidade civil médica.</p>
+
+      <div class="dica-profissional">
+        <h4 class="dica-titulo">⚠️ Dica Profissional</h4>
+        <p>Guarde toda a documentação médica possível. Em muitos casos, o tempo é decisivo para viabilizar a prova e a reparação do dano.</p>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h3>Teve problemas com erro médico?</h3>
+      <p>O <strong>Souza Barros Araújo Advogados Associados</strong> conta com equipe especializada em responsabilização por erro médico. Analisamos seu caso com sigilo, rapidez e excelência jurídica.</p>
+      <div>
+        <a href="https://wa.me/5591986344794?text=Olá,%20Vim%20através%20do%20artigo%20sobre%20erro%20médico.%20Gostaria%20de%20falar%20com%20um%20especialista." class="cta-botao">
+          Fale com um Advogado Especialista
+        </a>
+      </div>
+    </section>
+
+    <section class="como-citar">
+      <h4 class="como-citar h4">Como citar este artigo</h4>
+      <p>
+        SOUZA BARROS ARAÚJO ADVOGADOS ASSOCIADOS. <strong>Erro Médico: Quando Cabe Indenização?</strong>. 04 de maio de 2025. Disponível em:
+        <a href="https://souzabarrosaraujo.adv.br" class="text-indigo-600 underline" target="_blank">https://souzabarrosaraujo.adv.br</a>. Acesso em: dd mmm. aaaa.
+      </p>
+    </section>
+
+    <footer class="mt-16 text-sm text-gray-600 border-t pt-6 text-center">
+      <p>Publicado em: 04 de maio de 2025</p>
+      <p><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="text-indigo-600 underline">&larr; Voltar para lista de artigos</a></p>
+      <p class="mt-2">&copy; 2025 Souza Barros Araújo Advogados Associados</p>
+    </footer>
+  </article>
+</body>
+</html>
+</file>
+
 <file path="socios/nicolyaraujo/index.html">
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
@@ -11430,7 +11742,7 @@ const perguntas = [
       <div class="not-prose my-6 bg-neutral-900 text-white rounded-2xl p-6">
         <p class="font-semibold text-yellow-400 mb-2">Faça a conta com os seus números</p>
         <p class="text-gray-200 mb-4">O simulador separa os meses até 20/10/2025 e a partir de 21/10/2025 e limita a soma aos últimos 60 meses.</p>
-        <a href="https://souzabarrosaraujo.adv.br/ferramentas/direitomedico/simulador-auxilio-moradia-residentes.html" class="inline-flex items-center gap-2 bg-yellow-500 text-black font-semibold py-3 px-6 rounded-full hover:bg-yellow-400 transition">Abrir o simulador →</a>
+        <a href="https://souzabarrosaraujo.adv.br/ferramentas/direitomedico/simulador-de-auxilio-moradia-do-medico-residente.html" class="inline-flex items-center gap-2 bg-yellow-500 text-black font-semibold py-3 px-6 rounded-full hover:bg-yellow-400 transition">Abrir o simulador →</a>
       </div>
     </section>
 
@@ -11521,46 +11833,85 @@ const perguntas = [
 </html>
 </file>
 
-<file path="publicacoes/direitomedico/responsabilidade.html">
+<file path="publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
   <link rel="icon" href="https://souzabarrosaraujo.adv.br/faviconn.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="https://souzabarrosaraujo.adv.br/src/images/favicon/favicon-32x32.png">
+  
+  <!-- AOS (Animate On Scroll) - CSS + JS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Erro Médico: Quando Cabe Indenização? | SBA Advogados</title>
-    <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade" />
-  <meta name="description" content="Saiba quando um erro médico pode gerar responsabilidade civil e indenização ao paciente. Entenda seus direitos com o SBA Advogados.">
+  <title>Preço Muito Baixo na Licitação? Saiba Como Defender Sua Proposta | SBA Advogados</title>
+    <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html" />
+  <meta name="description" content="Sua proposta foi desclassificada por estar abaixo de 75% do valor estimado? Descubra como reverter esse cenário com base na Lei 14.133/2021.">
   <meta name="author" content="Souza Barros Araújo Advogados Associados">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Erro Médico: Quando Cabe Indenização? | SBA Advogados">
-  <meta property="og:description" content="Entenda a responsabilidade civil médica e quando cabe indenização por erro médico.">
+  <meta property="og:title" content="Preço Muito Baixo na Licitação? Saiba Como Defender Sua Proposta | SBA Advogados">
+  <meta property="og:description" content="Sua proposta foi desclassificada por inexequibilidade? Entenda seus direitos e saiba por que a presunção pode ser relativa.">
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade">
+  <meta property="og:url" content="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
   <meta property="og:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" />
-  <meta name="keywords" content="Erro médico, Responsabilidade civil médica, Indenização por erro médico, Direito Médico, Negligência médica, Especialista em erro médico">
+  <meta name="keywords" content="Licitação, Proposta Desclassificada, Proposta Inexequível, Lance Inexequível, Abaixo de 75%, Especialista em Defesa Licitatória, Pesquisa de Advogado, Direito Administrativo">
   <link rel="stylesheet" href="../../src/css/style.css">
   <link rel="stylesheet" href="../../src/css/artigo.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous">
-  <!-- CSS do Flowbite 2.5.2 -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" />
-  <!-- JS do Flowbite 2.5.2 -->
-  <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet"> 
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16995797158">
-</script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'AW-16995797158');
-</script>
+  <!-- Structured Data: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://souzabarrosaraujo.adv.br/" },
+      { "@type": "ListItem", "position": 2, "name": "Publicações", "item": "https://souzabarrosaraujo.adv.br/publicacoes/" },
+      { "@type": "ListItem", "position": 3, "name": "Licitações", "item": "https://souzabarrosaraujo.adv.br/publicacoes/" },
+      { "@type": "ListItem", "position": 4, "name": "Inexequibilidade de proposta", "item": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html" }
+    ]
+  }
+  </script>
+
+  <!-- Structured Data: Article -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html"
+    },
+    "headline": "Preço muito baixo na licitação? Presunção absoluta ou relativa de inexequibilidade",
+    "description": "Análise técnica sobre a desclassificação de propostas por preço inexequível na Lei 14.133/2021, com o entendimento consolidado pelo TCU e o caminho para defender a proposta.",
+    "inLanguage": "pt-BR",
+    "image": "https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png",
+    "author": {
+      "@type": "Organization",
+      "name": "Souza Barros Araújo Advogados Associados",
+      "url": "https://souzabarrosaraujo.adv.br/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Souza Barros Araújo Advogados Associados",
+      "url": "https://souzabarrosaraujo.adv.br/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png"
+      }
+    },
+    "about": [
+      { "@type": "Thing", "name": "Licitações públicas" },
+      { "@type": "Thing", "name": "Lei 14.133/2021" },
+      { "@type": "Thing", "name": "Inexequibilidade de proposta" }
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="../../src/css/artigo-plus.css">
   <script src="../../src/js/artigo-plus.js" defer></script>
   <script src="/src/js/sba-medicao.js" defer></script>
@@ -11585,80 +11936,146 @@ const perguntas = [
   </div>
   <div class="apx-progress"><span id="scrollProgress"></span></div>
 </header>
+<nav aria-label="breadcrumb" class="max-w-screen-xl mx-auto px-4 pt-4 text-sm text-gray-500"><ol class="flex flex-wrap items-center gap-2"><li><a href="/" class="hover:text-yellow-600">Início</a></li><li aria-hidden="true">›</li><li><a href="/publicacoes/" class="hover:text-yellow-600">Publicações</a></li><li aria-hidden="true">›</li><li><a href="/publicacoes/" class="hover:text-yellow-600">Licitações</a></li><li aria-hidden="true">›</li><li aria-current="page" class="text-gray-800">Inexequibilidade de proposta</li></ol></nav>
 
-<nav aria-label="breadcrumb" class="max-w-screen-xl mx-auto px-4 pt-4 text-sm text-gray-500"><ol class="flex flex-wrap items-center gap-2"><li><a href="/" class="hover:text-yellow-600">Início</a></li><li aria-hidden="true">›</li><li><a href="/direitomedico/" class="hover:text-yellow-600">Direito Médico</a></li><li aria-hidden="true">›</li><li aria-current="page" class="text-gray-800">Erro Médico (artigo)</li></ol></nav>
-  <article>
+
+<!-- NAVBAR PARA ARTIGOS -->
+<article>
+    <!-- TÍTULO DO ARTIGO -->
     <header class="text-center">
-      <h1 class="titulo-principal">Erro Médico: <span class="destaque-span">Quando Cabe Indenização?</span></h1>
-      <p>Por <strong>SBA Advogados</strong> • Publicado em 04/05/2025</p>
+      <h1 class="titulo-principal">Preço Muito Baixo na Licitação? Entenda Por Que Você Ainda <span class="destaque-span"> Pode Defender Sua Proposta </span> com Base na Nova Lei de Licitações</h1>
+      <p>Por <strong>Mateus Cerqueira Barros </strong> • Publicado em 13/05/2025</p>
     </header>
 
+    <!-- ARTIGO -->
     <section>
       <div class="resumo">
-        <p><strong>Resumo:</strong> Saiba quando um erro médico pode gerar responsabilidade civil e indenização ao paciente. Entenda seus direitos, os tipos de responsabilidade envolvidas e como agir juridicamente.</p>
+        <p> <strong>Resumo:</strong> A nova Lei de Licitações trouxe mudanças significativas, incluindo a presunção de inexequibilidade de propostas com valor inferior a 75% do orçamento estimado. Neste artigo, você entenderá por que essa presunção pode ser considerada relativa e como agir diante da desclassificação da sua proposta.</p>
       </div>
 
-      <h2>Tópicos abordados</h2>
+      <!-- TÓPICO 1 -->
+      <h2> Tópicos abordados</h2>
       <ul>
-        <li>O que é responsabilidade civil médica</li>
-        <li>O que caracteriza um erro médico</li>
-        <li>Quando cabe indenização</li>
-        <li>Como agir diante de um erro médico</li>
+        <li>O que diz a nova Lei de Licitações sobre inexequibilidade</li>
+        <li>O caso emblemático julgado pelo TCU</li>
+        <li>Presunção absoluta ou relativa?</li>
+        <li>Impactos práticos e jurídicos para licitantes</li>
+        <li>Como se defender de uma desclassificação</li>
       </ul>
 
-      <h2>O que é responsabilidade civil médica?</h2>
-      <p>A responsabilidade civil médica ocorre quando um profissional da saúde, por ação ou omissão, causa dano ao paciente e é legalmente obrigado a reparar os prejuízos causados. No Brasil, essa responsabilidade pode ser objetiva (em casos de falha do hospital) ou subjetiva (quando se exige comprovação de culpa do médico).</p>
 
-      <h2>O que caracteriza um erro médico?</h2>
-      <p>Erro médico é qualquer conduta inadequada durante o exercício da profissão que cause dano ao paciente. Exemplos comuns incluem:</p>
-      <ul>
-        <li>Diagnóstico incorreto</li>
-        <li>Erro na administração de medicamentos</li>
-        <li>Negligência no acompanhamento pós-operatório</li>
-      </ul>
+      <!-- TÓPICO 1 -->
+      <h2>
+        Uma Nova Realidade das Licitações Públicas: 
+        <br>
+        <span class="destaque-span">
+          O Desafio do Preço Inexequível
+        </span>
+      </h2>
+      <p>A Nova Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021) trouxe avanços significativos na tentativa de modernizar e racionalizar o processo licitatório no Brasil. No entanto, algumas de suas inovações têm gerado dúvidas e controvérsias, especialmente quando confrontadas com entendimentos anteriores e com os princípios constitucionais que regem a Administração Pública.</p>
+      <p>É o que se observa em relação ao § 4º do art. 59, que trata da inexequibilidade de propostas em obras e serviços de engenharia. Segundo o dispositivo, "serão consideradas inexequíveis as propostas cujos valores forem inferiores a 75% do valor orçado pela Administração". Mas... essa presunção seria absoluta, impedindo qualquer defesa da empresa licitante? Ou seria relativa, admitindo a possibilidade de demonstração de exequibilidade?</p>
+      
+      <!-- TÓPICO 2 -->
+      <h2>
+        O Caso Prático Analisado pelo 
+      <span class="destaque-span">Tribunal de Contas da União.</span>      </h2>
+      <div class="jurisprudencia">
+        <p><strong>Acórdão nº 2.198/2023:</strong> A Corte de Contas decidiu que a proposta com preço abaixo de 75% do valor orçado era inexequível, sem que a empresa pudesse justificar sua viabilidade.</p>
+      </div>
+      <p>Essa prática, segundo o TCU, estaria amparada no texto literal do § 4º do art. 59 da nova Lei de Licitações e no inciso III do mesmo artigo, que autoriza a desclassificação de propostas com preços inexequíveis. Em interpretação estritamente gramatical, a Corte de Contas entendeu que não caberia à Administração realizar diligência para verificar a viabilidade da proposta, pois o próprio texto legal já consideraria o preço como inexequível — ou seja, uma presunção absoluta.</p>
+     
+      <!-- TÓPICO 3 -->
+      <h2>
+        Presunção de Inexequibilidade:
+        <span class="destaque-span"> Absoluta ou Relativa?</span>
+      </h2>
+      <p>A conclusão do TCU, embora tecnicamente defensável, levanta sérias preocupações práticas e jurídicas. O conceito de inexequibilidade, em sua essência, está diretamente relacionado à capacidade específica da empresa licitante de cumprir com o objeto contratual. Ou seja, o que é inexequível para uma empresa pode ser perfeitamente viável para outra, a depender de sua estrutura de custos, poder de negociação, regime tributário, entre outros fatores estratégicos.</p>
+      <p>Dessa forma, interpretar o § 4º do art. 59 como uma presunção absoluta engessa o processo licitatório e compromete a busca pela proposta mais vantajosa para a Administração Pública, conforme determina o art. 11, inciso I da própria Lei nº 14.133/2021.</p>
+      <p>Além disso, tal interpretação contraria diretamente os princípios da economicidade, do interesse público e da competitividade, consagrados nos arts. 5º e 11 da Lei.</p>
+      
+      <!-- TÓPICO 4 -->
+      <h2>
+        Uma Leitura Jurídica Completa:
+        <span class="destaque-span">Interpretação Sistêmica da Norma.</span>
+      </h2>
+      <p>Ao analisar a norma dentro do sistema jurídico mais amplo — conforme exige a boa hermenêutica — é possível defender que o § 4º do art. 59 estabelece, na verdade, uma presunção relativa de inexequibilidade, sujeita à comprovação em sentido contrário por parte do licitante.</p>
+      <p>Esse entendimento, aliás, estava consolidado durante a vigência da antiga Lei nº 8.666/1993, conforme expressa a Súmula nº 262 do próprio TCU. A simples mudança legislativa, sem alteração significativa na finalidade da norma, não deve ser interpretada como ruptura total de entendimentos jurisprudenciais bem fundamentados.</p>
+      <p>Portanto, embora o texto da nova Lei seja mais direto, ele não pode ser lido isoladamente, sem considerar o objetivo maior do processo licitatório: obter a proposta mais vantajosa sem violar o equilíbrio concorrencial ou a justiça procedimental.</p>
+      
+      <!-- TÓPICO 5 (TÍTULO) -->
+      <h2>
+        Conclusão Estratégica:
+        <span class="destaque-span"> Sua Empresa Pode (e Deve) se Defender</span>
+      </h2>
+      <!-- TEXTO DO TÓPICO 5 -->
+      <div>
+          <p>Diante desse cenário, é perfeitamente legítimo que empresas desclassificadas em razão de preço inferior a 75% do valor orçado pleiteiem o direito de demonstrar a viabilidade da proposta apresentada.</p>
+        
+          <p>Negar essa possibilidade de forma automática não apenas fere os princípios norteadores da Administração Pública, como também compromete a competitividade do certame, favorecendo modelos engessados e desfavoráveis à inovação e eficiência na contratação pública.</p>
+        
+          <p>Defendemos que a correta leitura do § 4º do art. 59 da Lei nº 14.133/2021 deve ser a de que se trata de uma presunção relativa de inexequibilidade — que pode (e deve) ser afastada quando o licitante comprova, de forma idônea e fundamentada, a viabilidade de sua proposta.</p>
+        
+          <!-- BACKGROUND DO TÓPICO 5 -->
+        <div class="destaque-estrategico">
+          <p class="etapas-titulo">
+            ⚙️ Etapas recomendadas para fortalecer sua defesa:
+          </p>
+          <ul>
+            <li>Identifique a base legal da desclassificação;</li>
+            <li>Reúna documentos que comprovem a viabilidade da proposta;</li>
+            <li>Solicite o direito de defesa e diligência junto ao órgão competente;</li>
+            <li>Consulte um escritório especializado em licitações e contratos administrativos.</li>
+          </ul>
+        </div>
+        <p>Em um ambiente jurídico cada vez mais técnico e competitivo, o preparo estratégico e o domínio da legislação vigente são diferenciais que podem determinar o sucesso de uma proposta. Não aceite a desclassificação sem lutar por seus direitos.</p>
+      </div>
 
-      <h2>Quando cabe indenização por erro médico?</h2>
-      <p>O paciente tem direito à indenização quando se comprova:</p>
-      <ol>
-        <li>Que houve conduta inadequada do profissional;</li>
-        <li>Que essa conduta causou um dano concreto;</li>
-        <li>Que existe nexo causal entre o erro e o dano sofrido.</li>
-      </ol>
-
-      <h2>Como o paciente pode agir?</h2>
-      <p>O ideal é buscar orientação jurídica especializada o quanto antes. Documentar exames, laudos, receituários e prontuários é essencial para sustentar uma eventual ação judicial.</p>
-      <p>Nosso <a href="https://souzabarrosaraujo.adv.br/" class="text-indigo-600 underline">escritório atua amplamente na área da saúde</a>, com advogados experientes em ações de responsabilidade civil médica.</p>
-
+      <!-- TÓPICO 6 - DICA PROFISSIONAL -->
       <div class="dica-profissional">
         <h4 class="dica-titulo">⚠️ Dica Profissional</h4>
-        <p>Guarde toda a documentação médica possível. Em muitos casos, o tempo é decisivo para viabilizar a prova e a reparação do dano.</p>
+        <p>Mesmo diante de uma desclassificação automática, busque apoio técnico-jurídico. Muitos processos são revertidos com argumentação sólida e provas técnicas. Atenção: tempo de reação pode ser decisivo para garantir seus direitos.</p>
       </div>
     </section>
 
-    <section class="cta">
-      <h3>Teve problemas com erro médico?</h3>
-      <p>O <strong>Souza Barros Araújo Advogados Associados</strong> conta com equipe especializada em responsabilização por erro médico. Analisamos seu caso com sigilo, rapidez e excelência jurídica.</p>
-      <div>
-        <a href="https://wa.me/5591986344794?text=Olá,%20Vim%20através%20do%20artigo%20sobre%20erro%20médico.%20Gostaria%20de%20falar%20com%20um%20especialista." class="cta-botao">
-          Fale com um Advogado Especialista
-        </a>
-      </div>
-    </section>
+    <!-- LEIA TAMBÉM -->
+  <section style="margin: 2rem 0; padding: 1rem 1.25rem; border-left: 4px solid #eab308; background: #fef9c3; border-radius: 0 0.5rem 0.5rem 0;">
+    <p style="text-transform:uppercase; letter-spacing:0.12em; font-size:0.75rem; color:#a16207; font-weight:600; margin:0 0 0.5rem;">📖 Leia também</p>
+    <p style="margin:0;"><a href="/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html" style="color:#a16207; text-decoration:underline;"><strong>Como evitar ser desclassificado em licitações</strong></a> — causas mais comuns, checklist de proposta, defesa administrativa e caminhos judiciais sob a Lei 14.133/2021.</p>
+  </section>
 
+    <!-- CTA RELACIONADO AO ASSUNTO DO ARTIGO -->
+  <section class="cta">
+    <h3>Precisa defender sua proposta desclassificada?</h3>
+    <p>
+      O <strong>Souza Barros Araújo Advogados Associados</strong> é referência nacional em direito administrativo e no assessoramento de empresas em processos licitatórios, com sólida atuação em licitações públicas e defesa estratégica de empresas desclassificadas.
+    </p>
+    <div>
+      <a href="https://wa.me/5591986344794?text=Olá,%20Tudo%20Bem?%20Vim%20através%20do%20artigo%20publicado%20no%20site%20do%20escritório.%20Gostaria%20de%20conversar%20com%20o%20Advogado%20Especialista." class="cta-botao">
+        Fale com um Advogado Especialista
+      </a>
+    </div>
+  </section>
+
+    <!-- COMO CITAR ESTE ARTIGO ?-->
     <section class="como-citar">
       <h4 class="como-citar h4">Como citar este artigo</h4>
       <p>
-        SOUZA BARROS ARAÚJO ADVOGADOS ASSOCIADOS. <strong>Erro Médico: Quando Cabe Indenização?</strong>. 04 de maio de 2025. Disponível em:
+        BARROS, Mateus Cerqueira. <strong>Preço muito baixo na licitação? Entenda por que você ainda pode defender sua proposta com base na nova Lei de Licitações</strong>. 13 de maio de 2025. Disponível em: 
         <a href="https://souzabarrosaraujo.adv.br" class="text-indigo-600 underline" target="_blank">https://souzabarrosaraujo.adv.br</a>. Acesso em: dd mmm. aaaa.
       </p>
     </section>
 
     <footer class="mt-16 text-sm text-gray-600 border-t pt-6 text-center">
-      <p>Publicado em: 04 de maio de 2025</p>
+      <p>Publicado em: 13 de maio de 2025</p>
       <p><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="text-indigo-600 underline">&larr; Voltar para lista de artigos</a></p>
       <p class="mt-2">&copy; 2025 Souza Barros Araújo Advogados Associados</p>
     </footer>
+
   </article>
+
+  <script src="../../src/js/script.js" defer></script>
+  <script src="../../src/js/head.js" defer></script>
+
 </body>
 </html>
 </file>
@@ -12216,253 +12633,6 @@ const perguntas = [
         </script>
 </body>
 
-</html>
-</file>
-
-<file path="publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
-<!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
-<head>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="icon" href="https://souzabarrosaraujo.adv.br/faviconn.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="https://souzabarrosaraujo.adv.br/src/images/favicon/favicon-32x32.png">
-  
-  <!-- AOS (Animate On Scroll) - CSS + JS -->
-  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Preço Muito Baixo na Licitação? Saiba Como Defender Sua Proposta | SBA Advogados</title>
-    <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html" />
-  <meta name="description" content="Sua proposta foi desclassificada por estar abaixo de 75% do valor estimado? Descubra como reverter esse cenário com base na Lei 14.133/2021.">
-  <meta name="author" content="Souza Barros Araújo Advogados Associados">
-  <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Preço Muito Baixo na Licitação? Saiba Como Defender Sua Proposta | SBA Advogados">
-  <meta property="og:description" content="Sua proposta foi desclassificada por inexequibilidade? Entenda seus direitos e saiba por que a presunção pode ser relativa.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
-  <meta property="og:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" />
-  <meta name="keywords" content="Licitação, Proposta Desclassificada, Proposta Inexequível, Lance Inexequível, Abaixo de 75%, Especialista em Defesa Licitatória, Pesquisa de Advogado, Direito Administrativo">
-  <link rel="stylesheet" href="../../src/css/style.css">
-  <link rel="stylesheet" href="../../src/css/artigo.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet"> 
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Structured Data: BreadcrumbList -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://souzabarrosaraujo.adv.br/" },
-      { "@type": "ListItem", "position": 2, "name": "Publicações", "item": "https://souzabarrosaraujo.adv.br/publicacoes/" },
-      { "@type": "ListItem", "position": 3, "name": "Licitações", "item": "https://souzabarrosaraujo.adv.br/publicacoes/" },
-      { "@type": "ListItem", "position": 4, "name": "Inexequibilidade de proposta", "item": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html" }
-    ]
-  }
-  </script>
-
-  <!-- Structured Data: Article -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html"
-    },
-    "headline": "Preço muito baixo na licitação? Presunção absoluta ou relativa de inexequibilidade",
-    "description": "Análise técnica sobre a desclassificação de propostas por preço inexequível na Lei 14.133/2021, com o entendimento consolidado pelo TCU e o caminho para defender a proposta.",
-    "inLanguage": "pt-BR",
-    "image": "https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png",
-    "author": {
-      "@type": "Organization",
-      "name": "Souza Barros Araújo Advogados Associados",
-      "url": "https://souzabarrosaraujo.adv.br/"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Souza Barros Araújo Advogados Associados",
-      "url": "https://souzabarrosaraujo.adv.br/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png"
-      }
-    },
-    "about": [
-      { "@type": "Thing", "name": "Licitações públicas" },
-      { "@type": "Thing", "name": "Lei 14.133/2021" },
-      { "@type": "Thing", "name": "Inexequibilidade de proposta" }
-    ]
-  }
-  </script>
-  <link rel="stylesheet" href="../../src/css/artigo-plus.css">
-  <script src="../../src/js/artigo-plus.js" defer></script>
-  <script src="/src/js/sba-medicao.js" defer></script>
-</head>
-
-<body>
-<header class="apx-header" id="apxHeader">
-  <div class="apx-bar">
-    <a class="apx-logo" href="https://souzabarrosaraujo.adv.br/#home" aria-label="Início — SBA Advogados">
-      <img src="../../src/images/novaslogos/svg/sba-horizontal-dourado.svg" alt="Souza Barros Araújo Advogados Associados" height="38">
-    </a>
-    <button class="apx-burger" id="apxBurger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="apx-menu" id="apxMenu" aria-label="Menu principal">
-      <a href="https://souzabarrosaraujo.adv.br/#home">Início</a>
-      <a href="https://souzabarrosaraujo.adv.br/#about">Sobre</a>
-      <a href="https://souzabarrosaraujo.adv.br/#services">Serviços</a>
-      <a href="https://souzabarrosaraujo.adv.br/#team">Nossa Equipe</a>
-      <a href="https://souzabarrosaraujo.adv.br/#areas">Áreas de Atuação</a>
-      <a href="https://souzabarrosaraujo.adv.br/publicacoes/">Publicações</a>
-      <a class="apx-contact" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado%20da%20SBA."><i class="fab fa-whatsapp"></i> Contato</a>
-    </nav>
-  </div>
-  <div class="apx-progress"><span id="scrollProgress"></span></div>
-</header>
-<nav aria-label="breadcrumb" class="max-w-screen-xl mx-auto px-4 pt-4 text-sm text-gray-500"><ol class="flex flex-wrap items-center gap-2"><li><a href="/" class="hover:text-yellow-600">Início</a></li><li aria-hidden="true">›</li><li><a href="/publicacoes/" class="hover:text-yellow-600">Publicações</a></li><li aria-hidden="true">›</li><li><a href="/publicacoes/" class="hover:text-yellow-600">Licitações</a></li><li aria-hidden="true">›</li><li aria-current="page" class="text-gray-800">Inexequibilidade de proposta</li></ol></nav>
-
-
-<!-- NAVBAR PARA ARTIGOS -->
-<article>
-    <!-- TÍTULO DO ARTIGO -->
-    <header class="text-center">
-      <h1 class="titulo-principal">Preço Muito Baixo na Licitação? Entenda Por Que Você Ainda <span class="destaque-span"> Pode Defender Sua Proposta </span> com Base na Nova Lei de Licitações</h1>
-      <p>Por <strong>Mateus Cerqueira Barros </strong> • Publicado em 13/05/2025</p>
-    </header>
-
-    <!-- ARTIGO -->
-    <section>
-      <div class="resumo">
-        <p> <strong>Resumo:</strong> A nova Lei de Licitações trouxe mudanças significativas, incluindo a presunção de inexequibilidade de propostas com valor inferior a 75% do orçamento estimado. Neste artigo, você entenderá por que essa presunção pode ser considerada relativa e como agir diante da desclassificação da sua proposta.</p>
-      </div>
-
-      <!-- TÓPICO 1 -->
-      <h2> Tópicos abordados</h2>
-      <ul>
-        <li>O que diz a nova Lei de Licitações sobre inexequibilidade</li>
-        <li>O caso emblemático julgado pelo TCU</li>
-        <li>Presunção absoluta ou relativa?</li>
-        <li>Impactos práticos e jurídicos para licitantes</li>
-        <li>Como se defender de uma desclassificação</li>
-      </ul>
-
-
-      <!-- TÓPICO 1 -->
-      <h2>
-        Uma Nova Realidade das Licitações Públicas: 
-        <br>
-        <span class="destaque-span">
-          O Desafio do Preço Inexequível
-        </span>
-      </h2>
-      <p>A Nova Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021) trouxe avanços significativos na tentativa de modernizar e racionalizar o processo licitatório no Brasil. No entanto, algumas de suas inovações têm gerado dúvidas e controvérsias, especialmente quando confrontadas com entendimentos anteriores e com os princípios constitucionais que regem a Administração Pública.</p>
-      <p>É o que se observa em relação ao § 4º do art. 59, que trata da inexequibilidade de propostas em obras e serviços de engenharia. Segundo o dispositivo, "serão consideradas inexequíveis as propostas cujos valores forem inferiores a 75% do valor orçado pela Administração". Mas... essa presunção seria absoluta, impedindo qualquer defesa da empresa licitante? Ou seria relativa, admitindo a possibilidade de demonstração de exequibilidade?</p>
-      
-      <!-- TÓPICO 2 -->
-      <h2>
-        O Caso Prático Analisado pelo 
-      <span class="destaque-span">Tribunal de Contas da União.</span>      </h2>
-      <div class="jurisprudencia">
-        <p><strong>Acórdão nº 2.198/2023:</strong> A Corte de Contas decidiu que a proposta com preço abaixo de 75% do valor orçado era inexequível, sem que a empresa pudesse justificar sua viabilidade.</p>
-      </div>
-      <p>Essa prática, segundo o TCU, estaria amparada no texto literal do § 4º do art. 59 da nova Lei de Licitações e no inciso III do mesmo artigo, que autoriza a desclassificação de propostas com preços inexequíveis. Em interpretação estritamente gramatical, a Corte de Contas entendeu que não caberia à Administração realizar diligência para verificar a viabilidade da proposta, pois o próprio texto legal já consideraria o preço como inexequível — ou seja, uma presunção absoluta.</p>
-     
-      <!-- TÓPICO 3 -->
-      <h2>
-        Presunção de Inexequibilidade:
-        <span class="destaque-span"> Absoluta ou Relativa?</span>
-      </h2>
-      <p>A conclusão do TCU, embora tecnicamente defensável, levanta sérias preocupações práticas e jurídicas. O conceito de inexequibilidade, em sua essência, está diretamente relacionado à capacidade específica da empresa licitante de cumprir com o objeto contratual. Ou seja, o que é inexequível para uma empresa pode ser perfeitamente viável para outra, a depender de sua estrutura de custos, poder de negociação, regime tributário, entre outros fatores estratégicos.</p>
-      <p>Dessa forma, interpretar o § 4º do art. 59 como uma presunção absoluta engessa o processo licitatório e compromete a busca pela proposta mais vantajosa para a Administração Pública, conforme determina o art. 11, inciso I da própria Lei nº 14.133/2021.</p>
-      <p>Além disso, tal interpretação contraria diretamente os princípios da economicidade, do interesse público e da competitividade, consagrados nos arts. 5º e 11 da Lei.</p>
-      
-      <!-- TÓPICO 4 -->
-      <h2>
-        Uma Leitura Jurídica Completa:
-        <span class="destaque-span">Interpretação Sistêmica da Norma.</span>
-      </h2>
-      <p>Ao analisar a norma dentro do sistema jurídico mais amplo — conforme exige a boa hermenêutica — é possível defender que o § 4º do art. 59 estabelece, na verdade, uma presunção relativa de inexequibilidade, sujeita à comprovação em sentido contrário por parte do licitante.</p>
-      <p>Esse entendimento, aliás, estava consolidado durante a vigência da antiga Lei nº 8.666/1993, conforme expressa a Súmula nº 262 do próprio TCU. A simples mudança legislativa, sem alteração significativa na finalidade da norma, não deve ser interpretada como ruptura total de entendimentos jurisprudenciais bem fundamentados.</p>
-      <p>Portanto, embora o texto da nova Lei seja mais direto, ele não pode ser lido isoladamente, sem considerar o objetivo maior do processo licitatório: obter a proposta mais vantajosa sem violar o equilíbrio concorrencial ou a justiça procedimental.</p>
-      
-      <!-- TÓPICO 5 (TÍTULO) -->
-      <h2>
-        Conclusão Estratégica:
-        <span class="destaque-span"> Sua Empresa Pode (e Deve) se Defender</span>
-      </h2>
-      <!-- TEXTO DO TÓPICO 5 -->
-      <div>
-          <p>Diante desse cenário, é perfeitamente legítimo que empresas desclassificadas em razão de preço inferior a 75% do valor orçado pleiteiem o direito de demonstrar a viabilidade da proposta apresentada.</p>
-        
-          <p>Negar essa possibilidade de forma automática não apenas fere os princípios norteadores da Administração Pública, como também compromete a competitividade do certame, favorecendo modelos engessados e desfavoráveis à inovação e eficiência na contratação pública.</p>
-        
-          <p>Defendemos que a correta leitura do § 4º do art. 59 da Lei nº 14.133/2021 deve ser a de que se trata de uma presunção relativa de inexequibilidade — que pode (e deve) ser afastada quando o licitante comprova, de forma idônea e fundamentada, a viabilidade de sua proposta.</p>
-        
-          <!-- BACKGROUND DO TÓPICO 5 -->
-        <div class="destaque-estrategico">
-          <p class="etapas-titulo">
-            ⚙️ Etapas recomendadas para fortalecer sua defesa:
-          </p>
-          <ul>
-            <li>Identifique a base legal da desclassificação;</li>
-            <li>Reúna documentos que comprovem a viabilidade da proposta;</li>
-            <li>Solicite o direito de defesa e diligência junto ao órgão competente;</li>
-            <li>Consulte um escritório especializado em licitações e contratos administrativos.</li>
-          </ul>
-        </div>
-        <p>Em um ambiente jurídico cada vez mais técnico e competitivo, o preparo estratégico e o domínio da legislação vigente são diferenciais que podem determinar o sucesso de uma proposta. Não aceite a desclassificação sem lutar por seus direitos.</p>
-      </div>
-
-      <!-- TÓPICO 6 - DICA PROFISSIONAL -->
-      <div class="dica-profissional">
-        <h4 class="dica-titulo">⚠️ Dica Profissional</h4>
-        <p>Mesmo diante de uma desclassificação automática, busque apoio técnico-jurídico. Muitos processos são revertidos com argumentação sólida e provas técnicas. Atenção: tempo de reação pode ser decisivo para garantir seus direitos.</p>
-      </div>
-    </section>
-
-    <!-- LEIA TAMBÉM -->
-  <section style="margin: 2rem 0; padding: 1rem 1.25rem; border-left: 4px solid #eab308; background: #fef9c3; border-radius: 0 0.5rem 0.5rem 0;">
-    <p style="text-transform:uppercase; letter-spacing:0.12em; font-size:0.75rem; color:#a16207; font-weight:600; margin:0 0 0.5rem;">📖 Leia também</p>
-    <p style="margin:0;"><a href="/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html" style="color:#a16207; text-decoration:underline;"><strong>Como evitar ser desclassificado em licitações</strong></a> — causas mais comuns, checklist de proposta, defesa administrativa e caminhos judiciais sob a Lei 14.133/2021.</p>
-  </section>
-
-    <!-- CTA RELACIONADO AO ASSUNTO DO ARTIGO -->
-  <section class="cta">
-    <h3>Precisa defender sua proposta desclassificada?</h3>
-    <p>
-      O <strong>Souza Barros Araújo Advogados Associados</strong> é referência nacional em direito administrativo e no assessoramento de empresas em processos licitatórios, com sólida atuação em licitações públicas e defesa estratégica de empresas desclassificadas.
-    </p>
-    <div>
-      <a href="https://wa.me/5591986344794?text=Olá,%20Tudo%20Bem?%20Vim%20através%20do%20artigo%20publicado%20no%20site%20do%20escritório.%20Gostaria%20de%20conversar%20com%20o%20Advogado%20Especialista." class="cta-botao">
-        Fale com um Advogado Especialista
-      </a>
-    </div>
-  </section>
-
-    <!-- COMO CITAR ESTE ARTIGO ?-->
-    <section class="como-citar">
-      <h4 class="como-citar h4">Como citar este artigo</h4>
-      <p>
-        BARROS, Mateus Cerqueira. <strong>Preço muito baixo na licitação? Entenda por que você ainda pode defender sua proposta com base na nova Lei de Licitações</strong>. 13 de maio de 2025. Disponível em: 
-        <a href="https://souzabarrosaraujo.adv.br" class="text-indigo-600 underline" target="_blank">https://souzabarrosaraujo.adv.br</a>. Acesso em: dd mmm. aaaa.
-      </p>
-    </section>
-
-    <footer class="mt-16 text-sm text-gray-600 border-t pt-6 text-center">
-      <p>Publicado em: 13 de maio de 2025</p>
-      <p><a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="text-indigo-600 underline">&larr; Voltar para lista de artigos</a></p>
-      <p class="mt-2">&copy; 2025 Souza Barros Araújo Advogados Associados</p>
-    </footer>
-
-  </article>
-
-  <script src="../../src/js/script.js" defer></script>
-  <script src="../../src/js/head.js" defer></script>
-
-</body>
 </html>
 </file>
 
@@ -15220,7 +15390,7 @@ const perguntas = [
               </article>
               <article class="sba-card sba-estimate-card sba-simulator-card"><span class="sba-icon sba-icon--large"><i class="fas fa-calculator" aria-hidden="true"></i></span><p class="sba-kicker">Ferramenta informativa</p><h3>Faça a sua simulação</h3><p>Informe a bolsa bruta e os meses de cada período para obter uma estimativa matemática.</p>
                 <ul class="sba-checklist"><li><i class="fas fa-calendar-days" aria-hidden="true"></i><span>Separe os meses anteriores e posteriores ao decreto</span></li><li><i class="fas fa-coins" aria-hidden="true"></i><span>Considere os valores da bolsa em cada período</span></li><li><i class="fas fa-scale-balanced" aria-hidden="true"></i><span>O cálculo não substitui a análise do direito</span></li></ul>
-                <a href="https://souzabarrosaraujo.adv.br/ferramentas/direitomedico/simulador-auxilio-moradia-residentes.html" class="sba-button--primary inline-flex items-center gap-3 bg-[#C7A248] font-semibold"><i class="fas fa-calculator" aria-hidden="true"></i> Abrir o simulador</a>
+                <a href="https://souzabarrosaraujo.adv.br/ferramentas/direitomedico/simulador-de-auxilio-moradia-do-medico-residente.html" class="sba-button--primary inline-flex items-center gap-3 bg-[#C7A248] font-semibold"><i class="fas fa-calculator" aria-hidden="true"></i> Abrir o simulador</a>
                 <p class="sba-card-note">A estimativa não determina prescrição, elegibilidade, efeitos de requerimentos ou valores já pagos.</p>
               </article>
             </div>
@@ -15669,6 +15839,11 @@ const perguntas = [
   </url>
   <url>
     <loc>https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/assedio-moral-empresas-prevencao-defesa.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souzabarrosaraujo.adv.br/ferramentas/direitomedico/simulador-de-auxilio-moradia-do-medico-residente.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>

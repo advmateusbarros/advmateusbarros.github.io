@@ -2,6 +2,28 @@
  "versao": 1,
  "itens": [
   {
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/assedio-moral-empresas-prevencao-defesa.html",
+   "titulo": "Assédio moral nas empresas: como prevenir condenações e fortalecer a defesa trabalhista",
+   "rotulo": "Prevenção trabalhista empresarial",
+   "area": "trabalhista",
+   "tese": "",
+   "data": "2026-12-15",
+   "imagem": "",
+   "tipo": "artigo",
+   "descricao": "Entenda o ônus da prova em ações de assédio moral, a decisão do TST sobre prova dividida e as medidas de prevenção, apuração e documentação para empresas."
+  },
+  {
+   "url": "https://souzabarrosaraujo.adv.br/ferramentas/direitomedico/simulador-de-auxilio-moradia-do-medico-residente.html",
+   "titulo": "Simulador de auxílio-moradia do médico residente",
+   "rotulo": "Ferramenta · Simulador",
+   "area": "direitomedico",
+   "tese": "auxilio-moradia-residentes",
+   "data": "2026-12-15",
+   "imagem": "",
+   "tipo": "ferramenta",
+   "descricao": "Estime o auxílio-moradia da residência médica mês a mês, com os regimes de 30% e 10%, reajustes da bolsa e abatimentos. Consulte a memória de cálculo."
+  },
+  {
    "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-terceirizacao.html",
    "titulo": "Fim da escala 6x1 nos contratos de terceirização: quem deverá arcar com os novos custos?",
    "rotulo": "Direito do Trabalho para empresas",
@@ -42,7 +64,7 @@
    "tipo": "artigo"
   },
   {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade.html",
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade",
    "titulo": "Erro Médico: Quando Cabe Indenização?",
    "rotulo": "Direito Médico",
    "area": "direitomedico",
@@ -82,7 +104,7 @@
    "tipo": "artigo"
   },
   {
-   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html",
+   "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes",
    "titulo": "Auxílio-moradia retroativo: como calcular",
    "rotulo": "Direito Médico",
    "area": "direitomedico",
