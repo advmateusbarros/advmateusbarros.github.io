@@ -92,6 +92,7 @@ src/
     artigo-plus.css
     artigo.css
     artigopremium.css
+    bibliotecapremium.css
     landingdark.css
     landingpremium.css
     portalpremium.css
@@ -233,6 +234,7 @@ src/
       perfil_nicoly.jpeg
   js/
     artigo-plus.js
+    bibliotecapremium.js
     head.js
     sba-medicao.js
     script.js
@@ -2230,6 +2232,240 @@ article a{transition:color .2s ease}
 }
 </file>
 
+<file path="src/css/artigo.css">
+/* Fonte padrão para corpo do artigo */
+article {
+  font-family: 'Inter', sans-serif; /* Agora usando fonte sans */
+  font-size: 1.125rem;
+  line-height: 1.75;
+  color: #1f2937; /* text-gray-900 */
+  text-align: justify;
+  max-width: 768px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* Título principal */
+article .titulo-principal {
+  font-family: 'Inter', sans-serif; /* Agora usando fonte sans */
+  font-size: 2.5rem;                         /* text-4xl padrão */
+  font-weight: 700;                          /* font-bold */
+  color: #111827; /* text-gray-900 */
+  margin-bottom: 1rem;
+  line-height: 1.25;                         /* leading-tight */
+}
+
+/* Autor e data */
+article header p {
+  font-size: 0.875rem; /* text-sm */
+  color: #4b5563; /* text-gray-600 */
+}
+
+/* Nome do autor */
+article header strong {
+  color: #a16207; /* text-yellow-700 */
+}
+
+/* Subtítulos (Tópicos H2 principais) */
+article h2 {
+  font-family: 'Inter', 'ui-sans-serif', 'system-ui', sans-serif;
+  font-size: 2rem; /* text-3xl */
+  font-weight: 700; /* font-extrabold */
+  color: #111827; /* text-gray-900 */
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+  line-height: 1.3;
+}
+
+/* Sub-subtítulos (ex: h3 no CTA final) */
+article h3 {
+  font-family: 'Inter', 'ui-sans-serif', 'system-ui', sans-serif;
+  font-size: 1.875rem; /* text-3xl */
+  font-weight: 800;
+  color: #92400e; /* text-yellow-800 */
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Parágrafos */
+article p {
+  margin-bottom: 1.25rem;
+  color: #374151; /* text-gray-700 */
+}
+
+/* Listas */
+article ul,
+article ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: #374151;
+}
+
+article ul li {
+  list-style-type: disc;
+  margin-bottom: 0.5rem;
+}
+
+article ol li {
+  list-style-type: decimal;
+  margin-bottom: 0.5rem;
+}
+
+/* Bloco de resumo/destaque com fundo amarelo */
+article .resumo,
+article .bg-yellow-50 {
+  background-color: #fefce8;
+  border-left: 4px solid #f59e0b;
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: #374151;
+  margin-bottom: 2rem;
+}
+
+/* Bloco de jurisprudência */
+article .jurisprudencia,
+article .bg-indigo-50 {
+  background-color: #eef2ff;
+  border-left: 4px solid #818cf8;
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: #1e293b;
+  margin-bottom: 1.5rem;
+}
+
+/* Destaque estratégico (fundo cinza claro) */
+article .destaque-estrategico {
+  background-color: #f7f7f7;
+  border-left: 4px solid #b0b0b0;
+  padding: 1.25rem;
+  border-radius: 0.5rem;
+  margin-bottom: 2rem;
+  color: #333333;
+}
+
+article .etapas-titulo {
+  font-weight: 600;               /* font-semibold */
+  color: #333333;
+  margin-bottom: 1.5rem;
+}
+
+article .destaque-estrategico ul {
+  list-style-type: decimal;
+  margin-left: 1.5rem;
+  color: #374151;                 /* text-gray-800 */
+}
+
+article .destaque-estrategico ul li {
+  margin-bottom: 0.5rem;
+}
+
+/* Dica Profissional */
+article .dica-profissional {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background-color: #fffdf5;
+  border-left: 4px solid #ca8a04;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+
+article .dica-profissional .dica-titulo {
+  font-family: 'Inter', 'ui-sans-serif', 'system-ui', sans-serif;
+  font-size: 1rem;
+  font-weight: 900;
+  color: #92400e;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+  text-align: left;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.08);
+}
+
+
+article .dica-profissional p {
+  color: #374151;              /* text-gray-700 */
+  line-height: 1.75;
+  text-align: justify;
+}
+
+article .cta {
+  background-color: #f3f4f6; /* bg-gray-100 */
+  padding: 2rem;
+  margin: 3rem 0;
+  border: 1px solid #fde68a; /* border-yellow-300 */
+  border-radius: 1rem;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+article .cta h3 {
+  font-family: 'Inter', 'ui-sans-serif', 'system-ui', sans-serif;
+  font-size: 1.875rem;
+  font-weight: 800;
+  color: #92400e;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+article .cta p {
+  font-size: 1.125rem;
+  color: #374151;
+  line-height: 1.75;
+  max-width: 42rem;
+  margin: 0 auto 1.5rem auto;
+}
+/* Botão do CTA */
+article .cta-botao {
+  display: inline-block;
+  background-color: #ca8a04;
+  color: #ffffff;
+  font-size: 1.125rem;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  text-align: center;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  text-decoration: none; /* remove o sublinhado */
+}
+
+article .cta-botao:hover {
+  background-color: #a16207;
+}
+
+/* Link padrão */
+article a {
+  color: #4f46e5;
+  text-decoration: underline;
+}
+
+/* Como citar */
+article .como-citar {
+  font-size: 0.875rem;
+  color: #4b5563;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 1.5rem;
+  margin-top: 3rem;
+}
+
+article .como-citar h4 {
+  color: #1f2937;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+article h2 span.destaque-span,
+article h3 span.destaque-span,
+article h1 span.destaque-span 
+{
+  color: #ca8a04;                    /* equivale a text-yellow-700 */
+  font-weight: 800;                 /* equivale a font-bold */
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.08); /* equivale a drop-shadow-sm */
+}
+</file>
+
 <file path="src/css/artigopremium.css">
 /* SBA Artigo Premium 1.0 — standalone, semantic article renderer contract.
    Scope: body.sba-article-page. No dependencies on utility CSS or icon libraries.
@@ -2688,6 +2924,165 @@ FAVICON — trecho para o <head>
 
     onScroll();
   });
+})();
+</file>
+
+<file path="src/js/bibliotecapremium.js">
+/* SBA Biblioteca Premium — progressive enhancement, no API credentials.
+ * HTML is the crawlable source; indice.json v1 supplements cards that are missing.
+ * The CMS still writes its original regions, sections, and CollectionPage on publish.
+ */
+(() => {
+  'use strict';
+  const $ = (s, root = document) => root.querySelector(s);
+  const $$ = (s, root = document) => [...root.querySelectorAll(s)];
+  const main = $('#acervo');
+  if (!main || !document.body.classList.contains('sba-biblioteca-page')) return;
+  const HOST = 'https://souzabarrosaraujo.adv.br';
+  const labels = {direitomedico:'Direito Médico', trabalhista:'Direito do Trabalho', tributario:'Direito Tributário', criminal:'Direito Criminal', licitacoes:'Licitações e Contratos Administrativos', empresarial:'Direito Empresarial', previdenciario:'Direito Previdenciário'};
+  const ids = {direitomedico:'direito-medico', trabalhista:'direito-do-trabalho', tributario:'direito-tributario', criminal:'direito-criminal', licitacoes:'licitacoes', empresarial:'direito-empresarial', previdenciario:'direito-previdenciario'};
+  const knownIds = Object.fromEntries(Object.entries(ids).map(([a,id])=>[id,a]));
+  const state = {q:'',area:'',type:'',sort:'recent',saved:false};
+  const records = new Map(), sections = new Map(), areaNames = new Map();
+  const iconMark = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
+  const normalize = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+  const text = el => el ? el.textContent.replace(/\s+/g,' ').trim() : '';
+  const make = (tag, cls, value) => { const e = document.createElement(tag); if(cls)e.className=cls;if(value!==undefined)e.textContent=value;return e; };
+  const dateOK = d => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d) && Number.isFinite(Date.parse(d));
+  const prettyDate = d => dateOK(d) ? d.split('-').reverse().join('/') : '';
+  const local = u => { try {const x=new URL(u,HOST);return x.protocol==='https:' && x.origin===HOST && !x.username && !x.password ? x : null;}catch{return null;} };
+  // Avoid false duplicates for .html / extensionless paths, but keep distinct paths and case.
+  const keyOf = u => {const x=local(u);return x ? x.pathname.replace(/\/index\.html$/i,'/').replace(/\.html$/i,'').replace(/\/+$/,'') : '';};
+  const contentURL = u => {const x=local(u); return x && /^\/(?:publicacoes|ferramentas)\/[^/]+\/.+/i.test(x.pathname) && !/\/$/.test(x.pathname) ? x.href : '';};
+  const imgURL = u => {const x=local(u);return x && /^\/(?:publicacoes\/imagens|src\/images)\//.test(x.pathname) ? x.href : '';};
+  const pathArea = u => {const x=local(u);return x?.pathname.match(/^\/(?:publicacoes|ferramentas)\/([^/]+)\//)?.[1] || '';};
+  const guessKind = (u, label, c) => c?.dataset.bpKind==='guia'?'guia':(/^\/ferramentas\//.test(local(u)?.pathname || '') || /^ferramenta\b/i.test(label))?'ferramenta':'artigo';
+  let saved = new Set();
+  try {const v=JSON.parse(localStorage.getItem('sba-biblioteca-salvos-v1') || '[]');if(Array.isArray(v))saved=new Set(v.filter(x=>typeof x==='string'));}catch{}
+  function store(){try{localStorage.setItem('sba-biblioteca-salvos-v1',JSON.stringify([...saved]));}catch{}}
+  const mq = matchMedia('(prefers-reduced-motion: reduce)');
+  const motion = (()=>{
+    let enter, leave;
+    const observed=new Set();
+    if('IntersectionObserver' in window){
+      enter=new IntersectionObserver(entries=>{if(mq.matches)return;for(const e of entries)if(e.isIntersecting && !e.target.hidden)e.target.classList.add('bp-in-view');},{threshold:.03,rootMargin:'0px 0px -8px 0px'});
+      leave=new IntersectionObserver(entries=>{for(const e of entries)if(!e.isIntersecting)e.target.classList.remove('bp-in-view');},{threshold:0,rootMargin:'55px 0px 55px 0px'});
+    }
+    function add(el){if(!el||observed.has(el)||!enter)return;observed.add(el);enter.observe(el);leave.observe(el);}
+    function reset(el){el.classList.remove('bp-in-view');if(enter&&observed.has(el)){enter.unobserve(el);leave.unobserve(el);enter.observe(el);leave.observe(el);}}
+    function mode(){document.body.classList.toggle('bp-motion-on',!!enter&&!mq.matches);if(mq.matches)observed.forEach(e=>e.classList.remove('bp-in-view'));else observed.forEach(reset);}
+    mode();mq.addEventListener?.('change',mode);
+    return {add,reset};
+  })();
+  const explorer=$('#bp-explorer'), query=$('#bp-search'), areaSel=$('#bp-area'), typeSel=$('#bp-type'), sortSel=$('#bp-sort'), savedBtn=$('#bp-saved');
+  const result=$('#bp-result'), empty=$('#bp-empty'), resetBtn=$('#bp-reset');
+  function registerSection(sec, area){
+    const grid=Array.from(sec.children).find(x=>x.matches('div.grid'));if(!grid)return null;
+    if(sections.has(sec))return sections.get(sec);
+    const head=Array.from(sec.children).find(x=>x!==grid&&x.querySelector('h2'));
+    const name=text($('h2',sec))||'Outros conteúdos';
+    const s={el:sec,grid,head,name,area,items:[],limit:6};sections.set(sec,s);
+    if(area && !areaNames.has(area))areaNames.set(area,labels[area]||name);
+    if(head){head.classList.add('bp-section-head');s.count=make('span','bp-section-count');head.append(s.count);motion.add(head);}
+    const more=make('div','bp-more');const b=make('button','', 'Ver mais conteúdos');b.type='button';more.append(b);more.hidden=true;sec.append(more);s.more=more;s.moreButton=b;
+    b.addEventListener('click',()=>{const prev=s.items.filter(r=>!r.el.hidden).length;s.limit+=6;render(false);const next=s.items.filter(match).sort(order)[prev];if(next){next.link.focus({preventScroll:true});next.el.scrollIntoView({block:'nearest',behavior:mq.matches?'instant':'smooth'});}});
+    return s;
+  }
+  function ensureSection(area){
+    const existing=[...sections.values()].find(s=>s.area===area&&!s.el.hasAttribute('data-bp-guides'));
+    if(existing)return existing;
+    const id=ids[area]||('acervo-'+(area.replace(/[^a-z0-9-]/gi,'-')||'outros'));
+    const sec=make('section');sec.id=document.getElementById(id)?id+'-publicacoes':id;sec.setAttribute('aria-labelledby','h2-'+sec.id);
+    const head=make('div');const h=make('h2','',labels[area]||areaNames.get(area)||area.replace(/[-_]/g,' ')||'Outros conteúdos');h.id='h2-'+sec.id;head.append(h);sec.append(head,make('div','grid md:grid-cols-2 gap-6'));main.insertBefore(sec,$('#guias-juridicos')||$('#atuacao'));
+    return registerSection(sec,area);
+  }
+  let ordinal=0;
+  function decorate(r){
+    const a=r.link,c=r.el;
+    if(!r.meta){r.meta=make('div','bp-card-meta');const h=$('h3',a);a.insertBefore(r.meta,h||null);}
+    r.meta.replaceChildren(make('span','',r.kind==='guia'?'Guia temático':r.kind==='ferramenta'?'Ferramenta interativa':'Artigo jurídico'));
+    if(r.date)r.meta.append(make('span','','· '+prettyDate(r.date)));
+    if(!r.book){const f=make('div','bp-card-footer');const b=make('button','bp-bookmark');b.type='button';b.innerHTML=iconMark;const label=make('span','','Salvar');b.append(label);f.append(b);c.append(f);r.book=b;r.bookLabel=label;
+      b.addEventListener('click',()=>{if(saved.has(r.key))saved.delete(r.key);else saved.add(r.key);store();render(false);if(r.el.hidden)savedBtn.focus({preventScroll:true});});}
+    if(r.kind==='ferramenta'){const sp=$$('a > span',c).at(-1);if(sp)sp.textContent='Usar a ferramenta →';}
+    r.search=normalize([r.title,r.label,r.description,r.theme,areaNames.get(r.area),r.area,r.kind].join(' '));
+    syncBookmark(r);motion.add(c);
+  }
+  function syncBookmark(r){const on=saved.has(r.key);r.book.setAttribute('aria-pressed',String(on));r.book.setAttribute('aria-label',(on?'Remover dos salvos: ':'Salvar: ')+r.title);r.bookLabel.textContent=on?'Salvo':'Salvar';}
+  function registerCard(c,s){
+    const a=$('a[href]',c), h=a&&$('h3',a);if(!a||!h)return;
+    const href=a.getAttribute('href'), key=keyOf(href);if(!key)return;
+    if(records.has(key)){c.hidden=true;return;}
+    const label=text($('span',a)), guide=s.el.hasAttribute('data-bp-guides');const area=guide?'direitomedico':pathArea(href)||s.area||'outros';
+    if(!areaNames.has(area))areaNames.set(area,labels[area]||s.name);
+    const r={key,el:c,link:a,section:s,title:text(h),label,description:text($('p',a)),theme:'',date:dateOK(c.dataset.bpDate)?c.dataset.bpDate:'',kind:guide?'guia':guessKind(href,label,c),area,ordinal:ordinal++,static:true};
+    s.items.push(r);records.set(key,r);decorate(r);
+  }
+  for(const sec of Array.from(main.children).filter(e=>e.matches('section[id]'))){
+    const g=Array.from(sec.children).find(e=>e.matches('div.grid'));if(!g)continue;
+    const first=$('article a[href]',g), area=sec.hasAttribute('data-bp-guides')?'direitomedico':knownIds[sec.id]||pathArea(first?.getAttribute('href'))||sec.id;
+    const s=registerSection(sec,area);for(const c of Array.from(g.children).filter(e=>e.matches('article')))registerCard(c,s);
+  }
+  function addFromIndex(item){
+    if(!item||typeof item!=='object'||typeof item.url!=='string'||typeof item.titulo!=='string'||!item.titulo.trim())return;
+    const href=contentURL(item.url), key=keyOf(href);if(!href||!key)return;
+    const area=typeof item.area==='string'&&/^[a-z0-9_-]{1,70}$/i.test(item.area)?item.area:pathArea(href)||'outros';
+    const title=item.titulo.trim(), label=typeof item.rotulo==='string'?item.rotulo:'Publicação jurídica', date=dateOK(item.data)?item.data:'', theme=typeof item.tese==='string'?item.tese.replace(/-/g,' '):'';
+    const kind=item.tipo==='ferramenta'||/^\/ferramentas\//.test(local(href)?.pathname||'')?'ferramenta':'artigo';
+    const old=records.get(key);
+    if(old){old.date=date||old.date;old.theme=theme;old.kind=kind;
+      // HTML from a CMS publication is authoritative; index titles enrich older manual cards.
+      if(!old.el.hasAttribute('data-sba-cms')){old.title=title;$('h3',old.link).textContent=title;old.link.href=href;}
+      if(!old.description&&typeof item.descricao==='string'){old.description=item.descricao;old.link.insertBefore(make('p','',old.description),old.link.lastElementChild);}
+      decorate(old);return;}
+    if(!areaNames.has(area))areaNames.set(area,labels[area]||area.replace(/[-_]/g,' '));
+    const s=ensureSection(area);const c=make('article','group h-full');c.dataset.bpSource='indice';const a=make('a');a.href=href;
+    const img=imgURL(item.imagem);if(img){const im=make('img');im.src=img;im.alt='';im.loading='lazy';im.decoding='async';im.addEventListener('error',()=>im.remove(),{once:true});a.append(im);}
+    const description=typeof item.descricao==='string'?item.descricao.trim():'';
+    a.append(make('span','',label),make('h3','',title));if(description)a.append(make('p','',description));a.append(make('span','',kind==='ferramenta'?'Usar a ferramenta →':'Ler o artigo →'));c.append(a);s.grid.append(c);
+    const r={key,el:c,link:a,section:s,title,label,description,theme,date,kind,area,ordinal:ordinal++,static:false};s.items.push(r);records.set(key,r);decorate(r);
+  }
+  function populateAreas(){const prev=state.area;areaSel.replaceChildren(new Option('Todas as áreas',''));[...areaNames].sort((a,b)=>a[1].localeCompare(b[1],'pt-BR')).forEach(([k,v])=>areaSel.add(new Option(v,k)));if([...areaSel.options].some(o=>o.value===prev))areaSel.value=prev;else state.area='';}
+  function metrics(){const all=[...records.values()];const count=k=>all.filter(r=>r.kind===k).length;for(const [k,v] of Object.entries({articles:count('artigo'),tools:count('ferramenta'),areas:new Set(all.filter(r=>r.kind!=='guia').map(r=>r.area)).size})){const el=$(`[data-bp-stat="${k}"]`);if(el)el.textContent=v;}
+    $$('[data-bp-area-shortcut]').forEach(a=>{const area=knownIds[a.dataset.bpAreaShortcut]||a.dataset.bpAreaShortcut;const count=all.filter(r=>r.area===area&&r.kind!=='guia').length;const el=$('[data-bp-count]',a);if(el){el.textContent=count?`${count}`:'';el.hidden=!count;}const s=[...sections.values()].find(s=>s.area===area&&!s.el.hasAttribute('data-bp-guides'));if(s&&count)a.href='#'+s.el.id;});}
+  const collator=new Intl.Collator('pt-BR',{sensitivity:'base'});
+  function match(r){return (!state.area||r.area===state.area)&&(!state.type||r.kind===state.type)&&(!state.saved||saved.has(r.key))&&normalize(state.q).split(/\s+/).filter(Boolean).every(t=>r.search.includes(t));}
+  function order(a,b){if(state.sort==='alpha')return collator.compare(a.title,b.title)||a.ordinal-b.ordinal;if(state.sort==='recent')return b.date.localeCompare(a.date)||a.ordinal-b.ordinal;return a.ordinal-b.ordinal;}
+  function render(resetLimits=true){
+    let total=0,shown=0;
+    for(const s of sections.values()){
+      if(resetLimits)s.limit=6;
+      const matching=s.items.filter(match).sort(order);total+=matching.length;
+      const visible=new Set(matching.slice(0,s.limit));shown+=visible.size;
+      // Reorder the actual static nodes (no duplicated links or inaccessible cloned cards).
+      const ordered=[...matching,...s.items.filter(r=>!visible.has(r)&&!matching.includes(r))];
+      const current=Array.from(s.grid.children).filter(e=>e.matches('article')&&records.has(keyOf($('a',e)?.getAttribute('href'))));
+      if(ordered.some((r,i)=>r.el!==current[i])){const frag=document.createDocumentFragment();ordered.forEach(r=>frag.append(r.el));s.grid.append(frag);}
+      s.el.hidden=matching.length===0;
+      s.items.forEach(r=>{const hidden=!visible.has(r);if(r.el.hidden!==hidden){r.el.hidden=hidden;motion.reset(r.el);}syncBookmark(r);});
+      if(s.count)s.count.textContent=`${matching.length} ${matching.length===1?'conteúdo':'conteúdos'}`;
+      s.more.hidden=matching.length<=s.limit;s.moreButton.textContent=`Ver mais ${Math.min(6,matching.length-s.limit)} ${matching.length-s.limit===1?'conteúdo':'conteúdos'} (${matching.length-s.limit} restantes)`;
+    }
+    result.textContent=`${total} ${total===1?'conteúdo encontrado':'conteúdos encontrados'}${shown<total?' · '+shown+' exibidos':''}`;
+    empty.hidden=total!==0;$('#bp-saved-count').textContent=[...records.values()].filter(r=>saved.has(r.key)).length;
+    savedBtn.setAttribute('aria-pressed',String(state.saved));
+    $$('[data-bp-area-shortcut]').forEach(a=>{const k=knownIds[a.dataset.bpAreaShortcut]||a.dataset.bpAreaShortcut;a.toggleAttribute('data-bp-selected',state.area===k);if(state.area===k)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
+  }
+  function clear(){Object.assign(state,{q:'',area:'',type:'',sort:'recent',saved:false});query.value='';areaSel.value='';typeSel.value='';sortSel.value='recent';render();}
+  populateAreas();metrics();render();explorer.hidden=false;
+  query.addEventListener('input',()=>{state.q=query.value;render();});$('#bp-search-form').addEventListener('submit',e=>{e.preventDefault();state.q=query.value;render();});
+  areaSel.addEventListener('change',()=>{state.area=areaSel.value;render();});typeSel.addEventListener('change',()=>{state.type=typeSel.value;render();});sortSel.addEventListener('change',()=>{state.sort=sortSel.value;render();});
+  savedBtn.addEventListener('click',()=>{state.saved=!state.saved;render();});resetBtn.addEventListener('click',clear);$('#bp-empty-reset').addEventListener('click',()=>{clear();query.focus();});
+  $$('[data-bp-area-shortcut]').forEach(a=>a.addEventListener('click',e=>{const k=knownIds[a.dataset.bpAreaShortcut]||a.dataset.bpAreaShortcut;if(![...records.values()].some(r=>r.area===k))return;e.preventDefault();clear();state.area=k;areaSel.value=k;render();main.scrollIntoView({behavior:mq.matches?'instant':'smooth'});}));
+  // Direct anchors used by articles remain visible even after filters.
+  document.addEventListener('click',e=>{const a=e.target.closest?.('a[href^="#"]');if(!a||e.defaultPrevented||a.hasAttribute('data-bp-area-shortcut'))return;const target=document.getElementById(a.hash.slice(1));if(target?.hidden)clear();});
+  window.addEventListener('hashchange',()=>{const target=document.getElementById(location.hash.slice(1));if(target?.hidden){clear();target.scrollIntoView({block:'start'});}});
+  const menu=$('.bp-menu');menu?.addEventListener('click',e=>{if(e.target.closest('a'))menu.open=false;});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu?.open){menu.open=false;$('summary',menu).focus();}});document.addEventListener('click',e=>{if(menu?.open&&!menu.contains(e.target))menu.open=false;});
+  $$('.bp-heading,.bp-area-tile,.bp-portal-card,.bp-contact').forEach(motion.add);
+  const top=$('#bp-top');let frame=0;function scroll(){frame=0;const max=document.documentElement.scrollHeight-window.innerHeight;document.body.style.setProperty('--bp-progress',String(max>0?Math.min(1,Math.max(0,window.scrollY/max)):0));top.hidden=window.scrollY<550;}
+  function queue(){if(!frame)frame=requestAnimationFrame(scroll);}window.addEventListener('scroll',queue,{passive:true});window.addEventListener('resize',queue);top.addEventListener('click',()=>window.scrollTo({top:0,behavior:mq.matches?'instant':'smooth'}));scroll();
+  // The v1 index is already generated by the existing CMS. Do not overwrite it manually.
+  (async()=>{let timer;try{const ctrl=new AbortController();timer=setTimeout(()=>ctrl.abort(),6000);const r=await fetch('/publicacoes/indice.json',{cache:'no-cache',credentials:'same-origin',signal:ctrl.signal});if(!r.ok)throw Error('index HTTP');const d=await r.json();if(d.versao!==1||!Array.isArray(d.itens))throw Error('index format');d.itens.forEach(addFromIndex);populateAreas();metrics();render(false);queue();}catch{$('#bp-index-note').hidden=false;}finally{clearTimeout(timer);document.body.dataset.bpIndex='ready';}})();
 })();
 </file>
 
@@ -3743,6 +4138,23 @@ Sitemap: https://souzabarrosaraujo.adv.br/sitemap.xml
 
 <script src="../../src/js/script.js" defer></script>
 <script src="../../src/js/head.js" defer></script>
+</body>
+</html>
+</file>
+
+<file path="publicacoes/licitacoes/direitomedico/responsabilidade.html">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erro Médico: Quando Cabe Indenização? | SBA Advogados</title>
+  <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade">
+  <meta http-equiv="refresh" content="0; url=https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade">
+  <script>location.replace("https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade");</script>
+</head>
+<body>
+  <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade">Clique aqui para continuar</a>.</p>
 </body>
 </html>
 </file>
@@ -4903,238 +5315,82 @@ Nesse contexto, a assessoria jurídica trabalhista preventiva desempenha importa
 }
 </file>
 
-<file path="src/css/artigo.css">
-/* Fonte padrão para corpo do artigo */
-article {
-  font-family: 'Inter', sans-serif; /* Agora usando fonte sans */
-  font-size: 1.125rem;
-  line-height: 1.75;
-  color: #1f2937; /* text-gray-900 */
-  text-align: justify;
-  max-width: 768px;
-  margin: 0 auto;
-  padding: 2rem 0;
-}
+<file path="src/css/bibliotecapremium.css">
+/* SBA Biblioteca Premium 1.1 — styles only; publicacoes/index.html CMS contract intact.
+   Legacy card classes are selectors, not Tailwind dependencies. */
+.sba-biblioteca-page{--bp-black:#101010;--bp-dark:#1c1b19;--bp-gold:#c49b57;--bp-champagne:#efdaaf;--bp-accent:#795724;--bp-ink:#25231f;--bp-muted:#625e56;--bp-paper:#f7f4ed;--bp-white:#fffdfa;--bp-line:#ded4c3;--bp-serif:'Playfair Display',Georgia,serif;--bp-sans:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;--bp-ease:cubic-bezier(.22,1,.36,1);--bp-header:80px;--bp-width:1280px;--bp-gutter:clamp(18px,4.6vw,64px);--bp-radius:18px;--bp-motion:820ms;--bp-rise:32px;--bp-lateral:24px;--bp-stagger:65ms;--bp-shadow:0 16px 42px -32px #3e291d80;margin:0;background:var(--bp-paper);color:var(--bp-ink);font:400 16px/1.65 var(--bp-sans);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+.sba-biblioteca-page *, .sba-biblioteca-page *::before,.sba-biblioteca-page *::after{box-sizing:border-box}
+.sba-biblioteca-page [hidden]{display:none!important}.sba-biblioteca-page img{display:block;max-width:100%;height:auto}.sba-biblioteca-page svg{width:22px;height:22px;flex:none;vertical-align:middle}.sba-biblioteca-page a{color:inherit;text-decoration:none}.sba-biblioteca-page button,.sba-biblioteca-page input,.sba-biblioteca-page select{font:inherit}.sba-biblioteca-page button{cursor:pointer}.sba-biblioteca-page :focus-visible{outline:3px solid #a4742b;outline-offset:5px}.sba-biblioteca-page :is(h1,h2,h3,p){margin:0}.sba-biblioteca-page h1,.sba-biblioteca-page h2{font-family:var(--bp-serif);font-weight:600;line-height:1.13;letter-spacing:-.045em}.sba-biblioteca-page :is(section[id],main[id]){scroll-margin-top:calc(var(--bp-header) + 26px)}
+.bp-shell{width:min(var(--bp-width),100%);margin-inline:auto;padding-inline:var(--bp-gutter)}.bp-skip{position:fixed;z-index:100;left:16px;top:12px;padding:12px 18px;background:var(--bp-champagne);color:#17120c!important;border-radius:8px;transform:translateY(-180%)}.bp-skip:focus{transform:none}.bp-header{position:sticky;top:0;z-index:30;background:#101010f5;color:#f7f4ed;border-bottom:1px solid #c49b5740;backdrop-filter:blur(16px)}.bp-header-inner{display:flex;align-items:center;justify-content:space-between;min-height:var(--bp-header);gap:24px}.bp-logo{display:block;flex:none;width:clamp(150px,17vw,225px)}.bp-logo img{width:100%;height:auto;max-height:54px;object-fit:contain}.bp-desktop-nav{display:flex;align-items:center;gap:clamp(14px,2vw,30px);font-size:13px;font-weight:600}.bp-desktop-nav a{position:relative;padding-block:12px;white-space:nowrap;transition:color .25s}.bp-desktop-nav a:after{content:'';position:absolute;bottom:5px;left:0;width:0;height:2px;background:var(--bp-gold);transition:width .45s var(--bp-ease)}.bp-desktop-nav a:hover,.bp-desktop-nav a[aria-current]{color:var(--bp-champagne)}.bp-desktop-nav a:hover:after,.bp-desktop-nav a[aria-current]:after{width:100%}.bp-progress{height:3px;position:absolute;inset:auto 0 0;background:#c49b571a}.bp-progress span{display:block;width:100%;height:100%;transform:scaleX(var(--bp-progress,0));transform-origin:left;background:linear-gradient(90deg,#a57839,#f5dfae,#b18a48);box-shadow:0 0 10px #e5b76588}.bp-menu{display:none;position:relative}.bp-menu summary{list-style:none;display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;border:1px solid #c49b5766;border-radius:10px;padding:8px 12px;font-size:13px}.bp-menu summary::-webkit-details-marker{display:none}.bp-menu nav{position:absolute;right:0;top:calc(100% + 12px);min-width:210px;width:min(310px,calc(100vw - 36px));background:#20201e;border:1px solid #c49b5766;border-radius:14px;padding:9px;box-shadow:0 20px 40px #0006}.bp-menu nav a{display:block;padding:12px;border-radius:6px}.bp-menu nav a:hover{background:#c49b5720;color:var(--bp-champagne)}
+.bp-button{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;justify-content:center;align-items:center;gap:10px;min-height:48px;padding:12px 21px;border:1px solid transparent;border-radius:9px;font-size:13px!important;font-weight:700!important;line-height:1.35;text-align:center;transition:transform .4s var(--bp-ease),box-shadow .4s,border-color .3s,color .3s}.bp-button svg{width:18px;height:18px;transition:transform .4s var(--bp-ease)}.bp-button-gold{color:#24190d!important;background:linear-gradient(115deg,#c29a56,#f2dfb5 53%,#c8a366);border-color:#e4c48d;box-shadow:0 8px 23px -13px #c49b57}.bp-button-gold:before{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(110deg,transparent 20%,#fff9 48%,transparent 76%);transform:translateX(-130%);transition:transform .8s var(--bp-ease)}.bp-button-outline{border-color:#c49b5770;color:var(--bp-champagne)!important;background:#ffffff06}.bp-button-dark{background:#24211d;color:#fffdfa!important}.bp-button:hover{transform:translateY(-3px);box-shadow:0 12px 24px -15px #a87937a0}.bp-button:hover svg{transform:translateX(4px)}.bp-button-gold:hover:before{transform:translateX(130%)}.bp-button:active{transform:scale(.97)}
+.bp-hero{position:relative;overflow:clip;background:radial-gradient(ellipse at 85% 30%,#46351e 0,transparent 46%),linear-gradient(125deg,#101010,#1d1b17);color:#f7f4ed;border-bottom:1px solid #bc9758}.bp-hero:before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.12;background-image:linear-gradient(#c49b5730 1px,transparent 1px),linear-gradient(90deg,#c49b5730 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(90deg,transparent,#000)}.bp-hero>.bp-shell{position:relative}.bp-breadcrumb{display:flex;align-items:center;gap:10px;padding-top:24px;font-size:12px;color:#bfb6a8}.bp-breadcrumb a{transition:color .2s}.bp-breadcrumb a:hover{color:var(--bp-champagne)}.bp-breadcrumb [aria-current]{color:#efe0c5}.bp-hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:clamp(25px,5vw,74px);padding-block:clamp(50px,6.8vw,92px) clamp(45px,5vw,70px)}.bp-kicker{display:flex;align-items:center;gap:9px;color:var(--bp-accent);font-size:11px!important;font-weight:750;letter-spacing:.15em;line-height:1.45;text-transform:uppercase}.bp-kicker>span{display:block;flex:none;width:25px;height:2px;background:currentColor}.bp-hero .bp-kicker,.bp-contact .bp-kicker{color:var(--bp-champagne)}.bp-hero h1{font-size:clamp(50px,7.2vw,100px);margin-top:22px;line-height:.99;letter-spacing:-.065em;transform-origin:left;transition:transform .5s var(--bp-ease)}.bp-hero h1 em,.bp-heading h2 em{font-style:normal;color:var(--bp-champagne)}.bp-hero h1:hover{transform:scale(1.025)}.bp-hero-lead{font-family:var(--bp-serif);font-size:clamp(21px,2.4vw,31px);color:var(--bp-champagne);margin-top:28px!important}.bp-hero-desc{font-size:clamp(15px,1.35vw,18px);line-height:1.8;color:#d0c8b9;max-width:610px;margin-top:12px!important}.bp-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:27px}.bp-hero-art{position:relative;display:grid;place-items:center;min-height:360px;isolation:isolate}.bp-orbit{position:absolute;width:min(98%,390px);aspect-ratio:1;border-radius:50%;border:1px solid #c49b5738;pointer-events:none;transform:rotateX(16deg) rotateZ(-20deg)}.bp-orbit-one{box-shadow:0 0 60px -40px #ddb970}.bp-orbit-two{width:min(83%,320px);border-style:dashed;animation:bp-orbit 38s linear infinite}.bp-orbit-three{width:min(69%,260px);border-color:#c49b5744}.bp-volume{position:relative;width:clamp(166px,19vw,244px);aspect-ratio:.76;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;padding:23px 16px;background:linear-gradient(130deg,#34302a,#161512 45%,#28231b);border:1px solid #c49b579c;border-radius:4px 13px 13px 4px;box-shadow:-8px 5px 0 #080808,9px 8px 0 #b79b6f33,18px 17px 0 #b79b6f13,0 35px 55px #0009;transform:perspective(700px) rotateY(-12deg) rotateZ(-7deg);transition:transform .8s var(--bp-ease);color:#efdaaf}.bp-volume:before{content:'';position:absolute;inset:10px 11px 10px 13px;border:1px solid #c49b574d;border-radius:2px 8px 8px 2px;pointer-events:none}.bp-volume:after{content:'';position:absolute;inset:0 0 0 5px;border-left:1px solid #c49b5755;pointer-events:none}.bp-volume:hover{transform:perspective(700px) rotateY(0) rotateZ(0) translateY(-9px)}.bp-volume>span,.bp-volume small{font-size:9px;text-align:center;letter-spacing:.18em;line-height:1.5}.bp-volume>div{width:61px;height:61px;display:grid;place-items:center;border:1px solid #c49b5777;border-radius:50%;background:#c49b570c}.bp-volume>div svg{width:34px;height:34px}.bp-volume>strong{font:600 45px/.95 var(--bp-serif);letter-spacing:.1em}.bp-volume>i{width:38px;height:2px;background:#c49b57}.bp-art-caption{position:absolute;bottom:-4px;left:0;right:0;text-align:center;font-size:9px;letter-spacing:.18em;color:#bdab8d}.bp-hero-metrics{display:grid;grid-template-columns:repeat(3,1fr) 1.45fr;border-top:1px solid #c49b574a;padding-block:22px;gap:0}.bp-hero-metrics>div{display:flex;flex-direction:column;justify-content:center;gap:3px;padding:10px 24px;border-right:1px solid #c49b5733;min-width:0}.bp-hero-metrics>div:first-child{padding-left:0}.bp-hero-metrics>div:last-child{border-right:0;padding-right:0}.bp-hero-metrics strong{font:600 clamp(29px,3.7vw,44px)/1 var(--bp-serif);color:var(--bp-champagne);font-variant-numeric:tabular-nums}.bp-hero-metrics span{font-size:12px;color:#e8e0d3}.bp-metric-note span{font-family:var(--bp-serif);font-size:18px;font-weight:600;color:var(--bp-champagne)}.bp-metric-note small{color:#bfb6a6;font-size:11px;line-height:1.6}
+.bp-explore{padding-block:clamp(50px,6vw,82px);background:#eee8dc;border-bottom:1px solid #ded2bf}.bp-heading{max-width:810px;margin-bottom:28px}.bp-heading h2{font-size:clamp(32px,4.25vw,57px);margin:13px 0 13px;transform-origin:left;transition:transform .5s var(--bp-ease)}.bp-heading h2 em{color:var(--bp-accent)}.bp-heading h2:after{content:'';display:block;width:66px;height:3px;background:linear-gradient(90deg,var(--bp-gold),transparent);margin-top:17px;transition:width .6s var(--bp-ease)}.bp-heading:hover h2:after{width:min(210px,90%)}.bp-heading>p:not(.bp-kicker){color:var(--bp-muted);font-size:15px;line-height:1.75}/* Área editorial — mesmo vocabulário metálico da Landing Premium. */
+.bp-area-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.bp-area-tile{--bp-tile-edge:#9f7945;position:relative;isolation:isolate;display:grid;grid-template-columns:54px minmax(0,1fr) auto;grid-template-rows:auto 1fr;align-items:center;gap:13px 15px;min-height:168px;padding:23px 20px 21px;min-width:0;overflow:hidden;background:radial-gradient(ellipse at 0 0,#57402365,transparent 70%),linear-gradient(145deg,#292723,#171716 64%,#23211d);color:#fffaf0!important;border:1px solid var(--bp-tile-edge);border-radius:17px;box-shadow:0 12px 26px -15px #120e09,0 1px 0 #e0c28a25 inset;transition:transform .48s var(--bp-ease),border-color .35s,box-shadow .48s,background .4s}
+.bp-area-tile:before{content:'';position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 24%,#f8d89825 45%,#fff5d50e 52%,transparent 70%);transform:translateX(-130%);transition:transform .9s var(--bp-ease)}
+.bp-area-tile:after{content:'';position:absolute;pointer-events:none;bottom:0;left:18px;right:18px;height:3px;background:linear-gradient(90deg,transparent,#9d7336,#f7e1a9,#c49b57,transparent);transform:scaleX(.40);transition:transform .55s var(--bp-ease),filter .4s}
+.bp-area-tile:hover,.bp-area-tile:focus-visible{transform:translateY(-8px);border-color:#e0bf82;box-shadow:0 23px 32px -19px #000d,0 0 0 1px #e9c88950,0 0 26px #c49b5725}
+.bp-area-tile:hover:before,.bp-area-tile:focus-visible:before{transform:translateX(130%)}
+.bp-area-tile:hover:after,.bp-area-tile:focus-visible:after,.bp-area-tile[aria-current=true]:after{transform:scaleX(1);filter:drop-shadow(0 0 5px #ead3a3)}
+.bp-area-icon{display:grid;place-items:center;grid-column:1;grid-row:1;align-self:center;width:54px;height:54px;border:1px solid #f4d89c;background:linear-gradient(145deg,#f2deac 0,#c99c58 48%,#ecd3a0 100%);color:#302212;border-radius:13px;box-shadow:0 6px 18px #0006,inset 0 1px 0 #fff7dd;transition:transform .5s var(--bp-ease),filter .3s,box-shadow .4s}
+.bp-area-icon svg{width:26px;height:26px}
+.bp-area-tile:hover .bp-area-icon,.bp-area-tile:focus-visible .bp-area-icon{transform:rotate(-8deg) scale(1.1);filter:brightness(1.12);box-shadow:0 8px 24px #c49b5750}
+.bp-area-tile>span:nth-child(2){grid-column:1/-1;grid-row:2;align-self:end;min-width:0}
+.bp-area-tile strong{display:block;font:600 clamp(19px,1.9vw,25px)/1.25 var(--bp-serif);letter-spacing:-.018em;color:#fffaf0;transform-origin:left center;transition:transform .45s var(--bp-ease),color .3s;overflow-wrap:anywhere}
+.bp-area-tile:hover strong,.bp-area-tile:focus-visible strong{transform:translateX(2px) scale(1.035);color:#f6dfab}
+.bp-area-tile small{display:block;color:#d5cabb;font-size:12px;line-height:1.55;margin-top:7px;overflow-wrap:anywhere}
+.bp-area-tile>svg{grid-column:3;grid-row:1;justify-self:end;width:23px;height:23px;color:#f0d8a2;transition:transform .4s var(--bp-ease)}
+.bp-area-tile:hover>svg,.bp-area-tile:focus-visible>svg{transform:translateX(4px)}
+.bp-area-count{grid-column:2;grid-row:1;justify-self:end;font-size:11px;font-weight:700;color:#f4dfaf;font-variant-numeric:tabular-nums;white-space:nowrap;padding:5px 9px;border:1px solid #c49b5770;background:#b9935620;border-radius:999px}
+.bp-area-tile[aria-current=true]{border-color:#f0d6a1;background:radial-gradient(ellipse at 0 0,#72542980,transparent 80%),linear-gradient(135deg,#393026,#1d1c19);box-shadow:0 0 0 2px #c49b5770,0 12px 26px -15px #120e09}
+.bp-main{padding-block:clamp(48px,6vw,82px)}.bp-acervo-heading{margin-bottom:23px}.bp-explorer{position:relative;z-index:2;border:1px solid #cdbd9f;border-radius:var(--bp-radius);background:var(--bp-white);box-shadow:0 18px 55px -38px #6b512d88;padding:clamp(17px,2.8vw,32px);margin-bottom:34px}.bp-search label,.bp-filter-row label{display:block;font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:.08em;color:var(--bp-accent);margin-bottom:7px}.bp-search-field{display:flex;align-items:center;gap:11px;border:1px solid #cdbd9f;border-radius:10px;padding:6px 7px 6px 14px;background:#faf7f0;transition:border-color .25s,box-shadow .25s}.bp-search-field:focus-within{border-color:#9f7533;box-shadow:0 0 0 3px #c49b572c}.bp-search-field>svg{color:var(--bp-accent)}.bp-search-field input{width:100%;min-width:0;border:0;background:transparent;color:var(--bp-ink);height:46px;outline:none!important;font-size:15px}.bp-search-field button{min-height:44px;flex:none}.bp-filter-row{display:grid;grid-template-columns:1.15fr 1fr 1.05fr auto;align-items:end;gap:12px;margin-top:18px}.bp-filter-row>div{min-width:0}.bp-filter-row select{width:100%;min-width:0;min-height:45px;background:#f8f5ee;border:1px solid #d8cbb6;border-radius:8px;color:var(--bp-ink);padding:9px 10px;font-size:13px;cursor:pointer}.bp-saved{min-height:45px;display:flex;align-items:center;justify-content:center;gap:8px;background:#f3ebdc;color:var(--bp-accent);border:1px solid #d8c6a8;border-radius:9px;padding:9px 14px;font-size:13px!important;font-weight:650;white-space:nowrap;transition:background .3s,color .3s}.bp-saved svg{width:17px;height:17px}.bp-saved span{font-variant-numeric:tabular-nums}.bp-saved:hover,.bp-saved[aria-pressed=true]{background:#27231d;color:var(--bp-champagne);border-color:#c49b57}.bp-results{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;border-top:1px solid #e6ddce;padding-top:14px;color:var(--bp-muted);font-size:12px}.bp-text-button{border:0;padding:4px 0;background:transparent;color:var(--bp-accent);font-size:12px!important;font-weight:700;min-height:32px}.bp-text-button:hover{text-decoration:underline}.bp-index-note{margin-top:12px!important;font-size:12px;color:var(--bp-muted)}.bp-empty{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:40px 18px;background:var(--bp-white);border:1px dashed #d2bc97;border-radius:16px;margin-bottom:25px}.bp-empty>svg{width:36px;height:36px;color:var(--bp-accent)}.bp-empty h3{font-family:var(--bp-serif);font-size:27px}.bp-empty p{color:var(--bp-muted);font-size:14px}
+/* Required CMS DOM contract: main > section[id] > first div class="grid…" > article. */
+.bp-main>section:has(>div.grid){margin-block:clamp(34px,5.2vw,68px);position:relative}.bp-main>section:has(>div.grid)>div:first-child:not(.grid){display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;border-bottom:1px solid #d4c4a9;padding-bottom:14px;margin-bottom:15px}.bp-main>section:has(>div.grid) h2{font-size:clamp(28px,3.4vw,42px);color:var(--bp-ink);transform-origin:left;transition:transform .45s var(--bp-ease),color .25s;position:relative}.bp-main>section:has(>div.grid) h2:after{content:'';display:block;width:47px;height:2px;background:linear-gradient(90deg,#b88f50,transparent);margin-top:10px;transition:width .5s var(--bp-ease)}.bp-main>section:has(>div.grid)>div:first-child:hover h2:after{width:min(180px,95%)}.bp-main>section:has(>div.grid)>div:first-child>a{font-size:12px;color:var(--bp-accent);font-weight:650;transition:color .3s}.bp-main>section:has(>div.grid)>div:first-child>a:hover{text-decoration:underline}.bp-main>section:has(>div.grid)>p{font-size:14px;color:var(--bp-muted);max-width:850px;margin:0 0 17px}.bp-main>section:has(>div.grid)>.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}.bp-section-count{font-size:11px;color:var(--bp-accent);font-weight:700;margin-left:auto;white-space:nowrap}.bp-main>section:has(>div.grid)>.grid>article{position:relative;isolation:isolate;min-width:0;display:flex;flex-direction:column;min-height:254px;background:linear-gradient(145deg,#fffdfa,#f9f3e7);border:1px solid #ded2bd;border-radius:var(--bp-radius);box-shadow:var(--bp-shadow);transition:transform .46s var(--bp-ease),border-color .3s,box-shadow .45s;transform-origin:center;overflow:clip}.bp-main>section:has(>div.grid)>.grid>article:before{content:'';position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(120deg,transparent 24%,#c49b5722 48%,transparent 72%);transform:translateX(-120%);transition:transform .85s var(--bp-ease)}.bp-main>section:has(>div.grid)>.grid>article:after{content:'';position:absolute;bottom:0;left:18px;right:18px;height:3px;background:linear-gradient(90deg,transparent,#c49b57,#d9bd80,transparent);transform:scaleX(.28);transition:transform .6s var(--bp-ease);pointer-events:none}.bp-main>section:has(>div.grid)>.grid>article>a{position:relative;display:flex;flex-direction:column;flex:1;gap:12px;padding:25px 23px 22px;min-width:0;color:var(--bp-ink)}.bp-main>section:has(>div.grid)>.grid>article>a>img{width:calc(100% + 46px);max-width:none;height:150px;object-fit:cover;margin:-25px -23px 2px;border-bottom:1px solid #d8c7aa;transition:filter .4s}.bp-main>section:has(>div.grid)>.grid>article>a>span:first-of-type{align-self:flex-start;display:inline-block;font-size:10px;font-weight:750;letter-spacing:.07em;text-transform:uppercase;line-height:1.45;color:var(--bp-accent);background:#eadfc8;border:1px solid #decaa5;border-radius:5px;padding:6px 9px;max-width:100%}.bp-main>section:has(>div.grid)>.grid>article h3{font:600 clamp(19px,1.85vw,25px)/1.28 var(--bp-serif);letter-spacing:-.025em;transform-origin:left;transition:transform .45s var(--bp-ease),color .3s;margin:0;overflow-wrap:anywhere}.bp-main>section:has(>div.grid)>.grid>article h3:after{content:'';display:block;width:39px;height:2px;margin-top:11px;background:linear-gradient(90deg,var(--bp-gold),transparent);transition:width .55s var(--bp-ease)}.bp-main>section:has(>div.grid)>.grid>article p{font-size:13px;line-height:1.75;color:var(--bp-muted);flex:1}.bp-main>section:has(>div.grid)>.grid>article>a>span:last-of-type{display:block;color:var(--bp-accent);font-size:12px;font-weight:750;margin-top:auto;padding-top:12px;border-top:1px solid #e3d7c1;transition:color .3s,letter-spacing .4s}.bp-main>section:has(>div.grid)>.grid>article:hover,.bp-main>section:has(>div.grid)>.grid>article:focus-within{transform:translateY(-7px);border-color:#b59154;box-shadow:0 24px 44px -25px #79572480}.bp-main>section:has(>div.grid)>.grid>article:hover:before{transform:translateX(120%)}.bp-main>section:has(>div.grid)>.grid>article:hover:after,.bp-main>section:has(>div.grid)>.grid>article:focus-within:after{transform:scaleX(1)}.bp-main>section:has(>div.grid)>.grid>article:hover h3{transform:scale(1.035);color:var(--bp-accent)}.bp-main>section:has(>div.grid)>.grid>article:hover h3:after{width:75%}.bp-main>section:has(>div.grid)>.grid>article:hover>a>span:last-of-type{letter-spacing:.025em}.bp-card-meta{display:flex;gap:7px;flex-wrap:wrap;align-items:center;font-size:10px;color:var(--bp-muted);line-height:1.45}.bp-card-meta>span:first-child{color:var(--bp-accent);font-weight:700}.bp-card-footer{display:flex;justify-content:flex-end;align-items:center;gap:9px;padding:0 18px 14px;margin-top:-5px}.bp-bookmark{min-height:38px;display:flex;align-items:center;gap:6px;padding:6px 10px;color:var(--bp-accent);border:1px solid #dfd0b5;border-radius:7px;background:#f7f1e6;font-size:11px!important;font-weight:650;transition:background .3s,color .3s,transform .3s}.bp-bookmark svg{width:15px;height:15px}.bp-bookmark:hover{transform:translateY(-2px);background:#efe0c4}.bp-bookmark[aria-pressed=true]{background:#2c261d;color:#f5dfad;border-color:#b99356}.bp-bookmark[aria-pressed=true] svg{fill:currentColor}.bp-more{display:flex;justify-content:center;margin-top:18px}.bp-more button{border:1px solid #cbb48a;background:#fffdfa;border-radius:9px;padding:11px 19px;min-height:44px;color:var(--bp-accent);font-size:12px;font-weight:700;transition:background .3s,color .3s}.bp-more button:hover{background:#28231c;color:#efdaaf}
+/* Dark editorial selection, same markup and automatic cards. */
+.bp-main>section[data-bp-guides]:has(>div.grid){background:radial-gradient(ellipse at 100% 0,#49371d,transparent 72%),#1b1916;color:#f7f4ed;border:1px solid #a78548;border-radius:21px;padding:clamp(20px,3.3vw,40px);box-shadow:0 20px 45px -32px #17120f}.bp-main>section[data-bp-guides]:has(>div.grid) h2{color:var(--bp-champagne)}.bp-main>section[data-bp-guides]:has(>div.grid)>div:first-child{border-color:#c49b5755;align-items:flex-end!important}.bp-guide-head p{font-size:13px;color:#d8cdb9}.bp-main>section[data-bp-guides]:has(>div.grid)>.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article{background:linear-gradient(145deg,#343028,#22201c);border-color:#c49b5755}.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article>a{color:#f7f4ed}.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article p,.bp-main>section[data-bp-guides]:has(>div.grid) .bp-card-meta{color:#d7cebf}.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article:hover h3{color:var(--bp-champagne)}.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article>a>span:first-of-type{background:#c49b5720;border-color:#c49b5766;color:var(--bp-champagne)}.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article>a>span:last-of-type{border-color:#c49b5744;color:var(--bp-champagne)}.bp-main>section[data-bp-guides]:has(>div.grid) .bp-bookmark{background:#c49b5717;color:var(--bp-champagne);border-color:#c49b574d}.bp-main>section[data-bp-guides]:has(>div.grid) .bp-bookmark[aria-pressed=true]{background:var(--bp-champagne);color:#24190d}.bp-main>section[data-bp-guides]:has(>div.grid) .bp-card-meta>span:first-child,.bp-main>section[data-bp-guides]:has(>div.grid) .bp-section-count{color:var(--bp-champagne)}
+.bp-institutional{border-top:1px solid #d7c9b0;padding-top:45px;margin-top:66px}.bp-portal-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.bp-portal-card{display:flex;flex-direction:column;gap:12px;padding:22px 18px;background:#eee5d5;border:1px solid #d9c8aa;border-radius:13px;transition:transform .45s var(--bp-ease),background .3s,box-shadow .3s;color:var(--bp-ink)}.bp-portal-card>svg{width:32px;height:32px;color:var(--bp-accent);transition:transform .5s var(--bp-ease)}.bp-portal-card h3{font:600 21px/1.25 var(--bp-serif);transition:transform .4s;transform-origin:left}.bp-portal-card p{font-size:13px;color:var(--bp-muted);flex:1}.bp-portal-card>span{display:flex;align-items:center;gap:6px;color:var(--bp-accent);font-size:11px;font-weight:700}.bp-portal-card>span svg{width:15px;height:15px}.bp-portal-card:hover{transform:translateY(-6px);background:#fffdfa;box-shadow:0 15px 30px -25px #795724}.bp-portal-card:hover>svg{transform:rotate(-9deg) scale(1.15)}.bp-portal-card:hover h3{transform:scale(1.035)}.bp-contact{display:flex;justify-content:space-between;align-items:center;gap:30px;margin-top:55px;padding:clamp(24px,4.5vw,52px);border:1px solid #a78548;border-radius:19px;background:radial-gradient(ellipse at 100% 0,#44341e,transparent 65%),#1b1916;color:#f7f4ed}.bp-contact h2{font-size:clamp(28px,3.4vw,43px);margin:13px 0;line-height:1.18}.bp-contact p:not(.bp-kicker){color:#d8cebd;max-width:670px;font-size:14px}.bp-contact>.bp-button{flex:none;max-width:270px}.bp-footer{background:#101010;color:#d2c9ba;border-top:1px solid #c49b5766;padding-block:30px}.bp-footer>.bp-shell{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}.bp-footer p,.bp-footer nav{font-size:11px}.bp-footer nav{display:flex;gap:15px;flex-wrap:wrap}.bp-footer nav a:hover{color:var(--bp-champagne)}.bp-top{position:fixed;z-index:20;bottom:max(18px,env(safe-area-inset-bottom));right:20px;display:grid;place-items:center;width:45px;height:45px;border:1px solid #c49b57;background:#232019;color:#efdaaf;border-radius:50%;box-shadow:0 12px 24px #0003;transition:transform .3s,background .3s}.bp-top:hover{transform:translateY(-5px);background:#72532a}
+/* Replay: observers only toggle state; CSS owns all effects. No hidden-on-load content. */
+@keyframes bp-orbit{to{transform:rotateX(16deg) rotateZ(340deg)}}@keyframes bp-reveal{from{opacity:.35;translate:var(--bp-x,0px) var(--bp-rise);scale:.975}to{opacity:1;translate:0 0;scale:1}}@keyframes bp-heading-reveal{from{opacity:.4;translate:0 22px}to{opacity:1;translate:0 0}}.bp-motion-on .bp-in-view{animation:bp-reveal var(--bp-motion) var(--bp-ease) both;animation-delay:var(--bp-delay,0ms)}.bp-motion-on .bp-in-view.bp-heading,.bp-motion-on .bp-in-view.bp-section-head{animation-name:bp-heading-reveal;animation-duration:720ms}.bp-motion-on .bp-in-view:focus-within{animation:none!important}.bp-motion-on .bp-main>section>.grid>article:nth-child(3n+1){--bp-x:calc(-1 * var(--bp-lateral));--bp-delay:0ms}.bp-motion-on .bp-main>section>.grid>article:nth-child(3n+2){--bp-x:0px;--bp-delay:var(--bp-stagger)}.bp-motion-on .bp-main>section>.grid>article:nth-child(3n){--bp-x:var(--bp-lateral);--bp-delay:calc(2 * var(--bp-stagger))}.bp-motion-on .bp-area-tile:nth-child(3n+2),.bp-motion-on .bp-portal-card:nth-child(2n){--bp-delay:var(--bp-stagger)}
+@media(min-width:901px) and (hover:hover){.bp-heading:hover h2,.bp-main>section:has(>div.grid)>div:first-child:hover h2{transform:scale(1.025)}}
+@media(max-width:1050px){.bp-header-inner{gap:13px}.bp-desktop-nav{gap:13px}.bp-header-contact{padding-inline:13px}.bp-area-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bp-main>section:has(>div.grid)>.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bp-hero-art{min-height:310px}.bp-portal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bp-filter-row{grid-template-columns:repeat(3,minmax(0,1fr))}.bp-saved{grid-column:1/-1;justify-self:start}.bp-motion-on .bp-main>section>.grid>article:nth-child(n){--bp-x:0px;--bp-delay:0ms}.bp-motion-on .bp-main>section>.grid>article:nth-child(even){--bp-delay:var(--bp-stagger)}}
+@media(max-width:800px){.sba-biblioteca-page{--bp-header:68px;--bp-rise:22px;--bp-motion:650ms}.bp-desktop-nav,.bp-header-contact{display:none}.bp-menu{display:block}.bp-hero-grid{grid-template-columns:1fr;gap:30px;padding-block:40px 30px}.bp-hero h1{font-size:clamp(49px,11vw,82px)}.bp-hero-art{min-height:220px;max-width:440px;width:100%;margin:auto}.bp-volume{width:139px;gap:8px;padding:17px 13px}.bp-volume>strong{font-size:36px}.bp-volume>div{width:42px;height:42px}.bp-volume>div svg{width:25px;height:25px}.bp-volume>span,.bp-volume small{font-size:7px}.bp-orbit-one{width:222px}.bp-orbit-two{width:188px}.bp-orbit-three{width:158px}.bp-art-caption{font-size:8px;bottom:0}.bp-hero-metrics{grid-template-columns:repeat(3,minmax(0,1fr));padding-block:16px}.bp-hero-metrics>div{padding:7px 12px}.bp-hero-metrics>div:nth-child(3){border-right:0}.bp-metric-note{grid-column:1/-1;border-top:1px solid #c49b5730;margin-top:12px;padding:12px 0 0!important}.bp-contact{flex-direction:column;align-items:flex-start}.bp-contact>.bp-button{max-width:100%}.bp-footer>.bp-shell{flex-direction:column;align-items:flex-start;gap:12px}.bp-main>section:has(>div.grid)>.grid>article:hover{transform:none}.bp-main>section:has(>div.grid)>.grid>article:hover h3{transform:none}}
+@media(max-width:560px){.bp-hero-grid{padding-block:33px 23px}.bp-breadcrumb{padding-top:16px}.bp-hero h1{font-size:clamp(46px,12vw,65px)}.bp-hero-lead{margin-top:21px!important}.bp-hero-desc{line-height:1.7}.bp-actions{display:grid;grid-template-columns:1fr;gap:9px}.bp-hero-art{min-height:200px}.bp-volume{width:120px}.bp-orbit-one{width:190px}.bp-orbit-two{width:164px}.bp-orbit-three{width:135px}.bp-volume>strong{font-size:29px}.bp-volume>div{width:35px;height:35px}.bp-volume>div svg{width:22px;height:22px}.bp-hero-metrics>div{padding-inline:8px}.bp-hero-metrics strong{font-size:31px}.bp-hero-metrics span{font-size:10px;line-height:1.4}.bp-metric-note span{font-size:16px}.bp-area-grid{grid-template-columns:1fr;gap:9px}.bp-area-tile{grid-template-columns:48px minmax(0,1fr) auto;grid-template-rows:auto auto;min-height:104px;padding:16px 14px;gap:6px 12px}.bp-area-icon{width:48px;height:48px;grid-row:1/3}.bp-area-tile>span:nth-child(2){grid-column:2;grid-row:1/3;align-self:center}.bp-area-tile strong{font-size:19px}.bp-area-tile small{font-size:12px;margin-top:5px}.bp-area-count{grid-column:3;grid-row:1;justify-self:end;align-self:end;padding:3px 6px}.bp-area-tile>svg{grid-column:3;grid-row:2;align-self:start;width:19px;height:19px}.bp-heading h2{font-size:clamp(33px,8vw,44px)}.bp-search-field{padding-left:10px;gap:7px}.bp-search-field input{font-size:16px;height:44px}.bp-search-field>svg{width:18px;height:18px}.bp-search-field .bp-button{padding-inline:11px;font-size:11px!important}.bp-filter-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.bp-saved{grid-column:auto;justify-self:stretch;min-width:0;padding-inline:7px}.bp-filter-row select{font-size:12px;min-height:44px}.bp-filter-row label{font-size:9px}.bp-results{align-items:flex-start}.bp-results p{max-width:70%}.bp-main>section:has(>div.grid)>.grid,.bp-main>section[data-bp-guides]>.grid{grid-template-columns:1fr;gap:13px}.bp-main>section:has(>div.grid)>.grid>article{min-height:0}.bp-main>section:has(>div.grid)>.grid>article>a{padding:21px 19px 18px;gap:10px}.bp-main>section:has(>div.grid)>.grid>article>a>img{width:calc(100% + 38px);margin:-21px -19px 2px}.bp-main>section:has(>div.grid)>.grid>article h3{font-size:23px}.bp-main>section:has(>div.grid)>.grid>article p{font-size:14px}.bp-section-count{margin-left:0}.bp-portal-grid{grid-template-columns:1fr}.bp-portal-card{padding:19px}.bp-contact>.bp-button{width:100%}.bp-top{width:43px;height:43px;right:12px}.bp-motion-on .bp-main>section>.grid>article:nth-child(n),.bp-motion-on .bp-area-tile:nth-child(n),.bp-motion-on .bp-portal-card:nth-child(n){--bp-delay:0ms}}
+@media(hover:none){.bp-main>section:has(>div.grid)>.grid>article:after{transform:scaleX(.6)}.bp-area-tile:active,.bp-main>section:has(>div.grid)>.grid>article:active,.bp-portal-card:active{transform:scale(.985)}.bp-bookmark{min-height:44px}.bp-orbit-two{animation:none}}
+@media(prefers-reduced-motion:reduce){.sba-biblioteca-page *,.sba-biblioteca-page *:before,.sba-biblioteca-page *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.bp-header,.bp-hero-art,.bp-explore,.bp-explorer,.bp-bookmark,.bp-more,.bp-top,.bp-contact,.bp-footer,.bp-actions{display:none!important}.bp-hero,.bp-main>section[data-bp-guides]{background:#fff;color:#000}.bp-hero h1,.bp-hero h1 em,.bp-hero-lead,.bp-hero-desc,.bp-main>section[data-bp-guides] h2{color:#000}.bp-main>section:has(>div.grid)>.grid>article{break-inside:avoid;box-shadow:none;animation:none!important}.bp-main>section:has(>div.grid)>.grid{grid-template-columns:1fr}.bp-hero-metrics{display:none}.bp-main{padding:0}.bp-main>section{margin-block:20px}}
 
-/* Título principal */
-article .titulo-principal {
-  font-family: 'Inter', sans-serif; /* Agora usando fonte sans */
-  font-size: 2.5rem;                         /* text-4xl padrão */
-  font-weight: 700;                          /* font-bold */
-  color: #111827; /* text-gray-900 */
-  margin-bottom: 1rem;
-  line-height: 1.25;                         /* leading-tight */
-}
+/* v1.1 — lupa persistente, contraste dos guias e refinamento metálico. */
+.bp-nav-search{flex:none;width:44px;height:44px;display:grid;place-items:center;border:1px solid #c49b5780;border-radius:10px;background:linear-gradient(145deg,#30291f,#191816);color:#f0d8a2!important;box-shadow:inset 0 1px 0 #e6c68a22;transition:background .3s,transform .4s var(--bp-ease),box-shadow .4s}
+.bp-nav-search:hover,.bp-nav-search:focus-visible{background:linear-gradient(145deg,#f0d8a2,#b58c4e);color:#231b10!important;transform:translateY(-2px);box-shadow:0 6px 20px #c49b5733}
+.bp-nav-search svg{width:22px;height:22px;transition:transform .35s}.bp-nav-search:hover svg{transform:scale(1.14)}
+.bp-search-field:focus-within{outline:2px solid #b58c4e;outline-offset:3px}
+.bp-main>section[data-bp-guides]:has(>div.grid){background:radial-gradient(ellipse at 100% 0,#392b1b,transparent 66%),linear-gradient(145deg,#101010,#1c1a17);border-color:#9d7947;box-shadow:0 23px 45px -25px #231a11a0}
+.bp-main>section[data-bp-guides]:has(>div.grid) h2{color:#f3dba7}
+.bp-main>section[data-bp-guides]:has(>div.grid) .bp-guide-head p{color:#ded5c7}
+.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article{background:radial-gradient(ellipse at 0 0,#5d452b40,transparent 68%),linear-gradient(145deg,#2a2723,#1d1c1a);border:1px solid #a6814b;color:#fffaf0;box-shadow:0 12px 26px -16px #000c,inset 0 1px 0 #d3b27922}
+.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article>a,.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article h3{color:#fffaf0}
+.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article p{color:#e1d9cd}
+.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article:hover h3,.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article:focus-within h3{color:#f3dba7}
+.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article:hover,.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article:focus-within{border-color:#e5c589;box-shadow:0 21px 35px -15px #000c,0 0 22px #c49b5720}
+.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article>a>span:first-of-type{background:linear-gradient(135deg,#f4dfad,#bf9454);color:#302113;border-color:#e0bb7b}
+.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article>a>span:last-of-type{color:#f5dcaa;border-color:#c49b5766}
+.bp-main>section[data-bp-guides]:has(>div.grid) .bp-card-meta,.bp-main>section[data-bp-guides]:has(>div.grid) .bp-card-meta>span{color:#e2d3b6}
+.bp-main>section[data-bp-guides]:has(>div.grid) .bp-section-count{color:#f3dba7;background:#c49b5718;border:1px solid #c49b5755;padding:6px 10px;border-radius:999px}
+.bp-main>section[data-bp-guides]:has(>div.grid) .bp-bookmark{color:#f4dfb0;background:#343027;border-color:#b18b52}
+.bp-main>section[data-bp-guides]:has(>div.grid) .bp-bookmark:hover,.bp-main>section[data-bp-guides]:has(>div.grid) .bp-bookmark[aria-pressed=true]{color:#2c2114;background:#efd8a4;border-color:#efd8a4}
+.bp-main>section[data-bp-guides]:has(>div.grid) .bp-more button{background:#26231e;color:#f3dba7;border-color:#b18b52}
+.bp-main>section[data-bp-guides]:has(>div.grid) .bp-more button:hover{background:#efd8a4;color:#2c2114}
+@media(max-width:1000px){.bp-desktop-nav,.bp-header-contact{display:none}.bp-menu{display:block}.bp-nav-search{margin-left:auto}.bp-header-inner{gap:10px}.bp-logo{flex:0 1 auto;min-width:106px}}
+@media(max-width:560px){.bp-area-grid{gap:13px}.bp-main>section[data-bp-guides]:has(>div.grid)>.grid{grid-template-columns:1fr}.bp-main>section[data-bp-guides]:has(>div.grid){padding:17px}.bp-main>section[data-bp-guides]:has(>div.grid) .bp-guide-head{gap:8px}.bp-main>section[data-bp-guides]:has(>div.grid) .bp-section-count{margin-left:0}}
+@media(max-width:400px){.bp-menu-label{display:none}.bp-menu summary{width:44px;justify-content:center;padding:8px}.bp-logo{width:min(150px,48vw)}}
+@media(hover:none){.bp-area-tile:active{transform:scale(.985);border-color:#e0bf82}.bp-nav-search:active{transform:scale(.96)}}
+@media print{.bp-main>section[data-bp-guides]:has(>div.grid),.bp-main>section[data-bp-guides]:has(>div.grid)>.grid>article{background:#fff!important;color:#111!important;box-shadow:none}.bp-main>section[data-bp-guides]:has(>div.grid) :is(h2,h3,p,a,span){color:#111!important;background:transparent!important}}
 
-/* Autor e data */
-article header p {
-  font-size: 0.875rem; /* text-sm */
-  color: #4b5563; /* text-gray-600 */
-}
-
-/* Nome do autor */
-article header strong {
-  color: #a16207; /* text-yellow-700 */
-}
-
-/* Subtítulos (Tópicos H2 principais) */
-article h2 {
-  font-family: 'Inter', 'ui-sans-serif', 'system-ui', sans-serif;
-  font-size: 2rem; /* text-3xl */
-  font-weight: 700; /* font-extrabold */
-  color: #111827; /* text-gray-900 */
-  margin-top: 3rem;
-  margin-bottom: 2rem;
-  line-height: 1.3;
-}
-
-/* Sub-subtítulos (ex: h3 no CTA final) */
-article h3 {
-  font-family: 'Inter', 'ui-sans-serif', 'system-ui', sans-serif;
-  font-size: 1.875rem; /* text-3xl */
-  font-weight: 800;
-  color: #92400e; /* text-yellow-800 */
-  text-align: center;
-  margin-bottom: 1rem;
-}
-
-/* Parágrafos */
-article p {
-  margin-bottom: 1.25rem;
-  color: #374151; /* text-gray-700 */
-}
-
-/* Listas */
-article ul,
-article ol {
-  margin-left: 1.5rem;
-  margin-bottom: 1.5rem;
-  color: #374151;
-}
-
-article ul li {
-  list-style-type: disc;
-  margin-bottom: 0.5rem;
-}
-
-article ol li {
-  list-style-type: decimal;
-  margin-bottom: 0.5rem;
-}
-
-/* Bloco de resumo/destaque com fundo amarelo */
-article .resumo,
-article .bg-yellow-50 {
-  background-color: #fefce8;
-  border-left: 4px solid #f59e0b;
-  padding: 1rem;
-  font-size: 0.875rem;
-  color: #374151;
-  margin-bottom: 2rem;
-}
-
-/* Bloco de jurisprudência */
-article .jurisprudencia,
-article .bg-indigo-50 {
-  background-color: #eef2ff;
-  border-left: 4px solid #818cf8;
-  padding: 1rem;
-  font-size: 0.875rem;
-  color: #1e293b;
-  margin-bottom: 1.5rem;
-}
-
-/* Destaque estratégico (fundo cinza claro) */
-article .destaque-estrategico {
-  background-color: #f7f7f7;
-  border-left: 4px solid #b0b0b0;
-  padding: 1.25rem;
-  border-radius: 0.5rem;
-  margin-bottom: 2rem;
-  color: #333333;
-}
-
-article .etapas-titulo {
-  font-weight: 600;               /* font-semibold */
-  color: #333333;
-  margin-bottom: 1.5rem;
-}
-
-article .destaque-estrategico ul {
-  list-style-type: decimal;
-  margin-left: 1.5rem;
-  color: #374151;                 /* text-gray-800 */
-}
-
-article .destaque-estrategico ul li {
-  margin-bottom: 0.5rem;
-}
-
-/* Dica Profissional */
-article .dica-profissional {
-  margin-top: 3rem;
-  padding: 1.5rem;
-  background-color: #fffdf5;
-  border-left: 4px solid #ca8a04;
-  border-radius: 0.5rem;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-}
-
-
-article .dica-profissional .dica-titulo {
-  font-family: 'Inter', 'ui-sans-serif', 'system-ui', sans-serif;
-  font-size: 1rem;
-  font-weight: 900;
-  color: #92400e;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  margin-bottom: 1rem;
-  line-height: 1.4;
-  text-align: left;
-  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.08);
-}
-
-
-article .dica-profissional p {
-  color: #374151;              /* text-gray-700 */
-  line-height: 1.75;
-  text-align: justify;
-}
-
-article .cta {
-  background-color: #f3f4f6; /* bg-gray-100 */
-  padding: 2rem;
-  margin: 3rem 0;
-  border: 1px solid #fde68a; /* border-yellow-300 */
-  border-radius: 1rem;
-  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
-  text-align: center;
-}
-
-article .cta h3 {
-  font-family: 'Inter', 'ui-sans-serif', 'system-ui', sans-serif;
-  font-size: 1.875rem;
-  font-weight: 800;
-  color: #92400e;
-  margin-bottom: 1rem;
-  line-height: 1.4;
-}
-
-article .cta p {
-  font-size: 1.125rem;
-  color: #374151;
-  line-height: 1.75;
-  max-width: 42rem;
-  margin: 0 auto 1.5rem auto;
-}
-/* Botão do CTA */
-article .cta-botao {
-  display: inline-block;
-  background-color: #ca8a04;
-  color: #ffffff;
-  font-size: 1.125rem;
-  font-weight: 600;
-  padding: 0.75rem 1.5rem;
-  border-radius: 9999px;
-  text-align: center;
-  transition: background-color 0.3s ease;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-  text-decoration: none; /* remove o sublinhado */
-}
-
-article .cta-botao:hover {
-  background-color: #a16207;
-}
-
-/* Link padrão */
-article a {
-  color: #4f46e5;
-  text-decoration: underline;
-}
-
-/* Como citar */
-article .como-citar {
-  font-size: 0.875rem;
-  color: #4b5563;
-  border-top: 1px solid #e5e7eb;
-  padding-top: 1.5rem;
-  margin-top: 3rem;
-}
-
-article .como-citar h4 {
-  color: #1f2937;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
-}
-
-article h2 span.destaque-span,
-article h3 span.destaque-span,
-article h1 span.destaque-span 
-{
-  color: #ca8a04;                    /* equivale a text-yellow-700 */
-  font-weight: 800;                 /* equivale a font-bold */
-  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.08); /* equivale a drop-shadow-sm */
-}
+#bp-explorer{scroll-margin-top:calc(var(--bp-header) + 20px)}
+@media(min-width:1001px){.bp-desktop-nav{margin-left:auto}.bp-nav-search{margin-right:auto}}
+.bp-main>section[data-bp-guides]:has(>div.grid)>div.bp-guide-head:first-child{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 18px;align-items:start!important}
+.bp-guide-head h2{grid-column:1;grid-row:1}.bp-guide-head p{grid-column:1;grid-row:2}.bp-guide-head .bp-section-count{grid-column:2;grid-row:1/3;align-self:center;justify-self:end}
+@media(max-width:560px){.bp-main>section[data-bp-guides]:has(>div.grid)>div.bp-guide-head:first-child{grid-template-columns:1fr}.bp-guide-head .bp-section-count{grid-column:1;grid-row:3;justify-self:start}}
 </file>
 
 <file path="src/js/sba-medicao.js">
@@ -6124,23 +6380,6 @@ Os artigos e as ferramentas do site são informativos, assinados pelos advogados
 </html>
 </file>
 
-<file path="publicacoes/licitacoes/direitomedico/responsabilidade.html">
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Erro Médico: Quando Cabe Indenização? | SBA Advogados</title>
-  <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade">
-  <meta http-equiv="refresh" content="0; url=https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade">
-  <script>location.replace("https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade");</script>
-</head>
-<body>
-  <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade">Clique aqui para continuar</a>.</p>
-</body>
-</html>
-</file>
-
 <file path="publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html">
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
@@ -6501,6 +6740,23 @@ Os artigos e as ferramentas do site são informativos, assinados pelos advogados
 
 <script src="../../src/js/script.js" defer></script>
 <script src="../../src/js/head.js" defer></script>
+</body>
+</html>
+</file>
+
+<file path="publicacoes/publicacoes.html">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publicações | SBA Advogados</title>
+  <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/">
+  <meta http-equiv="refresh" content="0; url=https://souzabarrosaraujo.adv.br/publicacoes/">
+  <script>location.replace("https://souzabarrosaraujo.adv.br/publicacoes/");</script>
+</head>
+<body>
+  <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/">Clique aqui para continuar</a>.</p>
 </body>
 </html>
 </file>
@@ -7077,6 +7333,342 @@ body > section :is(.sba-card,a.group.block,details):focus-within { animation: no
 /* Fim — Landing Dark v1.2 */
 </file>
 
+<file path="src/css/style.css">
+/* --------------------------------------------------
+  ANIMAÇÕES PADRÃO
+-------------------------------------------------- */
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  
+  .animate-fade-in-up {
+    animation: fadeInUp 1s ease-out forwards;
+  }
+  
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+  }
+/* EFEITO FLUTUANTE */
+
+  @keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes drift {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(6px);
+  }
+}
+/* FIM DO EFEITO FLUTUANTE*/
+
+.animate-drift {
+  animation: drift 5s ease-in-out infinite;
+}
+  
+  
+  /* Botão flutuante do WhatsApp */
+  .joinchat__button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: pulse 2s infinite;
+  }
+  
+  .joinchat__icon-inner {
+    background-color: #25d366;
+    border: 2px solid white;
+    border-radius: 50%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .joinchat__icon-inner img {
+    width: 30px;
+    height: 30px;
+  }
+  
+  /* Tooltip escondida de verdade */
+  .joinchat__tooltip {
+    position: absolute;
+    right: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-right: 10px;
+    background-color: #202c33;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    white-space: nowrap;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+  
+  /* Aparece no hover */
+  .joinchat__button:hover .joinchat__tooltip {
+    visibility: visible;
+    opacity: 1;
+  }
+
+    /* NAV DE SERVIÇOS DE CADA ADVOGADO (SUBPÁGINA - landing pages) */
+  .dropdown:hover .dropdown-menu {
+    opacity: 1 !important;
+    transform: scale(1) !important;
+    pointer-events: auto !important;
+  }
+  
+  /* --------------------------------------------------
+    EFEITOS VISUAIS - CARDS DOS SERVIÇOS
+  -------------------------------------------------- */
+  #services .group:hover {
+    background-color: #f9f5ef;
+    border-color: #c49b57;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* --------------------------------------------------
+    ESTILO DO MENU DE NAVEGAÇÃO
+  -------------------------------------------------- */
+  .nav-link {
+    position: relative;
+    display: block;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    color: #000;
+    transition: all 0.3s;
+  }
+  
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -14px;
+    left: 1rem;
+    right: 1rem;
+    height: 2px;
+    background-color: #facc15;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+  }
+  
+  .nav-link:hover {
+    background-color: #eab800;
+    color: white;
+  }
+  
+  .nav-link:hover::after,
+  .nav-link.active::after {
+    transform: scaleX(1);
+  }
+  
+  .nav-link.active {
+    color: #facc15;
+    font-weight: 600;
+  }
+  /*  */
+.gradient-text {
+  background: linear-gradient(90deg, #facc15, #eab308);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* Efeito LINHA embaixo do titulo h2 Landing page mateus */
+.gradient-text-glow {
+  background: linear-gradient(to right, #C7A248, #b6974b);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  }
+.gradient-text-glow::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(to right, #C7A248, transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.gradient-text-glow:hover {
+  transform: scale(1.06);            /* Leve aumento */
+  letter-spacing: 2.0px;             /* Aumenta o espaçamento entre letras */
+}
+.gradient-text-glow:hover::after {
+  opacity: 1;
+}
+  
+  /* --------------------------------------------------
+    RESPONSIVIDADE GERAL - MOBILE FIRST
+  -------------------------------------------------- */
+  @media (max-width: 768px) {
+
+
+    
+    html, body {
+      overflow-x: hidden; /* ok */
+      margin: 0;
+      padding: 0;
+    }
+  
+    /* Ajuste de fundo com parallax */
+    .bg-parallax {
+      background-attachment: scroll !important;
+    }
+  
+    /* Tipografia geral */
+    h1, .text-5xl, .text-6xl, .text-7xl { font-size: 1.75rem; }
+    h2, .text-4xl, .text-3xl { font-size: 1.5rem; }
+    h3, .text-2xl { font-size: 1.25rem; }
+    p, .text-lg, .text-base { font-size: 1rem; }
+  
+    /* Grid padrão de 1 coluna */
+    .md\:grid-cols-2,
+    .md\:grid-cols-3,
+    .lg\:grid-cols-2,
+    .lg\:grid-cols-3,
+    .xl\:grid-cols-3 {
+      grid-template-columns: 1fr !important;
+    }
+  
+    /* Espaçamentos horizontais */
+    .px-6, .lg\:px-6, .lg\:px-8, .px-4 {
+      padding-left: 1rem !important;
+      padding-right: 1rem !important;
+    }
+  
+    /* Espaçamentos verticais */
+    .py-12, .py-24, .lg\:py-16, .lg\:py-12 {
+      padding-top: 2rem !important;
+      padding-bottom: 2rem !important;
+    }
+  
+    /* Imagens responsivas */
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  
+    /* Cards com padding reduzido */
+    .p-10, .p-8, .p-6 {
+      padding: 1rem !important;
+    }
+  
+    /* Justify vira alinhamento à esquerda */
+    .text-justify {
+      text-align: left !important;
+    }
+  
+    /* Seções que usavam full height */
+    .h-screen {
+      height: auto !important;
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+    }
+  
+
+  
+    /* HOME */
+    #home h1 {
+      font-size: 1.9rem;
+      line-height: 2.4rem;
+    }
+  
+    #home p {
+      font-size: 1.05rem;
+      padding: 0 1rem;
+    }
+  
+    /* SOBRE */
+    #about .grid-cols-1 {
+      display: flex;
+      flex-direction: column-reverse;
+    }
+  
+    #about img {
+      max-height: 250px;
+      object-fit: cover;
+    }
+  
+    #about h2 {
+      font-size: 1.6rem;
+      text-align: center;
+    }
+  
+    #about p,
+    #about ul {
+      font-size: 0.95rem;
+    }
+  
+    /* AOS (Animações) */
+    [data-aos="slide-right"] {
+      transform: translateX(20px);
+    }
+  
+    /* EQUIPE */
+    #team img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+    }
+  
+    #team .text-xl {
+      font-size: 1.1rem;
+    }
+  
+    #team .text-justify {
+      text-align: left;
+    }
+  
+    /* DEPOIMENTOS */
+    #testimonial-carousel p {
+      font-size: 1.05rem;
+    }
+  
+    #testimonial-carousel strong {
+      font-size: 0.95rem;
+    }
+  
+    /* FOOTER - grid simplificado */
+    footer [class*="grid-cols-2"][class*="sm:grid-cols-3"] {
+      grid-template-columns: 1fr;
+    }
+  }
+</file>
+
 <file path="direitotributario/index.html">
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth sba-portal-document">
@@ -7479,7 +8071,7 @@ body > section :is(.sba-card,a.group.block,details):focus-within { animation: no
 </html>
 </file>
 
-<file path="publicacoes/licitacoes/PRESUNCAO-ABSOLUTA-OU-RELATIVA-DE-INEXEQUIBILIDADE.html">
+<file path="publicacoes/licitacoes/PRESUNÇÃO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -7495,19 +8087,18 @@ body > section :is(.sba-card,a.group.block,details):focus-within { animation: no
 </html>
 </file>
 
-<file path="publicacoes/publicacoes.html">
+<file path="publicacoes/licitacoes/PRESUNCAO-ABSOLUTA-OU-RELATIVA-DE-INEXEQUIBILIDADE.html">
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Publicações | SBA Advogados</title>
-  <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/">
-  <meta http-equiv="refresh" content="0; url=https://souzabarrosaraujo.adv.br/publicacoes/">
-  <script>location.replace("https://souzabarrosaraujo.adv.br/publicacoes/");</script>
+  <title>Inexequibilidade de Proposta em Licitação | SBA Advogados</title>
+  <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
+  <meta http-equiv="refresh" content="0; url=https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
 </head>
 <body>
-  <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/">Clique aqui para continuar</a>.</p>
+  <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">Clique aqui para continuar</a>.</p>
 </body>
 </html>
 </file>
@@ -8126,342 +8717,6 @@ html.sba-portal-document { scroll-behavior:smooth; }
 @media print { .sba-portal-page .pp-interactive { display:none!important; } .sba-portal-page .pp-feature { background:white!important; color:#111; } }
 </file>
 
-<file path="src/css/style.css">
-/* --------------------------------------------------
-  ANIMAÇÕES PADRÃO
--------------------------------------------------- */
-@keyframes fadeInUp {
-    0% { opacity: 0; transform: translateY(20px); }
-    100% { opacity: 1; transform: translateY(0); }
-  }
-  
-  .animate-fade-in-up {
-    animation: fadeInUp 1s ease-out forwards;
-  }
-  
-  @keyframes pulse {
-    0% { transform: scale(1); }
-    50% { transform: scale(1.1); }
-    100% { transform: scale(1); }
-  }
-/* EFEITO FLUTUANTE */
-
-  @keyframes float {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-8px);
-  }
-}
-.animate-float {
-  animation: float 6s ease-in-out infinite;
-}
-
-@keyframes drift {
-  0%, 100% {
-    transform: translateX(0);
-  }
-  50% {
-    transform: translateX(6px);
-  }
-}
-/* FIM DO EFEITO FLUTUANTE*/
-
-.animate-drift {
-  animation: drift 5s ease-in-out infinite;
-}
-  
-  
-  /* Botão flutuante do WhatsApp */
-  .joinchat__button {
-    position: fixed;
-    bottom: 30px;
-    right: 30px;
-    background-color: #25d366;
-    color: white;
-    border-radius: 50%;
-    width: 60px;
-    height: 60px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    z-index: 9999;
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    animation: pulse 2s infinite;
-  }
-  
-  .joinchat__icon-inner {
-    background-color: #25d366;
-    border: 2px solid white;
-    border-radius: 50%;
-    padding: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  
-  .joinchat__icon-inner img {
-    width: 30px;
-    height: 30px;
-  }
-  
-  /* Tooltip escondida de verdade */
-  .joinchat__tooltip {
-    position: absolute;
-    right: 100%;
-    top: 50%;
-    transform: translateY(-50%);
-    margin-right: 10px;
-    background-color: #202c33;
-    color: white;
-    padding: 6px 12px;
-    border-radius: 6px;
-    font-size: 14px;
-    white-space: nowrap;
-    visibility: hidden;
-    opacity: 0;
-    transition: opacity 0.3s ease, visibility 0.3s ease;
-  }
-  
-  /* Aparece no hover */
-  .joinchat__button:hover .joinchat__tooltip {
-    visibility: visible;
-    opacity: 1;
-  }
-
-    /* NAV DE SERVIÇOS DE CADA ADVOGADO (SUBPÁGINA - landing pages) */
-  .dropdown:hover .dropdown-menu {
-    opacity: 1 !important;
-    transform: scale(1) !important;
-    pointer-events: auto !important;
-  }
-  
-  /* --------------------------------------------------
-    EFEITOS VISUAIS - CARDS DOS SERVIÇOS
-  -------------------------------------------------- */
-  #services .group:hover {
-    background-color: #f9f5ef;
-    border-color: #c49b57;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-  }
-  
-  /* --------------------------------------------------
-    ESTILO DO MENU DE NAVEGAÇÃO
-  -------------------------------------------------- */
-  .nav-link {
-    position: relative;
-    display: block;
-    padding: 0.5rem 1rem;
-    border-radius: 0.375rem;
-    color: #000;
-    transition: all 0.3s;
-  }
-  
-  .nav-link::after {
-    content: '';
-    position: absolute;
-    bottom: -14px;
-    left: 1rem;
-    right: 1rem;
-    height: 2px;
-    background-color: #facc15;
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 0.3s ease;
-  }
-  
-  .nav-link:hover {
-    background-color: #eab800;
-    color: white;
-  }
-  
-  .nav-link:hover::after,
-  .nav-link.active::after {
-    transform: scaleX(1);
-  }
-  
-  .nav-link.active {
-    color: #facc15;
-    font-weight: 600;
-  }
-  /*  */
-.gradient-text {
-  background: linear-gradient(90deg, #facc15, #eab308);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-
-/* Efeito LINHA embaixo do titulo h2 Landing page mateus */
-.gradient-text-glow {
-  background: linear-gradient(to right, #C7A248, #b6974b);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  display: inline-block;
-  position: relative;
-  transition: all 0.3s ease-in-out;
-  }
-.gradient-text-glow::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  bottom: -2px;
-  height: 1px;
-  width: 100%;
-  background: linear-gradient(to right, #C7A248, transparent);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-.gradient-text-glow:hover {
-  transform: scale(1.06);            /* Leve aumento */
-  letter-spacing: 2.0px;             /* Aumenta o espaçamento entre letras */
-}
-.gradient-text-glow:hover::after {
-  opacity: 1;
-}
-  
-  /* --------------------------------------------------
-    RESPONSIVIDADE GERAL - MOBILE FIRST
-  -------------------------------------------------- */
-  @media (max-width: 768px) {
-
-
-    
-    html, body {
-      overflow-x: hidden; /* ok */
-      margin: 0;
-      padding: 0;
-    }
-  
-    /* Ajuste de fundo com parallax */
-    .bg-parallax {
-      background-attachment: scroll !important;
-    }
-  
-    /* Tipografia geral */
-    h1, .text-5xl, .text-6xl, .text-7xl { font-size: 1.75rem; }
-    h2, .text-4xl, .text-3xl { font-size: 1.5rem; }
-    h3, .text-2xl { font-size: 1.25rem; }
-    p, .text-lg, .text-base { font-size: 1rem; }
-  
-    /* Grid padrão de 1 coluna */
-    .md\:grid-cols-2,
-    .md\:grid-cols-3,
-    .lg\:grid-cols-2,
-    .lg\:grid-cols-3,
-    .xl\:grid-cols-3 {
-      grid-template-columns: 1fr !important;
-    }
-  
-    /* Espaçamentos horizontais */
-    .px-6, .lg\:px-6, .lg\:px-8, .px-4 {
-      padding-left: 1rem !important;
-      padding-right: 1rem !important;
-    }
-  
-    /* Espaçamentos verticais */
-    .py-12, .py-24, .lg\:py-16, .lg\:py-12 {
-      padding-top: 2rem !important;
-      padding-bottom: 2rem !important;
-    }
-  
-    /* Imagens responsivas */
-    img {
-      max-width: 100%;
-      height: auto;
-    }
-  
-    /* Cards com padding reduzido */
-    .p-10, .p-8, .p-6 {
-      padding: 1rem !important;
-    }
-  
-    /* Justify vira alinhamento à esquerda */
-    .text-justify {
-      text-align: left !important;
-    }
-  
-    /* Seções que usavam full height */
-    .h-screen {
-      height: auto !important;
-      padding-top: 2rem;
-      padding-bottom: 2rem;
-    }
-  
-
-  
-    /* HOME */
-    #home h1 {
-      font-size: 1.9rem;
-      line-height: 2.4rem;
-    }
-  
-    #home p {
-      font-size: 1.05rem;
-      padding: 0 1rem;
-    }
-  
-    /* SOBRE */
-    #about .grid-cols-1 {
-      display: flex;
-      flex-direction: column-reverse;
-    }
-  
-    #about img {
-      max-height: 250px;
-      object-fit: cover;
-    }
-  
-    #about h2 {
-      font-size: 1.6rem;
-      text-align: center;
-    }
-  
-    #about p,
-    #about ul {
-      font-size: 0.95rem;
-    }
-  
-    /* AOS (Animações) */
-    [data-aos="slide-right"] {
-      transform: translateX(20px);
-    }
-  
-    /* EQUIPE */
-    #team img {
-      width: 100px;
-      height: 100px;
-      object-fit: cover;
-    }
-  
-    #team .text-xl {
-      font-size: 1.1rem;
-    }
-  
-    #team .text-justify {
-      text-align: left;
-    }
-  
-    /* DEPOIMENTOS */
-    #testimonial-carousel p {
-      font-size: 1.05rem;
-    }
-  
-    #testimonial-carousel strong {
-      font-size: 0.95rem;
-    }
-  
-    /* FOOTER - grid simplificado */
-    footer [class*="grid-cols-2"][class*="sm:grid-cols-3"] {
-      grid-template-columns: 1fr;
-    }
-  }
-</file>
-
 <file path="CLAUDE.md">
 # Site institucional SBA Advogados — `souzabarrosaraujo.adv.br`
 
@@ -8649,22 +8904,6 @@ cd "C:\CÓDIGO SISTEMA SBA\9.9- Download código-fonte-advogapro"; node "supabas
 
 E confira a prévia do editor de publicações, que usa o CSS real deste repositório.
 Nenhum desses testes toca no repositório remoto.
-</file>
-
-<file path="publicacoes/licitacoes/PRESUNÇÃO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Inexequibilidade de Proposta em Licitação | SBA Advogados</title>
-  <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
-  <meta http-equiv="refresh" content="0; url=https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">
-</head>
-<body>
-  <p>Esta página foi movida. <a href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html">Clique aqui para continuar</a>.</p>
-</body>
-</html>
 </file>
 
 <file path="publicacoes/tributario/iss-fixo-sociedades-uniprofissionais.html">
@@ -15307,593 +15546,6 @@ const perguntas = [
 </html>
 </file>
 
-<file path="publicacoes/index.html">
-<!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Publicações e Artigos Jurídicos | SBA Advogados</title>
-    <meta name="description" content="Artigos jurídicos do escritório Souza Barros Araújo Advogados sobre Direito Médico, Licitações e Contratos Administrativos, com análise técnica e orientação prática." />
-    <meta name="author" content="Souza Barros Araújo Advogados Associados" />
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/">
-
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://souzabarrosaraujo.adv.br/publicacoes/" />
-    <meta property="og:title" content="Publicações e Artigos Jurídicos | SBA Advogados" />
-    <meta property="og:description" content="Artigos jurídicos sobre Direito Médico e Licitações, produzidos pelo escritório Souza Barros Araújo Advogados." />
-    <meta property="og:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" />
-
-    <!-- Favicon -->
-    <link rel="icon" href="../src/images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="icon" type="image/png" sizes="32x32" href="../src/images/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="../src/images/favicon/favicon-96x96.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="../src/images/favicon/favicon-180x180.png">
-    <meta name="theme-color" content="#1a202c">
-    <meta name="apple-mobile-web-app-title" content="SBA Advogados">
-
-    <!-- Assets -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../src/css/style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
-    <link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet" />
-    <script src="../src/js/head.js" defer></script>
-    <script src="../src/js/script.js" defer></script>
-
-    <!-- Google Ads -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16995797158"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'AW-16995797158');
-    </script>
-
-    <!-- Structured Data: BreadcrumbList -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://souzabarrosaraujo.adv.br/" },
-        { "@type": "ListItem", "position": 2, "name": "Publicações", "item": "https://souzabarrosaraujo.adv.br/publicacoes/" }
-      ]
-    }
-    </script>
-
-    <!-- Structured Data: CollectionPage -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "url": "https://souzabarrosaraujo.adv.br/publicacoes/",
-      "name": "Publicações e Artigos Jurídicos — SBA Advogados",
-      "description": "Artigos jurídicos do escritório Souza Barros Araújo Advogados sobre Direito Médico e Licitações e Contratos Administrativos.",
-      "isPartOf": {
-        "@type": "WebSite",
-        "name": "Souza Barros Araújo Advogados Associados",
-        "url": "https://souzabarrosaraujo.adv.br/"
-      },
-      "hasPart": [
-        {
-          "@type": "Article",
-          "headline": "Fim da escala 6x1 nos contratos de terceirização: quem deverá arcar com os novos custos?",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-terceirizacao.html",
-          "about": "Direito do Trabalho"
-        },
-        {
-          "@type": "Article",
-          "headline": "Fim da escala 6x1: o que muda para as empresas? Entenda os novos limites, os prazos de adequação e os cuidados que devem ser adotados",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-empresas.html",
-          "about": "Direito do Trabalho"
-        },
-        {
-          "@type": "Article",
-          "headline": "Quem ganha acima de R$ 21 mil perde as horas extras? Entenda a nova regra:",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/empregados-21-mil-horas-extras.html",
-          "about": "Direito do Trabalho"
-        },
-        {
-          "@type": "Article",
-          "headline": "Fim da escala 6x1: Médicos contratados pela CLT terão direito a horas extras após o fim da escala 6x1?",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/medicos-clt-horas-extras.html",
-          "about": "Direito do Trabalho"
-        },
-        {
-          "@type": "Article",
-          "headline": "Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html",
-          "about": "Direito Médico"
-        },
-        {
-          "@type": "Article",
-          "headline": "Indenizações e benefícios do Programa Mais Médicos: o que o médico precisa saber",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html",
-          "about": "Direito Médico"
-        },
-        {
-          "@type": "Article",
-          "headline": "Auxílio Moradia na Residência Médica: entenda seus direitos e como reivindicá-los",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes",
-          "about": "Direito Médico"
-        },
-        {
-          "@type": "Article",
-          "headline": "Erro Médico: quando cabe indenização?",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade",
-          "about": "Direito Médico"
-        },
-        {
-          "@type": "Article",
-          "headline": "Transferência de município no Programa Mais Médicos: quando é possível e como pedir",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-de-municipio-no-mais-medicos.html",
-          "about": "Direito Médico"
-        },
-        {
-          "@type": "Article",
-          "headline": "Bônus de 10% na residência médica: quem tem direito e como garantir (PROVAB e Mais Médicos)",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html",
-          "about": "Direito Médico"
-        },
-        {
-          "@type": "Article",
-          "headline": "Preço muito baixo na licitação: presunção absoluta ou relativa de inexequibilidade?",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html",
-          "about": "Licitações e Contratos Administrativos"
-        },
-        {
-          "@type": "Article",
-          "headline": "Como evitar ser desclassificado em licitações: guia estratégico sob a Lei 14.133/2021",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html",
-          "about": "Licitações e Contratos Administrativos"
-        },
-        {
-          "@type": "Article",
-          "headline": "Prisão em flagrante: o que fazer nas primeiras 24 horas",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/criminal/prisao-em-flagrante-primeiras-24-horas.html",
-          "about": "Direito Criminal"
-        },
-        {
-          "@type": "Article",
-          "headline": "Como pagar menos impostos legalmente: guia de planejamento tributário para empresas",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/como-pagar-menos-impostos-legalmente.html",
-          "about": "Direito Tributário"
-        },
-        {
-          "@type": "Article",
-          "headline": "ISS fixo para sociedades uniprofissionais: como não pagar ISS sobre o faturamento",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/iss-fixo-sociedades-uniprofissionais.html",
-          "about": "Direito Tributário"
-        },
-        {
-          "@type": "Article",
-          "headline": "Recuperação de créditos tributários: como sua empresa pode reaver impostos pagos a mais",
-          "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/recuperacao-de-creditos-tributarios.html",
-          "about": "Direito Tributário"
-        }
-      ]
-    }
-    </script>
-  <script src="/src/js/sba-medicao.js" defer></script>
-  </head>
-
-  <body class="bg-white text-gray-900">
-
-    <!-- SCROLL PROGRESS BAR -->
-    <div class="fixed top-0 left-0 w-full h-1 z-50 bg-transparent">
-      <div id="scrollProgress" class="h-full bg-yellow-500 w-0 transition-all duration-300 ease-out"></div>
-    </div>
-
-    <!-- NAVBAR -->
-    <nav class="sticky top-0 z-40 w-full bg-white border-b border-yellow-500 shadow-md">
-      <div class="max-w-screen-xl mx-auto flex flex-wrap items-center justify-center md:justify-between p-4 text-center">
-        <a href="https://souzabarrosaraujo.adv.br/" class="flex items-center space-x-3">
-          <img src="../src/images/logo/colorida_semfundo_legenda.png" alt="Souza Barros Araújo Advogados" width="240" height="135" class="w-56 md:w-48 h-auto">
-        </a>
-        <div class="flex md:order-2 items-center space-x-2">
-          <a href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20falar%20com%20um%20advogado."
-             class="px-5 py-2 rounded-full border border-yellow-500 text-black hover:bg-yellow-500 hover:text-white font-medium transition duration-300 text-sm shadow">
-            Fale com um advogado
-          </a>
-          <button data-collapse-toggle="navbar-areas" type="button" class="md:hidden p-2 text-black rounded focus:outline-none focus:ring-2 focus:ring-yellow-500 hover:bg-yellow-100 transition" aria-controls="navbar-areas" aria-expanded="false">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-            </svg>
-          </button>
-        </div>
-        <div class="hidden w-full md:flex md:w-auto md:order-1" id="navbar-areas">
-          <ul class="flex flex-col md:flex-row md:space-x-8 mt-4 md:mt-0 text-sm font-medium">
-            <li><a href="https://souzabarrosaraujo.adv.br/" class="nav-link">Início</a></li>
-            <li><a href="#direito-medico" class="nav-link">Direito Médico</a></li>
-            <li><a href="#licitacoes" class="nav-link">Licitações</a></li>
-            <li><a href="#direito-criminal" class="nav-link">Direito Criminal</a></li>
-            <li><a href="#direito-tributario" class="nav-link">Direito Tributário</a></li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-
-    <!-- BREADCRUMB VISÍVEL -->
-    <nav aria-label="breadcrumb" class="max-w-screen-xl mx-auto px-4 pt-6 text-sm text-gray-500">
-      <ol class="flex flex-wrap items-center gap-2">
-        <li><a href="https://souzabarrosaraujo.adv.br/" class="hover:text-yellow-600">Início</a></li>
-        <li aria-hidden="true">›</li>
-        <li aria-current="page" class="text-gray-800">Publicações</li>
-      </ol>
-    </nav>
-
-    <!-- HEADER DO HUB -->
-    <header class="max-w-screen-xl mx-auto px-4 pt-6 pb-4">
-      <h1 class="text-4xl md:text-5xl font-[Playfair Display] font-extrabold text-[#1a1a1a] mb-4">
-        Publicações e Artigos Jurídicos
-      </h1>
-      <p class="text-lg text-gray-700 max-w-3xl leading-relaxed">
-        Análises e orientações elaboradas pela equipe da <strong>Souza Barros Araújo Advogados</strong>, com foco nas áreas de atuação em que o escritório tem experiência prática consolidada: Direito Médico e Licitações e Contratos Administrativos.
-      </p>
-    </header>
-
-    <main class="max-w-screen-xl mx-auto px-4 py-8 space-y-16">
-
-      <!-- DIREITO MÉDICO -->
-      <section id="direito-medico" aria-labelledby="h2-medico">
-        <div class="flex items-baseline justify-between flex-wrap gap-2 mb-2 border-b border-yellow-500/40 pb-2">
-          <h2 id="h2-medico" class="text-3xl font-bold text-[#b89c5a] font-[Playfair Display]">Direito Médico</h2>
-          <a href="https://souzabarrosaraujo.adv.br/direitomedico/" class="text-sm text-gray-600 hover:text-yellow-600">
-            Ver área de atuação →
-          </a>
-        </div>
-        <p class="text-gray-600 mb-6 max-w-3xl">
-          Conteúdos voltados a médicos, residentes e instituições de saúde, com foco em responsabilidade civil médica e direitos previstos em legislação específica da residência médica.
-        </p>
-
-        <div class="grid md:grid-cols-2 gap-6">
-          <!-- sba-cms:transferencia-remanejamento-permuta-mais-medicos -->
-          <article class="group h-full" data-sba-cms="transferencia-remanejamento-permuta-mais-medicos">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Mais Médicos</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Saiba como solicitar transferência/remanejamento no Mais Médicos, quais documentos são necessários e como recorrer de uma negativa. Guia completo para médicos.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-          <!-- /sba-cms:transferencia-remanejamento-permuta-mais-medicos -->
-          <!-- sba-cms:indenizacao-mais-medicos-criterios-valores -->
-          <article class="group h-full" data-sba-cms="indenizacao-mais-medicos-criterios-valores">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Mais Médicos – Indenizações</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Indenizações e benefícios do Programa Mais Médicos: o que o médico precisa saber
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Entenda os critérios para receber integralmente a indenização no Mais Médicos valores das parcelas e benefícios no Programa Mais Médicos.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-          <!-- /sba-cms:indenizacao-mais-medicos-criterios-valores -->
-          <article class="group h-full">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Guia jurídico</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Auxílio Moradia na Residência Médica: entenda seus direitos e como reivindicá-los
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Guia completo, com base na Lei 6.932/81 e na jurisprudência do STJ e STF, sobre quando o médico residente tem direito ao auxílio-moradia e como pleiteá-lo — inclusive por resíduos dos últimos anos.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-
-          <article class="group h-full">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Responsabilidade civil</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Erro Médico: quando cabe indenização?
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                O que caracteriza erro médico, como se configura a responsabilidade civil do profissional e da instituição de saúde, e quais os caminhos que o paciente pode adotar para buscar reparação.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-          <article class="group h-full">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-de-municipio-no-mais-medicos.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Programa Mais Médicos</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Transferência de município no Programa Mais Médicos
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Quando a transferência é admitida, hipóteses aceitas, base legal, pedido administrativo à SGTES/Ministério da Saúde e caminhos judiciais quando a via administrativa não resolve.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-          <article class="group h-full">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">PROVAB · Mais Médicos</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Bônus de 10% na residência médica: quem tem direito e como garantir
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Base legal (Lei 12.871/2013), tese do direito adquirido, requisitos e o passo a passo — impugnação administrativa e mandado de segurança — para assegurar a pontuação adicional.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-        </div>
-      </section>
-
-      <!-- LICITAÇÕES -->
-      <section id="licitacoes" aria-labelledby="h2-licitacoes">
-        <div class="flex items-baseline justify-between flex-wrap gap-2 mb-2 border-b border-yellow-500/40 pb-2">
-          <h2 id="h2-licitacoes" class="text-3xl font-bold text-[#b89c5a] font-[Playfair Display]">Licitações e Contratos Administrativos</h2>
-        </div>
-        <p class="text-gray-600 mb-6 max-w-3xl">
-          Análises técnicas voltadas a empresas participantes de licitações, sob a ótica da Lei 14.133/2021 e da jurisprudência do TCU.
-        </p>
-
-        <div class="grid md:grid-cols-2 gap-6">
-          <article class="group h-full">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Lei 14.133/2021</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Preço muito baixo na licitação: presunção absoluta ou relativa de inexequibilidade?
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Diferença entre presunção absoluta e relativa de inexequibilidade, o entendimento consolidado pelo TCU e o passo a passo para defender uma proposta que foi desclassificada por preço.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-          <article class="group h-full">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Guia estratégico</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Como evitar ser desclassificado em licitações
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Causas mais comuns de desclassificação, checklist antes de apresentar a proposta, defesa administrativa (diligência, recurso) e caminhos judiciais sob a Lei 14.133/2021.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-        </div>
-      </section>
-
-      <!-- DIREITO CRIMINAL -->
-      <section id="direito-criminal" aria-labelledby="h2-criminal">
-        <div class="flex items-baseline justify-between flex-wrap gap-2 mb-2 border-b border-yellow-500/40 pb-2">
-          <h2 id="h2-criminal" class="text-3xl font-bold text-[#b89c5a] font-[Playfair Display]">Direito Criminal</h2>
-          <a href="https://souzabarrosaraujo.adv.br/advogadocriminalista/" class="text-sm text-gray-600 hover:text-yellow-600">
-            Ver área de atuação →
-          </a>
-        </div>
-        <p class="text-gray-600 mb-6 max-w-3xl">
-          Conteúdos voltados a acusados, investigados e famílias, com foco em situações de urgência penal.
-        </p>
-
-        <div class="grid md:grid-cols-2 gap-6">
-          <article class="group h-full">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/criminal/prisao-em-flagrante-primeiras-24-horas.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Urgência penal</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Prisão em Flagrante: o que fazer nas primeiras 24 horas
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Direitos do preso, comunicação obrigatória à família, papel do advogado desde a delegacia, audiência de custódia em até 24 horas e saídas possíveis (liberdade, medidas cautelares ou preventiva).
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-        </div>
-      </section>
-
-      <!-- DIREITO TRIBUTÁRIO -->
-      <section id="direito-tributario" aria-labelledby="h2-tributario">
-        <div class="flex items-baseline justify-between flex-wrap gap-2 mb-2 border-b border-yellow-500/40 pb-2">
-          <h2 id="h2-tributario" class="text-3xl font-bold text-[#b89c5a] font-[Playfair Display]">Direito Tributário</h2>
-          <a href="https://souzabarrosaraujo.adv.br/direitotributario/" class="text-sm text-gray-600 hover:text-yellow-600">
-            Ver área de atuação →
-          </a>
-        </div>
-        <p class="text-gray-600 mb-6 max-w-3xl">
-          Conteúdos voltados a empresários e gestores que querem reduzir a carga tributária com segurança jurídica.
-        </p>
-
-        <div class="grid md:grid-cols-2 gap-6">
-          <article class="group h-full">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/tributario/como-pagar-menos-impostos-legalmente.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Planejamento tributário</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Como pagar menos impostos legalmente
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Elisão x evasão, escolha do regime tributário (Simples, Presumido, Lucro Real), recuperação de créditos, incentivos fiscais e os limites que separam economia de sonegação.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-          <article class="group h-full">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/tributario/iss-fixo-sociedades-uniprofissionais.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">ISS · Sociedades de profissionais</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                ISS fixo para sociedades uniprofissionais
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Clínicas e escritórios podem recolher ISS fixo por profissional em vez de sobre o faturamento (DL 406/68, LC 116/2003, STJ) — e recuperar o que pagaram a mais nos últimos 5 anos.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-          <article class="group h-full">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/tributario/recuperacao-de-creditos-tributarios.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Restituição · Compensação</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Recuperação de créditos tributários
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Como reaver impostos pagos a mais nos últimos 5 anos: restituição, compensação e ação judicial (repetição de indébito), com as principais teses reconhecidas pelos tribunais.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-        </div>
-      </section>
-
-      <!-- DIREITO DO TRABALHO (criada pela Central de Publicações) -->
-      <section id="direito-do-trabalho" aria-labelledby="h2-direito-do-trabalho">
-        <div class="flex items-baseline justify-between flex-wrap gap-2 mb-2 border-b border-yellow-500/40 pb-2">
-          <h2 id="h2-direito-do-trabalho" class="text-3xl font-bold text-[#b89c5a] font-[Playfair Display]">Direito do Trabalho</h2>
-        </div>
-        <div class="grid md:grid-cols-2 gap-6">
-          <!-- sba-cms:fim-da-escala-6x1-terceirizacao -->
-          <article class="group h-full" data-sba-cms="fim-da-escala-6x1-terceirizacao">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-terceirizacao.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Direito do Trabalho para empresas</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Fim da escala 6x1 nos contratos de terceirização: quem deverá arcar com os novos custos?
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                O fim da escala 6x1 aumentou os custos do seu contrato de terceirização? Saiba quando é possível solicitar revisão contratual e reequilíbrio financeiro. 
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-          <!-- /sba-cms:fim-da-escala-6x1-terceirizacao -->
-          <!-- sba-cms:medicos-clt-horas-extras -->
-          <article class="group h-full" data-sba-cms="medicos-clt-horas-extras">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/medicos-clt-horas-extras.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Direito médico do Trabalho</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Fim da escala 6x1: Médicos contratados pela CLT terão direito a horas extras após o fim da escala 6x1?
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Médicos contratados pela CLT poderão perder o direito às horas extras? Entenda as novas regras, os limites salariais e os impactos nos plantões médicos.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-          <!-- /sba-cms:medicos-clt-horas-extras -->
-          <!-- sba-cms:empregados-21-mil-horas-extras -->
-          <article class="group h-full" data-sba-cms="empregados-21-mil-horas-extras">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/empregados-21-mil-horas-extras.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Direito do Trabalho para empresas</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Quem ganha acima de R$ 21 mil perde as horas extras? Entenda a nova regra:
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Quem ganha acima de R$ 21 mil perde as horas extras? A nova regra trabalhista pode dispensar empregados de alta remuneração do controle de jornada.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-          <!-- /sba-cms:empregados-21-mil-horas-extras -->
-          <!-- sba-cms:fim-da-escala-6x1-empresas -->
-          <article class="group h-full" data-sba-cms="fim-da-escala-6x1-empresas">
-            <a href="https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-empresas.html"
-               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
-              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Direito do Trabalho para Empresas</span>
-              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
-                Fim da escala 6x1: o que muda para as empresas? Entenda os novos limites, os prazos de adequação e os cuidados que devem ser adotados
-              </h3>
-              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
-                Entenda o fim da escala 6x1, os novos prazos, o aumento do custo das horas extras e como adequar sua empresa para evitar multas e passivos trabalhistas.
-              </p>
-              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
-            </a>
-          </article>
-          <!-- /sba-cms:fim-da-escala-6x1-empresas -->
-        </div>
-      </section>
-
-      <!-- ÁREAS DE ATUAÇÃO / LINKAGEM PARA LANDINGS COMERCIAIS -->
-      <section aria-labelledby="h2-atuacao" class="pt-4">
-        <h2 id="h2-atuacao" class="text-2xl font-bold text-[#1a1a1a] font-[Playfair Display] mb-4">
-          Áreas de atuação do escritório
-        </h2>
-        <p class="text-gray-600 mb-6 max-w-3xl">
-          As publicações refletem áreas em que a SBA Advogados atua diretamente. Para conhecer o serviço prestado em cada uma delas, acesse a página da área:
-        </p>
-        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <a href="https://souzabarrosaraujo.adv.br/direitomedico/"
-             class="block bg-[#faf7f0] border border-yellow-500/30 rounded-xl p-6 hover:shadow-md hover:border-yellow-500 transition">
-            <div class="text-yellow-600 mb-3"><i class="fas fa-stethoscope text-2xl"></i></div>
-            <h3 class="text-lg font-semibold mb-2 text-gray-900">Direito Médico</h3>
-            <p class="text-gray-600 text-sm">Defesa de médicos, residentes e instituições de saúde — responsabilidade civil, direitos da residência médica e consultoria regulatória.</p>
-          </a>
-          <a href="https://souzabarrosaraujo.adv.br/advogadocriminalista/"
-             class="block bg-[#faf7f0] border border-yellow-500/30 rounded-xl p-6 hover:shadow-md hover:border-yellow-500 transition">
-            <div class="text-yellow-600 mb-3"><i class="fas fa-gavel text-2xl"></i></div>
-            <h3 class="text-lg font-semibold mb-2 text-gray-900">Direito Criminal</h3>
-            <p class="text-gray-600 text-sm">Defesa técnica em todas as fases do processo penal, prisão em flagrante, audiência de custódia e habeas corpus.</p>
-          </a>
-          <a href="https://souzabarrosaraujo.adv.br/advogadaempresarial/"
-             class="block bg-[#faf7f0] border border-yellow-500/30 rounded-xl p-6 hover:shadow-md hover:border-yellow-500 transition">
-            <div class="text-yellow-600 mb-3"><i class="fas fa-briefcase text-2xl"></i></div>
-            <h3 class="text-lg font-semibold mb-2 text-gray-900">Direito Empresarial</h3>
-            <p class="text-gray-600 text-sm">Consultoria societária, compliance tributário, contratos e contencioso empresarial para empresas de todos os portes.</p>
-          </a>
-          <a href="https://souzabarrosaraujo.adv.br/direitotributario/"
-             class="block bg-[#faf7f0] border border-yellow-500/30 rounded-xl p-6 hover:shadow-md hover:border-yellow-500 transition">
-            <div class="text-yellow-600 mb-3"><i class="fas fa-coins text-2xl"></i></div>
-            <h3 class="text-lg font-semibold mb-2 text-gray-900">Direito Tributário</h3>
-            <p class="text-gray-600 text-sm">Planejamento tributário, recuperação de créditos, ISS fixo, defesa em autuações e execução fiscal e Reforma Tributária.</p>
-          </a>
-        </div>
-      </section>
-
-      <!-- CTA FINAL -->
-      <section class="bg-gradient-to-br from-[#1a1a1a] to-[#2b2b2b] text-white rounded-2xl p-8 md:p-12 text-center">
-        <h2 class="text-2xl md:text-3xl font-bold font-[Playfair Display] mb-3">Sua dúvida vai além do artigo?</h2>
-        <p class="text-gray-300 mb-6 max-w-2xl mx-auto">
-          Nossa equipe pode analisar seu caso concreto e indicar os caminhos jurídicos possíveis. O atendimento é confidencial.
-        </p>
-        <a href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20falar%20com%20um%20advogado."
-           class="inline-flex items-center gap-3 bg-yellow-500 text-black font-semibold py-3 px-8 rounded-full hover:bg-yellow-400 transition">
-          <i class="fab fa-whatsapp text-xl"></i> Falar com um advogado
-        </a>
-      </section>
-
-    </main>
-
-    <footer class="border-t border-gray-200 mt-16">
-      <div class="max-w-screen-xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-600">
-        <div>© Souza Barros Araújo Advogados Associados</div>
-        <div class="flex items-center gap-4">
-          <a href="https://souzabarrosaraujo.adv.br/" class="hover:text-yellow-600">Início</a>
-          <a href="https://souzabarrosaraujo.adv.br/publicacoes/" class="hover:text-yellow-600">Publicações</a>
-          <a href="https://souzabarrosaraujo.adv.br/#areas" class="hover:text-yellow-600">Áreas de atuação</a>
-        </div>
-      </div>
-    </footer>
-
-  </body>
-</html>
-</file>
-
 <file path="sitemap.xml">
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -16393,6 +16045,513 @@ const perguntas = [
   startMotion();
 })();
   </script>
+</body>
+</html>
+</file>
+
+<file path="publicacoes/index.html">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biblioteca Jurídica | Artigos, Guias e Ferramentas | SBA Advogados</title>
+    <meta name="description" content="Explore a Biblioteca Jurídica SBA: artigos, guias e ferramentas em Direito Médico, Tributário, Trabalhista, Criminal, Empresarial e Licitações. Conhecimento jurídico organizado por área e tema." />
+    <meta name="author" content="Souza Barros Araújo Advogados Associados" />
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://souzabarrosaraujo.adv.br/publicacoes/">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://souzabarrosaraujo.adv.br/publicacoes/" />
+    <meta property="og:title" content="Biblioteca Jurídica | SBA Advogados" />
+    <meta property="og:description" content="Explore a Biblioteca Jurídica SBA: artigos, guias e ferramentas em Direito Médico, Tributário, Trabalhista, Criminal, Empresarial e Licitações. Conhecimento jurídico organizado por área e tema." />
+    <meta property="og:image" content="https://souzabarrosaraujo.adv.br/src/images/logo/colorida_semfundo_legenda.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="../src/images/favicon/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="../src/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="../src/images/favicon/favicon-96x96.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../src/images/favicon/favicon-180x180.png">
+    <meta name="theme-color" content="#111111">
+    <meta name="apple-mobile-web-app-title" content="SBA Advogados">
+
+    <!-- Assets -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <script src="../src/js/head.js" defer></script>
+
+    <link rel="stylesheet" href="/src/css/bibliotecapremium.css?v=1.1">
+    <script src="/src/js/bibliotecapremium.js?v=1.1" defer></script>
+
+    <!-- Google Ads -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16995797158"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-16995797158');
+    </script>
+
+    <!-- Structured Data: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://souzabarrosaraujo.adv.br/" },
+        { "@type": "ListItem", "position": 2, "name": "Publicações", "item": "https://souzabarrosaraujo.adv.br/publicacoes/" }
+      ]
+    }
+    </script>
+
+    <!-- Structured Data: CollectionPage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "url": "https://souzabarrosaraujo.adv.br/publicacoes/",
+      "name": "Biblioteca Jurídica — SBA Advogados",
+      "description": "Explore a Biblioteca Jurídica SBA: artigos, guias e ferramentas em Direito Médico, Tributário, Trabalhista, Criminal, Empresarial e Licitações. Conhecimento jurídico organizado por área e tema.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Souza Barros Araújo Advogados Associados",
+        "url": "https://souzabarrosaraujo.adv.br/"
+      },
+      "hasPart": [
+        {
+          "@type": "Article",
+          "headline": "Assédio moral nas empresas: como prevenir condenações e fortalecer a defesa trabalhista",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/assedio-moral-empresas-prevencao-defesa.html",
+          "about": "Direito do Trabalho"
+        },
+        {
+          "@type": "Article",
+          "headline": "Fim da escala 6x1 nos contratos de terceirização: quem deverá arcar com os novos custos?",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-terceirizacao.html",
+          "about": "Direito do Trabalho"
+        },
+        {
+          "@type": "Article",
+          "headline": "Fim da escala 6x1: o que muda para as empresas? Entenda os novos limites, os prazos de adequação e os cuidados que devem ser adotados",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-empresas.html",
+          "about": "Direito do Trabalho"
+        },
+        {
+          "@type": "Article",
+          "headline": "Quem ganha acima de R$ 21 mil perde as horas extras? Entenda a nova regra:",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/empregados-21-mil-horas-extras.html",
+          "about": "Direito do Trabalho"
+        },
+        {
+          "@type": "Article",
+          "headline": "Fim da escala 6x1: Médicos contratados pela CLT terão direito a horas extras após o fim da escala 6x1?",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/medicos-clt-horas-extras.html",
+          "about": "Direito do Trabalho"
+        },
+        {
+          "@type": "Article",
+          "headline": "Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html",
+          "about": "Direito Médico"
+        },
+        {
+          "@type": "Article",
+          "headline": "Indenizações e benefícios do Programa Mais Médicos: o que o médico precisa saber",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html",
+          "about": "Direito Médico"
+        },
+        {
+          "@type": "Article",
+          "headline": "Auxílio-moradia retroativo: como calcular",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html",
+          "about": "Direito Médico"
+        },
+        {
+          "@type": "Article",
+          "headline": "Erro Médico: quando cabe indenização?",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade",
+          "about": "Direito Médico"
+        },
+        {
+          "@type": "Article",
+          "headline": "Transferência de município no Programa Mais Médicos: quando é possível e como pedir",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-de-municipio-no-mais-medicos.html",
+          "about": "Direito Médico"
+        },
+        {
+          "@type": "Article",
+          "headline": "Bônus de 10% na residência médica: quem tem direito e como garantir (PROVAB e Mais Médicos)",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html",
+          "about": "Direito Médico"
+        },
+        {
+          "@type": "Article",
+          "headline": "Preço muito baixo na licitação: presunção absoluta ou relativa de inexequibilidade?",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html",
+          "about": "Licitações e Contratos Administrativos"
+        },
+        {
+          "@type": "Article",
+          "headline": "Como evitar ser desclassificado em licitações: guia estratégico sob a Lei 14.133/2021",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html",
+          "about": "Licitações e Contratos Administrativos"
+        },
+        {
+          "@type": "Article",
+          "headline": "Prisão em flagrante: o que fazer nas primeiras 24 horas",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/criminal/prisao-em-flagrante-primeiras-24-horas.html",
+          "about": "Direito Criminal"
+        },
+        {
+          "@type": "Article",
+          "headline": "Como pagar menos impostos legalmente: guia de planejamento tributário para empresas",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/como-pagar-menos-impostos-legalmente.html",
+          "about": "Direito Tributário"
+        },
+        {
+          "@type": "Article",
+          "headline": "ISS fixo para sociedades uniprofissionais: como não pagar ISS sobre o faturamento",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/iss-fixo-sociedades-uniprofissionais.html",
+          "about": "Direito Tributário"
+        },
+        {
+          "@type": "Article",
+          "headline": "Recuperação de créditos tributários: como sua empresa pode reaver impostos pagos a mais",
+          "url": "https://souzabarrosaraujo.adv.br/publicacoes/tributario/recuperacao-de-creditos-tributarios.html",
+          "about": "Direito Tributário"
+        }
+      ]
+    }
+    </script>
+  <script src="/src/js/sba-medicao.js" defer></script>
+  </head>
+<body class="sba-biblioteca-page" id="topo">
+<a class="bp-skip" href="#acervo">Ir para o acervo</a>
+<header class="bp-header">
+  <div class="bp-shell bp-header-inner">
+    <a class="bp-logo" href="/" aria-label="SBA Advogados — início"><img src="/src/images/novaslogos/ATUAL/svg/sba-horizontal-dourado.svg" alt="Souza Barros Araújo Advogados Associados" width="220" height="55"></a>
+    <nav class="bp-desktop-nav" aria-label="Menu principal"><a href="/">Início</a><a href="#explorar">Áreas</a><a href="#acervo">Acervo</a><a href="#guias-juridicos">Guias</a><a href="#atuacao">Portais</a></nav>
+    <a class="bp-nav-search" href="#acervo" aria-label="Pesquisar na Biblioteca Jurídica" title="Pesquisar na biblioteca" data-bp-open-search><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+    <a class="bp-button bp-button-gold bp-header-contact" data-sba-pos="cabecalho" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20vim%20pela%20Biblioteca%20Jur%C3%ADdica%20da%20SBA%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento.">Atendimento <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+    <details class="bp-menu"><summary aria-label="Menu de navegação"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span class="bp-menu-label">Menu</span></summary><nav aria-label="Menu móvel"><a href="/">Início</a><a href="#explorar">Áreas</a><a href="#acervo">Acervo</a><a href="#guias-juridicos">Guias</a><a href="#atuacao">Portais</a><a href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20vim%20pela%20Biblioteca%20Jur%C3%ADdica%20da%20SBA%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento." data-sba-pos="cabecalho">Atendimento</a></nav></details>
+  </div><div class="bp-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+</header>
+<div class="bp-hero">
+  <div class="bp-shell">
+    <nav class="bp-breadcrumb" aria-label="Breadcrumb"><a href="/">Início</a><span aria-hidden="true">/</span><span aria-current="page">Publicações</span></nav>
+    <div class="bp-hero-grid">
+      <div class="bp-hero-copy"><p class="bp-kicker"><span></span> SBA / CENTRAL DE CONHECIMENTO</p><h1>Biblioteca<br><em>Jurídica.</em></h1><p class="bp-hero-lead">Direito em perspectiva.</p><p class="bp-hero-desc">Análises, guias e ferramentas para compreender questões jurídicas, tomar decisões informadas e acompanhar temas que importam.</p><div class="bp-actions"><a href="#acervo" class="bp-button bp-button-gold">Explorar biblioteca <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="#explorar" class="bp-button bp-button-outline">Conhecer as áreas</a></div></div>
+      <div class="bp-hero-art" aria-hidden="true"><div class="bp-orbit bp-orbit-one"></div><div class="bp-orbit bp-orbit-two"></div><div class="bp-orbit bp-orbit-three"></div><div class="bp-volume"><span>COLEÇÃO DIGITAL</span><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7c-3-3-7-3-10-2v14c4-1 7-1 10 2 3-3 6-3 10-2V5c-3-1-7-1-10 2v14"/></svg></div><strong>SBA</strong><small>CONHECIMENTO<br>JURÍDICO</small><i></i></div><span class="bp-art-caption">INFORMAÇÃO · ANÁLISE · CONTEXTO</span></div>
+    </div>
+    <div class="bp-hero-metrics" aria-label="Acervo disponível"><div><strong data-bp-stat="articles">17</strong><span>Artigos jurídicos</span></div><div><strong data-bp-stat="areas">5</strong><span>Áreas com publicações</span></div><div><strong data-bp-stat="tools">0</strong><span>Ferramentas no acervo</span></div><div class="bp-metric-note"><span>Conhecimento em evolução</span><small>Explore conteúdos por assunto, área ou necessidade.</small></div></div>
+  </div>
+</div>
+<section class="bp-explore" id="explorar" aria-labelledby="bp-explore-title"><div class="bp-shell"><div class="bp-heading"><p class="bp-kicker"><span></span> 01 / EXPLORAR</p><h2 id="bp-explore-title">Escolha sua área <em>de interesse.</em></h2><p>Encontre o conhecimento jurídico relevante para o seu contexto.</p></div><div class="bp-area-grid"><a class="bp-area-tile" href="#direito-medico" data-bp-area-shortcut="direito-medico"><span class="bp-area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8a5 5 0 0 0 10 0V3M4 3h3m10 0h3M12 16v2a3 3 0 0 0 6 0v-1"/><circle cx="18" cy="15" r="2"/></svg></span><span><strong>Direito Médico</strong><small>Residência, Mais Médicos e saúde</small></span><span class="bp-area-count" data-bp-count="direito-medico" hidden></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="bp-area-tile" href="#direito-do-trabalho" data-bp-area-shortcut="direito-do-trabalho"><span class="bp-area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V3h8v4M3 12h18m-11 0v3h4v-3"/></svg></span><span><strong>Direito do Trabalho</strong><small>Empresas, jornada e prevenção</small></span><span class="bp-area-count" data-bp-count="direito-do-trabalho" hidden></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="bp-area-tile" href="#direito-tributario" data-bp-area-shortcut="direito-tributario"><span class="bp-area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M7 6h10M8 11h1m6 0h1m-8 4h1m6 0h1m-8 4h1m6 0h1"/></svg></span><span><strong>Direito Tributário</strong><small>Tributos, créditos e planejamento</small></span><span class="bp-area-count" data-bp-count="direito-tributario" hidden></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="bp-area-tile" href="#direito-criminal" data-bp-area-shortcut="direito-criminal"><span class="bp-area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17M5 20h14M3 7h18M6 7l-4 8h8L6 7zm12 0-4 8h8l-4-8z"/></svg></span><span><strong>Direito Criminal</strong><small>Investigação e defesa penal</small></span><span class="bp-area-count" data-bp-count="direito-criminal" hidden></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="bp-area-tile" href="#licitacoes" data-bp-area-shortcut="licitacoes"><span class="bp-area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8m-8 4h8"/></svg></span><span><strong>Licitações</strong><small>Contratos públicos e propostas</small></span><span class="bp-area-count" data-bp-count="licitacoes" hidden></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="bp-area-tile" href="#atuacao" data-bp-area-shortcut="direito-empresarial"><span class="bp-area-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V5l10-3v19m0-13h4v13M8 7h3M8 11h3M8 15h3"/></svg></span><span><strong>Direito Empresarial</strong><small>Contratos e organização empresarial</small></span><span class="bp-area-count" data-bp-count="direito-empresarial" hidden></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></div></section>
+<main class="bp-shell bp-main" id="acervo">
+  <div class="bp-heading bp-acervo-heading"><p class="bp-kicker"><span></span> 02 / ACERVO JURÍDICO</p><h2>Conhecimento <em>ao seu alcance.</em></h2><p>Uma biblioteca para pesquisar, ler e guardar conteúdos jurídicos.</p></div>
+  <div class="bp-explorer" id="bp-explorer" hidden>
+    <form class="bp-search" id="bp-search-form" role="search"><label for="bp-search">Pesquise no acervo</label><div class="bp-search-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="bp-search" type="search" placeholder="Ex.: auxílio-moradia, assédio moral, ISS..." autocomplete="off"><button type="submit" class="bp-button bp-button-gold">Buscar</button></div></form>
+    <div class="bp-filter-row"><div><label for="bp-area">Área jurídica</label><select id="bp-area"><option value="">Todas as áreas</option></select></div><div><label for="bp-type">Formato</label><select id="bp-type"><option value="">Todos os conteúdos</option><option value="artigo">Artigos</option><option value="guia">Guias temáticos</option><option value="ferramenta">Ferramentas</option></select></div><div><label for="bp-sort">Ordenar em cada área</label><select id="bp-sort"><option value="recent">Mais recentes</option><option value="alpha">Título A–Z</option><option value="original">Ordem editorial</option></select></div><button type="button" class="bp-saved" id="bp-saved" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg> Salvos <span id="bp-saved-count">0</span></button></div>
+    <div class="bp-results"><p id="bp-result" role="status" aria-live="polite"></p><button type="button" id="bp-reset" class="bp-text-button">Limpar filtros</button></div>
+    <p class="bp-index-note" id="bp-index-note" hidden>O catálogo complementar está indisponível. Os conteúdos da página continuam acessíveis.</p>
+  </div>
+  <div id="bp-empty" class="bp-empty" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><h3>Nenhum conteúdo encontrado</h3><p>Tente outros termos ou selecione uma área diferente.</p><button type="button" class="bp-button bp-button-dark" id="bp-empty-reset">Ver todo o acervo</button></div>
+  <section id="direito-do-trabalho" aria-labelledby="h2-direito-do-trabalho">
+        <div class="flex items-baseline justify-between flex-wrap gap-2 mb-2 border-b border-yellow-500/40 pb-2">
+          <h2 id="h2-direito-do-trabalho" class="text-3xl font-bold text-[#b89c5a] font-[Playfair Display]">Direito do Trabalho</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6">
+          <article class="group h-full" data-bp-date="2026-12-15">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/assedio-moral-empresas-prevencao-defesa.html" class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Prevenção trabalhista empresarial</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">Assédio moral nas empresas: como prevenir condenações e fortalecer a defesa trabalhista</h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">Entenda o ônus da prova em ações de assédio moral, a decisão do TST sobre prova dividida e as medidas de prevenção, apuração e documentação para empresas.</p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+          <!-- sba-cms:fim-da-escala-6x1-terceirizacao -->
+          <article class="group h-full" data-sba-cms="fim-da-escala-6x1-terceirizacao">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-terceirizacao.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Direito do Trabalho para empresas</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Fim da escala 6x1 nos contratos de terceirização: quem deverá arcar com os novos custos?
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                O fim da escala 6x1 aumentou os custos do seu contrato de terceirização? Saiba quando é possível solicitar revisão contratual e reequilíbrio financeiro. 
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+          <!-- /sba-cms:fim-da-escala-6x1-terceirizacao -->
+          <!-- sba-cms:medicos-clt-horas-extras -->
+          <article class="group h-full" data-sba-cms="medicos-clt-horas-extras">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/medicos-clt-horas-extras.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Direito médico do Trabalho</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Fim da escala 6x1: Médicos contratados pela CLT terão direito a horas extras após o fim da escala 6x1?
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Médicos contratados pela CLT poderão perder o direito às horas extras? Entenda as novas regras, os limites salariais e os impactos nos plantões médicos.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+          <!-- /sba-cms:medicos-clt-horas-extras -->
+          <!-- sba-cms:empregados-21-mil-horas-extras -->
+          <article class="group h-full" data-sba-cms="empregados-21-mil-horas-extras">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/empregados-21-mil-horas-extras.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Direito do Trabalho para empresas</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Quem ganha acima de R$ 21 mil perde as horas extras? Entenda a nova regra:
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Quem ganha acima de R$ 21 mil perde as horas extras? A nova regra trabalhista pode dispensar empregados de alta remuneração do controle de jornada.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+          <!-- /sba-cms:empregados-21-mil-horas-extras -->
+          <!-- sba-cms:fim-da-escala-6x1-empresas -->
+          <article class="group h-full" data-sba-cms="fim-da-escala-6x1-empresas">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/trabalhista/fim-da-escala-6x1-empresas.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Direito do Trabalho para Empresas</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Fim da escala 6x1: o que muda para as empresas? Entenda os novos limites, os prazos de adequação e os cuidados que devem ser adotados
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Entenda o fim da escala 6x1, os novos prazos, o aumento do custo das horas extras e como adequar sua empresa para evitar multas e passivos trabalhistas.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+          <!-- /sba-cms:fim-da-escala-6x1-empresas -->
+        </div>
+      </section>
+  <section id="direito-medico" aria-labelledby="h2-medico">
+        <div class="flex items-baseline justify-between flex-wrap gap-2 mb-2 border-b border-yellow-500/40 pb-2">
+          <h2 id="h2-medico" class="text-3xl font-bold text-[#b89c5a] font-[Playfair Display]">Direito Médico</h2>
+          <a href="https://souzabarrosaraujo.adv.br/direitomedico/" class="text-sm text-gray-600 hover:text-yellow-600">
+            Ver área de atuação →
+          </a>
+        </div>
+        <p class="text-gray-600 mb-6 max-w-3xl">
+          Conteúdos voltados a médicos, residentes e instituições de saúde, com foco em responsabilidade civil médica e direitos previstos em legislação específica da residência médica.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <!-- sba-cms:transferencia-remanejamento-permuta-mais-medicos -->
+          <article class="group h-full" data-sba-cms="transferencia-remanejamento-permuta-mais-medicos">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-remanejamento-permuta-mais-medicos.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Mais Médicos</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Transferência e Remanejamento no Mais Médicos: Como Pedir e Recorrer
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Saiba como solicitar transferência/remanejamento no Mais Médicos, quais documentos são necessários e como recorrer de uma negativa. Guia completo para médicos.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+          <!-- /sba-cms:transferencia-remanejamento-permuta-mais-medicos -->
+          <!-- sba-cms:indenizacao-mais-medicos-criterios-valores -->
+          <article class="group h-full" data-sba-cms="indenizacao-mais-medicos-criterios-valores">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/indenizacao-mais-medicos-criterios-valores.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Mais Médicos – Indenizações</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Indenizações e benefícios do Programa Mais Médicos: o que o médico precisa saber
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Entenda os critérios para receber integralmente a indenização no Mais Médicos valores das parcelas e benefícios no Programa Mais Médicos.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+          <!-- /sba-cms:indenizacao-mais-medicos-criterios-valores -->
+          <article class="group h-full">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/auxilio_moradia_para_medicos_residentes.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Guia jurídico</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Auxílio-moradia retroativo: como calcular
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Como calcular o auxílio-moradia retroativo da residência médica: meses no prazo de 5 anos, 30% da bolsa bruta até 20/10/2025, 10% depois, exemplo e simulador.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+
+          <article class="group h-full">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/responsabilidade"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Responsabilidade civil</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Erro Médico: quando cabe indenização?
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                O que caracteriza erro médico, como se configura a responsabilidade civil do profissional e da instituição de saúde, e quais os caminhos que o paciente pode adotar para buscar reparação.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+          <article class="group h-full">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/transferencia-de-municipio-no-mais-medicos.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Programa Mais Médicos</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Transferência de município no Programa Mais Médicos
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Quando a transferência é admitida, hipóteses aceitas, base legal, pedido administrativo à SGTES/Ministério da Saúde e caminhos judiciais quando a via administrativa não resolve.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+          <article class="group h-full">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/direitomedico/bonus-10-na-residencia-medica-provab-mais-medicos.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">PROVAB · Mais Médicos</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Bônus de 10% na residência médica: quem tem direito e como garantir
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Base legal (Lei 12.871/2013), tese do direito adquirido, requisitos e o passo a passo — impugnação administrativa e mandado de segurança — para assegurar a pontuação adicional.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+        </div>
+      </section>
+  <section id="direito-tributario" aria-labelledby="h2-tributario">
+        <div class="flex items-baseline justify-between flex-wrap gap-2 mb-2 border-b border-yellow-500/40 pb-2">
+          <h2 id="h2-tributario" class="text-3xl font-bold text-[#b89c5a] font-[Playfair Display]">Direito Tributário</h2>
+          <a href="https://souzabarrosaraujo.adv.br/direitotributario/" class="text-sm text-gray-600 hover:text-yellow-600">
+            Ver área de atuação →
+          </a>
+        </div>
+        <p class="text-gray-600 mb-6 max-w-3xl">
+          Conteúdos voltados a empresários e gestores que querem reduzir a carga tributária com segurança jurídica.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <article class="group h-full">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/tributario/como-pagar-menos-impostos-legalmente.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Planejamento tributário</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Como pagar menos impostos legalmente
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Elisão x evasão, escolha do regime tributário (Simples, Presumido, Lucro Real), recuperação de créditos, incentivos fiscais e os limites que separam economia de sonegação.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+          <article class="group h-full">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/tributario/iss-fixo-sociedades-uniprofissionais.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">ISS · Sociedades de profissionais</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                ISS fixo para sociedades uniprofissionais
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Clínicas e escritórios podem recolher ISS fixo por profissional em vez de sobre o faturamento (DL 406/68, LC 116/2003, STJ) — e recuperar o que pagaram a mais nos últimos 5 anos.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+          <article class="group h-full">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/tributario/recuperacao-de-creditos-tributarios.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Restituição · Compensação</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Recuperação de créditos tributários
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Como reaver impostos pagos a mais nos últimos 5 anos: restituição, compensação e ação judicial (repetição de indébito), com as principais teses reconhecidas pelos tribunais.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+        </div>
+      </section>
+  <section id="direito-criminal" aria-labelledby="h2-criminal">
+        <div class="flex items-baseline justify-between flex-wrap gap-2 mb-2 border-b border-yellow-500/40 pb-2">
+          <h2 id="h2-criminal" class="text-3xl font-bold text-[#b89c5a] font-[Playfair Display]">Direito Criminal</h2>
+          <a href="https://souzabarrosaraujo.adv.br/advogadocriminalista/" class="text-sm text-gray-600 hover:text-yellow-600">
+            Ver área de atuação →
+          </a>
+        </div>
+        <p class="text-gray-600 mb-6 max-w-3xl">
+          Conteúdos voltados a acusados, investigados e famílias, com foco em situações de urgência penal.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <article class="group h-full">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/criminal/prisao-em-flagrante-primeiras-24-horas.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Urgência penal</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Prisão em Flagrante: o que fazer nas primeiras 24 horas
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Direitos do preso, comunicação obrigatória à família, papel do advogado desde a delegacia, audiência de custódia em até 24 horas e saídas possíveis (liberdade, medidas cautelares ou preventiva).
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+        </div>
+      </section>
+  <section id="licitacoes" aria-labelledby="h2-licitacoes">
+        <div class="flex items-baseline justify-between flex-wrap gap-2 mb-2 border-b border-yellow-500/40 pb-2">
+          <h2 id="h2-licitacoes" class="text-3xl font-bold text-[#b89c5a] font-[Playfair Display]">Licitações e Contratos Administrativos</h2>
+        </div>
+        <p class="text-gray-600 mb-6 max-w-3xl">
+          Análises técnicas voltadas a empresas participantes de licitações, sob a ótica da Lei 14.133/2021 e da jurisprudência do TCU.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <article class="group h-full">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/PRESUNCAO_ABSOLUTA_OU_RELATIVA_DE_INEXEQUIBILIDADE.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Lei 14.133/2021</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Preço muito baixo na licitação: presunção absoluta ou relativa de inexequibilidade?
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Diferença entre presunção absoluta e relativa de inexequibilidade, o entendimento consolidado pelo TCU e o passo a passo para defender uma proposta que foi desclassificada por preço.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+          <article class="group h-full">
+            <a href="https://souzabarrosaraujo.adv.br/publicacoes/licitacoes/como-evitar-desclassificacao-em-licitacoes.html"
+               class="flex flex-col h-full bg-white shadow rounded-xl p-6 border border-gray-100 hover:shadow-lg hover:border-yellow-500 transition">
+              <span class="text-xs uppercase tracking-widest text-yellow-600 mb-2">Guia estratégico</span>
+              <h3 class="text-xl font-semibold mb-3 text-gray-900 group-hover:text-yellow-700">
+                Como evitar ser desclassificado em licitações
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-4 flex-1">
+                Causas mais comuns de desclassificação, checklist antes de apresentar a proposta, defesa administrativa (diligência, recurso) e caminhos judiciais sob a Lei 14.133/2021.
+              </p>
+              <span class="text-[#b89c5a] font-medium mt-auto">Ler o artigo →</span>
+            </a>
+          </article>
+        </div>
+      </section>
+  <!-- Guias curados: não pertencem ao índice de artigos; links para as landings existentes. -->
+  <section id="guias-juridicos" aria-labelledby="h2-guias" data-bp-guides><div class="bp-guide-head"><h2 id="h2-guias">Guias temáticos</h2><p>Visões abrangentes para aprofundar temas selecionados.</p></div><div class="grid md:grid-cols-2 gap-6"><article class="group h-full" data-bp-kind="guia" data-bp-area="direitomedico"><a href="https://souzabarrosaraujo.adv.br/direitomedico/auxilio_moradia_para_medicos_residentes/"><span>Residência médica</span><h3>Auxílio-Moradia para Médicos Residentes</h3><p>Auxílio-moradia do médico residente: Lei 6.932/81, Decreto 12.681/2025, Tema 325 da TNU, quem tem direito, valores de referência, prazo e simulador.</p><span>Explorar guia →</span></a></article><article class="group h-full" data-bp-kind="guia" data-bp-area="direitomedico"><a href="https://souzabarrosaraujo.adv.br/direitomedico/bonificacao_para_prova_de_residencia_medica/"><span>Seleção de residência</span><h3>Bônus de 10% na Residência Médica: Mais Médicos, Direito Adquirido e MFC</h3><p>Entenda o bônus de 10% na residência médica após a Lei 15.233/2025: direito adquirido no Mais Médicos, regras da MFC e Portaria MEC 446/2026.</p><span>Explorar guia →</span></a></article></div></section>
+  <!-- ÁREAS DE ATUAÇÃO / LINKAGEM PARA LANDINGS COMERCIAIS -->
+  <section id="atuacao" class="bp-institutional" aria-labelledby="h2-atuacao"><div class="bp-heading"><p class="bp-kicker"><span></span> 03 / PORTAIS JURÍDICOS</p><h2 id="h2-atuacao">Explore <em>nossos portais.</em></h2><p>Conheça a atuação e as centrais de conhecimento por área.</p></div><div class="bp-portal-grid"><a class="bp-portal-card" href="/direitomedico/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8a5 5 0 0 0 10 0V3M4 3h3m10 0h3M12 16v2a3 3 0 0 0 6 0v-1"/><circle cx="18" cy="15" r="2"/></svg><h3>Direito Médico</h3><p>Residência, Mais Médicos e saúde</p><span>Conhecer o portal <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></a><a class="bp-portal-card" href="/direitotributario/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M7 6h10M8 11h1m6 0h1m-8 4h1m6 0h1m-8 4h1m6 0h1"/></svg><h3>Direito Tributário</h3><p>Tributos, créditos e planejamento</p><span>Conhecer o portal <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></a><a class="bp-portal-card" href="/advogadocriminalista/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17M5 20h14M3 7h18M6 7l-4 8h8L6 7zm12 0-4 8h8l-4-8z"/></svg><h3>Direito Criminal</h3><p>Investigação e defesa penal</p><span>Conhecer o portal <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></a><a class="bp-portal-card" href="/advogadaempresarial/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V5l10-3v19m0-13h4v13M8 7h3M8 11h3M8 15h3"/></svg><h3>Direito Empresarial</h3><p>Contratos e organização empresarial</p><span>Conhecer o portal <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></a></div></section>
+  <section id="contato" class="bp-contact" aria-labelledby="h2-contato"><div><p class="bp-kicker"><span></span> SBA / ADVOCACIA</p><h2 id="h2-contato">Uma questão jurídica<br> merece contexto.</h2><p>Conheça os canais de atendimento da SBA Advogados. Os conteúdos da biblioteca são informativos e não substituem a análise individualizada.</p></div><a class="bp-button bp-button-gold" data-sba-pos="final" href="https://wa.me/5591986344794?text=Ol%C3%A1%2C%20vim%20pela%20Biblioteca%20Jur%C3%ADdica%20da%20SBA%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento.">Informações sobre atendimento <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></section>
+</main>
+<footer class="bp-footer"><div class="bp-shell"><a href="/" class="bp-logo"><img src="/src/images/novaslogos/ATUAL/svg/sba-horizontal-dourado.svg" alt="SBA Advogados" width="220" height="55" loading="lazy"></a><p>© Souza Barros Araújo Advogados Associados</p><nav aria-label="Rodapé"><a href="/">Início</a><a href="/publicacoes/">Publicações</a><a href="/#areas">Áreas de atuação</a></nav></div></footer>
+<button type="button" class="bp-top" id="bp-top" aria-label="Voltar ao topo" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></button>
 </body>
 </html>
 </file>
